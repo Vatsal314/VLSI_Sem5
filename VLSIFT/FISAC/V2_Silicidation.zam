@@ -1,0 +1,40 @@
+
+<SceneGraph ColorMode="Material">
+
+  <DocumentProperties>
+    <ModelProperties IsComplete="false" ModelResolution="1.0" ModelUnits="nm"/>
+    <Version App="SEMulator3D" AppVersion="12.4.0.0" Number="2.2.12.0"/>
+    <LayoutFile Filename="silicidation.cat" TopCell="spacer1"/>
+    <ProcessFile Filename="V2_Silicidation.vproc"/>
+    <Zones Number="1"/>
+    <Output Directory="" Enabled="true" ExtractFragments="false"/>
+    <ManagerProperties CropOption="false" LayerMapFileName="" RunType="Start From Blank" StartViewer="true"/>
+    <ModelArea BoundingMask="boundary" Coordinates="0.0 0.0 0.0 0.0" PadBy="0.0" Type="Single Mask"/>
+    <UserProperties Author="sushm" AutoRev="true" Comments="" CreatedOn="Saturday September 30, 2023 11:57:12" LastModified="Saturday September 30, 2023 11:57:12" Revision="1203" Watermark=""/>
+    <SecurityProperties FileAccessRestriction=""/>
+  </DocumentProperties>
+
+  <material blue="50" green="50" name="default" red="50" visibility="true"/>
+
+  <Dopants/>
+
+  <Views/>
+
+  <Lights>
+    <Light Enabled="true" FollowsCamera="true" Intensity="75" Name="Camera Light" Position="(1,45,315)" Specular="true" Type="0"/>
+    <Light Enabled="true" FollowsCamera="false" Intensity="25" Name="Light 1" Position="(1,45,315)" Specular="false" Type="0"/>
+    <Light Enabled="true" FollowsCamera="false" Intensity="25" Name="Light 2" Position="(1,45,180)" Specular="false" Type="0"/>
+    <Light Enabled="false" FollowsCamera="false" Intensity="100" Name="Light 3" Position="(1,45,315)" Specular="false" Type="0"/>
+    <Light Enabled="false" FollowsCamera="false" Intensity="100" Name="Light 4" Position="(1,45,315)" Specular="false" Type="0"/>
+    <Light Enabled="false" FollowsCamera="false" Intensity="100" Name="Light 5" Position="(1,45,315)" Specular="false" Type="0"/>
+    <Light Enabled="false" FollowsCamera="false" Intensity="100" Name="Light 6" Position="(1,45,315)" Specular="false" Type="0"/>
+    <Light Enabled="false" FollowsCamera="false" Intensity="100" Name="Light 7" Position="(1,45,315)" Specular="false" Type="0"/>
+  </Lights>
+
+  <View Name="" Scale="(1,1,1)" XCCenter0="(25,-4.31614,47)" XCCenter1="(25,40,47)" XCCenter2="(25,40,47)" XCDopantName="" XCDopantViewEnabled="false" XCNormal0="(0,0,0)" XCNormal1="(0,0,0)" XCNormal2="(0,0,0)" XCOutlineEnabled="true" XCSurfaceFieldEnabled="false" XCSurfaceFieldShadingEnabled="true" XCUpDir0="(0,0,1)" XCUpDir1="(0,0,1)" XCUpDir2="(0,0,1)">
+    <Camera FocalPoint="(25,40,13)" Name="" Position="(59.8685,40.8061,16.7448)" ProjType="Orthographic" UpVector="(-0.460162,0.567963,0.682399)" ViewHeight="102.9271621704102"/>
+  </View>
+
+  <Analyses Comments="" Name="" Transparency="0.0" Visibility="true"/>
+
+</SceneGraph>

@@ -1,0 +1,25 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Sep 30, 2025. 11:15:44.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/IdVd_IdVd_nMOSFET_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVd_IdVd_nMOSFET_des
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_nMOSFET_des} -plot Plot_1
+#-> Curve_1
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0

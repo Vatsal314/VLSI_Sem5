@@ -1,0 +1,121 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000                 AREA             PROGRAM1, CODE, READONLY
+    2 00000000         ENTRY
+    3 00000000         MAIN
+    4 00000000 E5DF102C        LDRB             R1, X
+    5 00000004 E1DF22BC        LDRH             R2, Y
+    6 00000008 E59F4030        LDR              R4, =RESULT
+    7 0000000C E0413002        SUB              R3, R1, R2
+    8 00000010 E1C430B0        STRH             R3, [R4]
+    9 00000014 E2844004        ADD              R4, R4, #4
+   10 00000018 E0613002        RSB              R3, R1, R2
+   11 0000001C E1C430B0        STRH             R3, [R4]
+   12 00000020 E2844004        ADD              R4, R4, #4
+   13 00000024 E0C13002        SBC              R3, R1, R2
+   14 00000028 E1C430B0        STRH             R3, [R4]
+   15 0000002C E2844004        ADD              R4, R4, #4
+   16 00000030 EAFFFFFE 
+                       S       B                S
+   17 00000034 FF FF   X       DCW              -0X0001
+   18 00000036 00 00 FFFFFFFF 
+              FFFFFFFF Y       DCQ              -0X0001
+   19 00000040 00000000        AREA             EXAMPLE, DATA, READWRITE
+   20 00000000         ALIGN
+   21 00000000 00 00   RESULT  DCW              0
+   22 00000002                 END
+Command Line: --debug --xref --apcs=interwork --depend=.\example5.d -o.\example
+5.o -I"E:\MANIPAL\5th Sem\MES Lab\ARM\RV31\INC" -I"E:\MANIPAL\5th Sem\MES Lab\A
+RM\CMSIS\Include" -I"E:\MANIPAL\5th Sem\MES Lab\ARM\Inc\Philips" --predefine="_
+_EVAL SETA 1" --list=.\example5.lst example5.asm
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+ENTRY 00000000
+
+Symbol: ENTRY
+   Definitions
+      At line 2 in file example5.asm
+   Uses
+      None
+Comment: ENTRY unused
+MAIN 00000000
+
+Symbol: MAIN
+   Definitions
+      At line 3 in file example5.asm
+   Uses
+      None
+Comment: MAIN unused
+PROGRAM1 00000000
+
+Symbol: PROGRAM1
+   Definitions
+      At line 1 in file example5.asm
+   Uses
+      None
+Comment: PROGRAM1 unused
+S 00000030
+
+Symbol: S
+   Definitions
+      At line 16 in file example5.asm
+   Uses
+      At line 16 in file example5.asm
+Comment: S used once
+X 00000034
+
+Symbol: X
+   Definitions
+      At line 17 in file example5.asm
+   Uses
+      At line 4 in file example5.asm
+Comment: X used once
+Y 00000038
+
+Symbol: Y
+   Definitions
+      At line 18 in file example5.asm
+   Uses
+      At line 5 in file example5.asm
+Comment: Y used once
+6 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+ALIGN 00000000
+
+Symbol: ALIGN
+   Definitions
+      At line 20 in file example5.asm
+   Uses
+      None
+Comment: ALIGN unused
+EXAMPLE 00000000
+
+Symbol: EXAMPLE
+   Definitions
+      At line 19 in file example5.asm
+   Uses
+      None
+Comment: EXAMPLE unused
+RESULT 00000000
+
+Symbol: RESULT
+   Definitions
+      At line 21 in file example5.asm
+   Uses
+      At line 6 in file example5.asm
+Comment: RESULT used once
+3 symbols
+342 symbols in table

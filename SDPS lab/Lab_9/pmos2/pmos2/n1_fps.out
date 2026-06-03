@@ -1,0 +1,863 @@
+
+                               Sentaurus Process 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 1993 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+      Started at: Tue Oct  7 10:07:56 2025 (IST)
+       User name: student
+       Host name: tcadpc04
+             PID: 7947
+    Architecture: x86_64
+Operating system: Linux rel. 4.18.0-425.3.1.el8.x86_64 ver. #1 SMP Fri Sep 30 11:45:06 EDT 2022
+
+------------------------------------------------------------------------------
+Checking syntax of n1_fps.cmd:
+
+Syntax check complete.
+------------------------------------------------------------------------------
+
+Starting Tcl interpreter with inputfile: n1_fps.cmd
+        sprocess_all: Checked out 1 license(s) at Tue Oct  7 10:07:58 2025
+
+System total memory: 62 GB
+System available memory: 56 GB
+
+Loading models file: /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib/sprocess/TclLib/SPROCESS.models... done.
+------------------------------------------------------------------- math -----
+math coord.ucs
+------------------------------------------------------------------------------
+------------------------------------------------------------------- line -----
+line X location= 0.00e+00<um> spacing= 1.00<nm> tag= "SiTop"
+------------------------------------------------------------------------------
+------------------------------------------------------------------- line -----
+line X location= 50.00<nm> spacing= 10.00<nm>
+------------------------------------------------------------------------------
+------------------------------------------------------------------- line -----
+line X location= 0.500<um> spacing= 50.00<nm> tag= "SiBottom"
+------------------------------------------------------------------------------
+------------------------------------------------------------------- line -----
+line Y location= 0.00e+00<um> spacing= 50.00<nm> tag= "Mid"
+------------------------------------------------------------------------------
+------------------------------------------------------------------- line -----
+line Y location= 0.800<um> spacing= 50.00<nm> tag= "Right"
+------------------------------------------------------------------------------
+----------------------------------------------------------------- region -----
+region xlo= "SiTop" xhi= "SiBottom" ylo= "Mid" yhi= "Right" Silicon
+------------------------------------------------------------------------------
+------------------------------------------------------------------- init -----
+init concentration= 1.00e+18<cm-3> field= "Phosphorus"
+------------------------------------------------------------------------------
+      sprocess2d_all: Checked out 1 license(s) at Tue Oct  7 10:07:59 2025
+
+Creating structure...
+Recreating refinements to take into account updated simulation dimension.
+Done recreating refinements.
+
+
+Points: 31
+Nodes: 31
+Edges: 30
+Faces: 0
+Volumes: 0
+
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Loading Advanced Calibration 2025.06 (1.0)
+
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+----------------------------------------------------------------- pdbSet -----
+pdbSet Grid NativeLayerThickness 1e-7
+------------------------------------------------------------------------------
+----------------------------------------------------------------- pdbSet -----
+pdbSet Oxide Grid perp.add.dist 1e-7
+------------------------------------------------------------------------------
+---------------------------------------------------------------- diffuse -----
+diffuse time= 10.00<min> temperature= 850.00<C> O2
+------------------------------------------------------------------------------
+sprocess parallel assembly thread count = 1
+Generating SnMesh mesh... 
+SnMesh time: 1.5030e-03
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   26   2                           2  53                                
+---------------------------------------------------------------------------------
+minAngle: 0.0693015  maxAngle: 90
+nVerts = 80  nTris = 78  nMats = 5
+max connectivity (tris per node): 3 [near (-0.0505001 0)]
+bmin: 0.5 0
+bmax: -0.101 6.01e-05
+min edgeLength: 6.01e-05  [near (0 3.005e-05)]
+min volume: 1.54413e-08  max volume: 1.49313e-06  Total volume: 3.01101e-05
+bbox  volume: 3.61201e-05
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Tmp.Oxide_1  Total volume: 6.00933e-08
+Initializing sprocess...time: 3.9970e-03
+Interpolating...elapsed time: 0.0000e+00
+MGoals time: 3.3505e-03
+---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---
+Anneal step:	
+	Time        = 10min
+	Temperature = 850.0C
+	Ramp rate   = 0C/s
+Reaction :         0s   to    0.0001s   step    :    0.0001s   temp: 850.0C
+sprocess Pardiso thread count = 1
+Mechanics:         0s   to    0.0001s   step    :    0.0001s   temp: 850.0C
+interface list: Oxide_Silicon Gas_Oxide 
+--- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --
+Initializing:  
+--- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --
+Initialization is done.
+--- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --
+Diffusion:         0s   to    0.0001s   step (s):    0.0001s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :    0.0001s   to 0.0001698s   step    : 6.981e-05s   temp: 850.0C
+Mechanics:    0.0001s   to 0.0001698s   step    : 6.981e-05s   temp: 850.0C
+Diffusion:    0.0001s   to 0.0001698s   step (s): 6.981e-05s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction : 0.0001698s   to 0.0002313s   step    :  6.15e-05s   temp: 850.0C
+Mechanics: 0.0001698s   to 0.0002313s   step    :  6.15e-05s   temp: 850.0C
+Diffusion: 0.0001698s   to 0.0002313s   step (s):  6.15e-05s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction : 0.0002313s   to 0.0002963s   step    : 6.502e-05s   temp: 850.0C
+Mechanics: 0.0002313s   to 0.0002963s   step    : 6.502e-05s   temp: 850.0C
+Diffusion: 0.0002313s   to 0.0002963s   step (s): 6.502e-05s   temp: 850.0C
+Interpolating...elapsed time: 0.01
+Reaction : 0.0002963s   to 0.0003919s   step    : 9.556e-05s   temp: 850.0C
+Mechanics: 0.0002963s   to 0.0003919s   step    : 9.556e-05s   temp: 850.0C
+Diffusion: 0.0002963s   to 0.0003919s   step (s): 9.556e-05s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction : 0.0003919s   to 0.0005806s   step    : 0.0001887s   temp: 850.0C
+Mechanics: 0.0003919s   to 0.0005806s   step    : 0.0001887s   temp: 850.0C
+Diffusion: 0.0003919s   to 0.0005806s   step (s): 0.0001887s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction : 0.0005806s   to 0.0009581s   step    : 0.0003775s   temp: 850.0C
+Mechanics: 0.0005806s   to 0.0009581s   step    : 0.0003775s   temp: 850.0C
+Diffusion: 0.0005806s   to 0.0009581s   step (s): 0.0003775s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction : 0.0009581s   to  0.001713s   step    :  0.000755s   temp: 850.0C
+Mechanics: 0.0009581s   to  0.001713s   step    :  0.000755s   temp: 850.0C
+Diffusion: 0.0009581s   to  0.001713s   step (s):  0.000755s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :  0.001713s   to  0.003223s   step    :   0.00151s   temp: 850.0C
+Mechanics:  0.001713s   to  0.003223s   step    :   0.00151s   temp: 850.0C
+Diffusion:  0.001713s   to  0.003223s   step (s):   0.00151s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :  0.003223s   to  0.006243s   step    :   0.00302s   temp: 850.0C
+Mechanics:  0.003223s   to  0.006243s   step    :   0.00302s   temp: 850.0C
+Diffusion:  0.003223s   to  0.006243s   step (s):   0.00302s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :  0.006243s   to   0.01228s   step    :   0.00604s   temp: 850.0C
+Mechanics:  0.006243s   to   0.01228s   step    :   0.00604s   temp: 850.0C
+Diffusion:  0.006243s   to   0.01228s   step (s):   0.00604s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :   0.01228s   to   0.02436s   step    :   0.01208s   temp: 850.0C
+Mechanics:   0.01228s   to   0.02436s   step    :   0.01208s   temp: 850.0C
+Diffusion:   0.01228s   to   0.02436s   step (s):   0.01208s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :   0.02436s   to   0.04852s   step    :   0.02416s   temp: 850.0C
+Mechanics:   0.02436s   to   0.04852s   step    :   0.02416s   temp: 850.0C
+Diffusion:   0.02436s   to   0.04852s   step (s):   0.02416s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :   0.04852s   to   0.09684s   step    :   0.04832s   temp: 850.0C
+Mechanics:   0.04852s   to   0.09684s   step    :   0.04832s   temp: 850.0C
+Diffusion:   0.04852s   to   0.09684s   step (s):   0.04832s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :   0.09684s   to    0.1935s   step    :   0.09663s   temp: 850.0C
+Mechanics:   0.09684s   to    0.1935s   step    :   0.09663s   temp: 850.0C
+Diffusion:   0.09684s   to    0.1935s   step (s):   0.09663s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :    0.1935s   to    0.3867s   step    :    0.1933s   temp: 850.0C
+Mechanics:    0.1935s   to    0.3867s   step    :    0.1933s   temp: 850.0C
+Diffusion:    0.1935s   to    0.3867s   step (s):    0.1933s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :    0.3867s   to    0.7733s   step    :    0.3865s   temp: 850.0C
+Mechanics:    0.3867s   to    0.7733s   step    :    0.3865s   temp: 850.0C
+Diffusion:    0.3867s   to    0.7733s   step (s):    0.3865s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :    0.7733s   to     1.546s   step    :    0.7731s   temp: 850.0C
+Mechanics:    0.7733s   to     1.546s   step    :    0.7731s   temp: 850.0C
+Diffusion:    0.7733s   to     1.546s   step (s):    0.7731s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     1.546s   to     3.076s   step    :     1.529s   temp: 850.0C
+Mechanics:     1.546s   to     3.076s   step    :     1.529s   temp: 850.0C
+Diffusion:     1.546s   to     3.076s   step (s):     1.529s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     3.076s   to     5.822s   step    :     2.747s   temp: 850.0C
+Mechanics:     3.076s   to     5.822s   step    :     2.747s   temp: 850.0C
+Diffusion:     3.076s   to     5.822s   step (s):     2.747s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     5.822s   to     9.691s   step    :     3.868s   temp: 850.0C
+Mechanics:     5.822s   to     9.691s   step    :     3.868s   temp: 850.0C
+Diffusion:     5.822s   to     9.691s   step (s):     3.868s   temp: 850.0C
+Interpolating...elapsed time: 0.01
+Reaction :     9.691s   to     15.93s   step    :      6.24s   temp: 850.0C
+Mechanics:     9.691s   to     15.93s   step    :      6.24s   temp: 850.0C
+Diffusion:     9.691s   to     15.93s   step (s):      6.24s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     15.93s   to     28.41s   step    :     12.48s   temp: 850.0C
+Mechanics:     15.93s   to     28.41s   step    :     12.48s   temp: 850.0C
+Diffusion:     15.93s   to     28.41s   step (s):     12.48s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     28.41s   to     53.37s   step    :     24.96s   temp: 850.0C
+Mechanics:     28.41s   to     53.37s   step    :     24.96s   temp: 850.0C
+Diffusion:     28.41s   to     53.37s   step (s):     24.96s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     53.37s   to     1.721min step    :     49.92s   temp: 850.0C
+Mechanics:     53.37s   to     1.721min step    :     49.92s   temp: 850.0C
+Diffusion:     53.37s   to     1.721min step (s):     49.92s   temp: 850.0C
+Interpolating...elapsed time: 0.01
+Reaction :     1.721min to     2.859min step    :     1.138min temp: 850.0C
+Mechanics:     1.721min to     2.859min step    :     1.138min temp: 850.0C
+Diffusion:     1.721min to     2.859min step (s):     1.138min temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     2.859min to     4.446min step    :     1.587min temp: 850.0C
+Mechanics:     2.859min to     4.446min step    :     1.587min temp: 850.0C
+Diffusion:     2.859min to     4.446min step (s):     1.587min temp: 850.0C
+Interpolating...elapsed time: 0.01
+Reaction :     4.446min to     6.666min step    :      2.22min temp: 850.0C
+Mechanics:     4.446min to     6.666min step    :      2.22min temp: 850.0C
+Diffusion:     4.446min to     6.666min step (s):      2.22min temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     6.666min to     8.056min step    :      1.39min temp: 850.0C
+Mechanics:     6.666min to     8.056min step    :      1.39min temp: 850.0C
+Diffusion:     6.666min to     8.056min step (s):      1.39min temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     8.056min to     9.028min step    :     58.32s   temp: 850.0C
+Mechanics:     8.056min to     9.028min step    :     58.32s   temp: 850.0C
+Diffusion:     8.056min to     9.028min step (s):     58.32s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+Reaction :     9.028min to        10min step    :     58.32s   temp: 850.0C
+Mechanics:     9.028min to        10min step    :     58.32s   temp: 850.0C
+Diffusion:     9.028min to        10min step (s):     58.32s   temp: 850.0C
+Interpolating...elapsed time: 0.0000e+00
+
+Elapsed time for diffuse 8.11s
+
+Updating strain after the last diffusion step.
+Mechanics:        10min to        10min step    :     1e-15s   temp: 850.0C
+---------------------------------------------------------------- deposit -----
+deposit time= 1.00<min> type= "anisotropic" rate= {0.180<um/min>} material= {PolySilicon}
+------------------------------------------------------------------------------
+
+MGoals time: 1.0080e-03
+
+Updating sprocess mesh before Etch/Depo relax.
+Generating SnMesh mesh... 
+SnMesh time: 1.5210e-03
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   22   5   1                   1   5  50                                
+---------------------------------------------------------------------------------
+minAngle: 0.0901793  maxAngle: 90
+nVerts = 144  nTris = 142  nMats = 7
+max connectivity (tris per node): 3 [near (-0.2468 0)]
+bmin: 0.5 0
+bmax: -0.282057 7.82057e-05
+min edgeLength: 7.82057e-05  [near (-0.181795 3.91029e-05)]
+min volume: 8.25426e-09  max volume: 1.94295e-06  Total volume: 5.33394e-05
+bbox  volume: 6.11614e-05
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 2.23348e-07
+Initializing sprocess...time: 7.0130e-03
+Interpolating...elapsed time: 0.0000e+00
+Mechanics:         0s   to         1s   step    :         1s   temp: 26.9C->26.9C
+
+------------------------------------------------------------------- mask -----
+mask name= "gate_mask" left= -1.00<um> right= 0.500<um>
+------------------------------------------------------------------------------
+------------------------------------------------------------------- etch -----
+etch time= 1.00<min> mask= "gate_mask" rate= {0.200<um/min>} type= "anisotropic" material= {PolySilicon}
+------------------------------------------------------------------------------
+Increasing dimension 1 -> 2
+Creating structure... 
+Points: 1224
+Nodes: 1326
+Edges: 3591
+Faces: 2272
+Volumes: 0
+
+Copying data...done
+
+Recreating refinements to take into account updated simulation dimension.
+Done recreating refinements.
+
+MGoals time: 0.0200379
+
+Updating sprocess mesh before Etch/Depo relax.
+Generating SnMesh mesh... 
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (0.5 0)] at region=Silicon_1
+nVerts = 242  nTris = 245  nRegs = 7
+bmin: 0.5 0
+bmax: -0.282057 0.8
+min area: 0.000164284  max area: 0.0705143  min edge length : 0.000164284
+total area  : 5.44411 interface area: 2.28
+total volume: 0.990625
+Conformal? true
+Are all boundaries on bbox? true
+==================================================================================
+SnMesh time: 0.037436
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %    8   6   4   2   3   3   2   4   6  32  .   .                         
+---------------------------------------------------------------------------------
+minAngle: 0.188255  maxAngle: 109.899
+nVerts = 1600  nTris = 3042  nMats = 4
+max connectivity (tris per node): 8 [near (-0.181795 0.500781)]
+bmin: 0.5 0
+bmax: -0.282057 0.8
+min edgeLength: 0.000164284  [near (-0.00212143 0.05)]
+min volume: 6.41734e-08  max volume: 0.00124221  Total volume: 0.491631
+bbox  volume: 0.625646
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 0.00228472
+Initializing sprocess...time: 0.011543
+Interpolating...elapsed time: 0.02
+sprocess ILS thread count = 1
+Mechanics:         0s   to         1s   step    :         1s   temp: 26.9C->26.9C
+
+------------------------------------------------------------------- etch -----
+etch time= 1.00<min> rate= {0.100<um/min>} type= "anisotropic" material= {Oxide}
+------------------------------------------------------------------------------
+MGoals time: 0.0327659
+
+Updating sprocess mesh before Etch/Depo relax.
+Generating SnMesh mesh... 
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (0.000816615 0.8)] at region=Gas_1
+nVerts = 224  nTris = 227  nRegs = 8
+bmin: 0.5 0
+bmax: -0.282057 0.8
+min area: 0.000164284  max area: 0.141029  min edge length : 0.000164284
+total area  : 5.14697 interface area: 1.98286
+total volume: 0.606646
+Conformal? true
+Are all boundaries on bbox? true
+==================================================================================
+SnMesh time: 0.03515
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %    8   7   4   2   3   3   2   4   7  32  .   .   .                     
+---------------------------------------------------------------------------------
+minAngle: 0.188255  maxAngle: 123.334
+nVerts = 1512  nTris = 2876  nMats = 4
+max connectivity (tris per node): 8 [near (-0.181795 0.500781)]
+bmin: 0.5 0
+bmax: -0.282057 0.8
+min edgeLength: 0.000164284  [near (-0.00212143 0.05)]
+min volume: 6.41734e-08  max volume: 0.00124221  Total volume: 0.490775
+bbox  volume: 0.625646
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 0.00142795
+Initializing sprocess...time: 0.01163
+Interpolating...elapsed time: 0.02
+Mechanics:         0s   to         1s   step    :         1s   temp: 26.9C->26.9C
+
+----------------------------------------------------------------- struct -----
+struct tdr= "nmos1"
+------------------------------------------------------------------------------
+Points: 1512
+Nodes: 1686
+Edges: 4553
+Faces: 2876
+Volumes: 0
+
+Writing file nmos1_fps.tdr...done
+
+-------------------------------------------------------------- refinebox -----
+refinebox Silicon add min= {0.00e+00<um> 0.00e+00<um>} max= {0.200<um> 0.800<um>} xrefine= {0.00500<um> 0.00500<um> 0.00500<um>} yrefine= {0.00500<um> 0.00500<um> 0.00500<um>}
+------------------------------------------------------------------------------
+------------------------------------------------------------------- grid -----
+grid remesh
+------------------------------------------------------------------------------
+Generating SnMesh mesh... 
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (0.000816615 0)] at region=Silicon_1
+nVerts = 686  nTris = 689  nRegs = 4
+bmin: 0.5 0
+bmax: -0.282057 0.8
+min area: 0.000164284  max area: 0.141029  min edge length : 0.000164284
+total area  : 5.14697 interface area: 1.98286
+total volume: 0.717788
+Conformal? true
+Are all boundaries on bbox? true
+==================================================================================
+SnMesh time: 0.36935
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %    1   3   1   4  24  24   4   1   3  32      .   .                     
+---------------------------------------------------------------------------------
+minAngle: 0.280236  maxAngle: 123.334
+nVerts = 19786  nTris = 39340  nMats = 4
+max connectivity (tris per node): 8 [near (-0.181795 0.500781)]
+bmin: 0.5 0
+bmax: -0.282057 0.8
+min edgeLength: 0.000164284  [near (-0.00212143 0.03125)]
+min volume: 6.41734e-08  max volume: 0.00124221  Total volume: 0.490775
+bbox  volume: 0.625646
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 0.00142795
+Initializing sprocess...time: 0.092017
+Interpolating...elapsed time: 0.1
+---------------------------------------------------------------- implant -----
+implant energy= 25.00<keV> dose= 5.00e+15<cm-2> tilt= 7.00<degree> rotation= 0.00e+00<degree> Boron
+------------------------------------------------------------------------------
+Species           =  Boron
+Dataset           =  Boron
+Energy            =  25keV
+Dose (WaferDose)  =  5e+15/cm2
+BeamDivergence    =  0.5deg
+BeamDose          =  5.0375e+15/cm2
+BeamDose2D        =  5e+15/cm2
+Tilt              =   7deg
+Tilt2D            =  -0deg
+Rotation          =   0deg
+Slice angle       = -90deg
+Temperature       = 300.00K
+LeftBoundary      =  Extend
+RightBoundary     =  Extend
+
+Total implant time:     1.8sec
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+   Dose in:   Silicon_1     Oxide_1 PolySilicon Oxide_1+Sil       Total
+                Silicon       Oxide PolySilicon Oxide_Silic
+      Boron  1.8761e+15  1.5941e+11  2.8873e+15  0.0000e+00  4.7636e+15
+ Phosphorus  4.8982e+13  1.0588e+09  0.0000e+00  6.3498e+11  4.9618e+13
+        Int  3.2299e+07  3.8860e+03  0.0000e+00  6.2500e+04  3.2365e+07
+        Vac  1.8934e+08  8.6552e+06  0.0000e+00  6.2500e+04  1.9805e+08
+   ICluster  2.6893e+07  0.0000e+00  0.0000e+00  6.2500e+04  2.6955e+07
+         O2  4.9927e-05  8.8837e+09  0.0000e+00  6.2500e-01  8.8837e+09
+     P2trap  4.9927e+02  1.7849e+00  0.0000e+00  5.6677e+07  5.6677e+07
+         P3  1.9787e+02  1.7849e+00  0.0000e+00  6.2500e+04  6.2700e+04
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+
+
+---------------------------------------------------------------- diffuse -----
+diffuse time= 10.00<s> temperature= 1050.00<C>
+------------------------------------------------------------------------------
+---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---
+Anneal step:	
+	Time        = 10s
+	Temperature = 1050.0C
+	Ramp rate   = 0C/s
+Mechanics:         0s   to    0.0001s   step    :    0.0001s   temp: 1050.0C
+interface list: Oxide_Silicon Gas_Silicon Oxide_PolySilicon Gas_Oxide Gas_PolySilicon 
+--- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --
+Initializing:  
+--- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --
+Initialization is done.
+--- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --
+Diffusion:         0s   to    0.0001s   step (s):    0.0001s   temp: 1050.0C
+Diffusion:         0s   to   2.5e-05s   step*(s):   2.5e-05s   temp: 1050.0C
+Diffusion:   2.5e-05s   to 5.406e-05s   step (s): 2.906e-05s   temp: 1050.0C
+Diffusion: 5.406e-05s   to  9.97e-05s   step (s): 4.565e-05s   temp: 1050.0C
+Diffusion:  9.97e-05s   to    0.0001s   step (r): 2.967e-07s   temp: 1050.0C
+Mechanics:    0.0001s   to 0.0001017s   step    : 1.678e-06s   temp: 1050.0C
+Diffusion:    0.0001s   to 0.0001017s   step (s): 1.678e-06s   temp: 1050.0C
+Mechanics: 0.0001017s   to  0.000105s   step    : 3.356e-06s   temp: 1050.0C
+Diffusion: 0.0001017s   to  0.000105s   step (s): 3.356e-06s   temp: 1050.0C
+Mechanics:  0.000105s   to 0.0001117s   step    : 6.711e-06s   temp: 1050.0C
+Diffusion:  0.000105s   to 0.0001117s   step (s): 6.711e-06s   temp: 1050.0C
+Mechanics: 0.0001117s   to 0.0001252s   step    : 1.342e-05s   temp: 1050.0C
+Diffusion: 0.0001117s   to 0.0001252s   step (s): 1.342e-05s   temp: 1050.0C
+Mechanics: 0.0001252s   to  0.000152s   step    : 2.685e-05s   temp: 1050.0C
+Diffusion: 0.0001252s   to  0.000152s   step (s): 2.685e-05s   temp: 1050.0C
+Mechanics:  0.000152s   to 0.0002057s   step    : 5.369e-05s   temp: 1050.0C
+Diffusion:  0.000152s   to 0.0002057s   step (s): 5.369e-05s   temp: 1050.0C
+Mechanics: 0.0002057s   to 0.0002932s   step    :  8.75e-05s   temp: 1050.0C
+Diffusion: 0.0002057s   to 0.0002932s   step (s):  8.75e-05s   temp: 1050.0C
+Mechanics: 0.0002932s   to 0.0003893s   step    : 9.612e-05s   temp: 1050.0C
+Diffusion: 0.0002932s   to 0.0003893s   step (s): 9.612e-05s   temp: 1050.0C
+Mechanics: 0.0003893s   to 0.0005253s   step    :  0.000136s   temp: 1050.0C
+Diffusion: 0.0003893s   to 0.0005253s   step (s):  0.000136s   temp: 1050.0C
+Mechanics: 0.0005253s   to 0.0007275s   step    : 0.0002022s   temp: 1050.0C
+Diffusion: 0.0005253s   to 0.0007275s   step (s): 0.0002022s   temp: 1050.0C
+Mechanics: 0.0007275s   to  0.001017s   step    : 0.0002891s   temp: 1050.0C
+Diffusion: 0.0007275s   to  0.001017s   step (s): 0.0002891s   temp: 1050.0C
+Mechanics:  0.001017s   to   0.00143s   step    : 0.0004131s   temp: 1050.0C
+Diffusion:  0.001017s   to   0.00143s   step (s): 0.0004131s   temp: 1050.0C
+Mechanics:   0.00143s   to  0.002015s   step    : 0.0005848s   temp: 1050.0C
+Diffusion:   0.00143s   to  0.002015s   step (s): 0.0005848s   temp: 1050.0C
+Mechanics:  0.002015s   to  0.002882s   step    :  0.000867s   temp: 1050.0C
+Diffusion:  0.002015s   to  0.002882s   step (s):  0.000867s   temp: 1050.0C
+Mechanics:  0.002882s   to  0.004375s   step    :  0.001493s   temp: 1050.0C
+Diffusion:  0.002882s   to  0.004375s   step (s):  0.001493s   temp: 1050.0C
+Mechanics:  0.004375s   to  0.007119s   step    :  0.002744s   temp: 1050.0C
+Diffusion:  0.004375s   to  0.007119s   step (s):  0.002744s   temp: 1050.0C
+Mechanics:  0.007119s   to   0.01208s   step    :  0.004964s   temp: 1050.0C
+Diffusion:  0.007119s   to   0.01208s   step (s):  0.004964s   temp: 1050.0C
+Mechanics:   0.01208s   to   0.02069s   step    :  0.008607s   temp: 1050.0C
+Diffusion:   0.01208s   to   0.02069s   step (s):  0.008607s   temp: 1050.0C
+Mechanics:   0.02069s   to   0.03384s   step    :   0.01315s   temp: 1050.0C
+Diffusion:   0.02069s   to   0.03384s   step (s):   0.01315s   temp: 1050.0C
+Mechanics:   0.03384s   to   0.05551s   step    :   0.02167s   temp: 1050.0C
+Diffusion:   0.03384s   to   0.05551s   step (s):   0.02167s   temp: 1050.0C
+Mechanics:   0.05551s   to   0.08312s   step    :   0.02761s   temp: 1050.0C
+Diffusion:   0.05551s   to   0.08312s   step (s):   0.02761s   temp: 1050.0C
+Mechanics:   0.08312s   to    0.1084s   step    :   0.02529s   temp: 1050.0C
+Diffusion:   0.08312s   to    0.1084s   step (s):   0.02529s   temp: 1050.0C
+Mechanics:    0.1084s   to    0.1377s   step    :   0.02928s   temp: 1050.0C
+Diffusion:    0.1084s   to    0.1377s   step (s):   0.02928s   temp: 1050.0C
+Mechanics:    0.1377s   to    0.1684s   step    :   0.03071s   temp: 1050.0C
+Diffusion:    0.1377s   to    0.1684s   step (s):   0.03071s   temp: 1050.0C
+Mechanics:    0.1684s   to     0.217s   step    :   0.04856s   temp: 1050.0C
+Diffusion:    0.1684s   to     0.217s   step (s):   0.04856s   temp: 1050.0C
+Mechanics:     0.217s   to    0.2979s   step    :   0.08092s   temp: 1050.0C
+Diffusion:     0.217s   to    0.2979s   step (s):   0.08092s   temp: 1050.0C
+Mechanics:    0.2979s   to     0.402s   step    :    0.1041s   temp: 1050.0C
+Diffusion:    0.2979s   to     0.402s   step (s):    0.1041s   temp: 1050.0C
+Mechanics:     0.402s   to    0.5338s   step    :    0.1317s   temp: 1050.0C
+Diffusion:     0.402s   to    0.5338s   step (s):    0.1317s   temp: 1050.0C
+Mechanics:    0.5338s   to    0.6967s   step    :    0.1629s   temp: 1050.0C
+Diffusion:    0.5338s   to    0.6967s   step (s):    0.1629s   temp: 1050.0C
+Diffusion:    0.5338s   to    0.5745s   step*(s):   0.04073s   temp: 1050.0C
+Diffusion:    0.5745s   to    0.6493s   step (s):   0.07486s   temp: 1050.0C
+Diffusion:    0.6493s   to    0.6967s   step (r):   0.04732s   temp: 1050.0C
+Mechanics:    0.6967s   to    0.7421s   step    :   0.04546s   temp: 1050.0C
+Diffusion:    0.6967s   to    0.7421s   step (s):   0.04546s   temp: 1050.0C
+Mechanics:    0.7421s   to    0.8158s   step    :   0.07364s   temp: 1050.0C
+Diffusion:    0.7421s   to    0.8158s   step (s):   0.07364s   temp: 1050.0C
+Mechanics:    0.8158s   to    0.9318s   step    :     0.116s   temp: 1050.0C
+Diffusion:    0.8158s   to    0.9318s   step (s):     0.116s   temp: 1050.0C
+Mechanics:    0.9318s   to     1.132s   step    :    0.2006s   temp: 1050.0C
+Diffusion:    0.9318s   to     1.132s   step (s):    0.2006s   temp: 1050.0C
+Mechanics:     1.132s   to     1.462s   step    :    0.3297s   temp: 1050.0C
+Diffusion:     1.132s   to     1.462s   step (s):    0.3297s   temp: 1050.0C
+Mechanics:     1.462s   to     1.966s   step    :    0.5036s   temp: 1050.0C
+Diffusion:     1.462s   to     1.966s   step (s):    0.5036s   temp: 1050.0C
+Mechanics:     1.966s   to     2.661s   step    :    0.6951s   temp: 1050.0C
+Diffusion:     1.966s   to     2.661s   step (s):    0.6951s   temp: 1050.0C
+Mechanics:     2.661s   to     3.631s   step    :    0.9699s   temp: 1050.0C
+Diffusion:     2.661s   to     3.631s   step (s):    0.9699s   temp: 1050.0C
+Mechanics:     3.631s   to     5.076s   step    :     1.445s   temp: 1050.0C
+Diffusion:     3.631s   to     5.076s   step (s):     1.445s   temp: 1050.0C
+Mechanics:     5.076s   to     7.394s   step    :     2.319s   temp: 1050.0C
+Diffusion:     5.076s   to     7.394s   step (s):     2.319s   temp: 1050.0C
+Mechanics:     7.394s   to        10s   step    :     2.606s   temp: 1050.0C
+Diffusion:     7.394s   to        10s   step (s):     2.606s   temp: 1050.0C
+
+Elapsed time for diffuse 1.8212e+02s
+
+Updating strain after the last diffusion step.
+Mechanics:        10s   to        10s   step    :     1e-15s   temp: 1050.0C
+----------------------------------------------------------------- struct -----
+struct tdr= "nmos2"
+------------------------------------------------------------------------------
+Points: 19786
+Nodes: 20716
+Edges: 60047
+Faces: 39340
+Volumes: 0
+
+Writing file nmos2_fps.tdr...done
+
+---------------------------------------------------------------- deposit -----
+deposit time= 1.00<min> type= "isotropic" rate= {0.0600<um/min>} material= {Nitride}
+------------------------------------------------------------------------------
+MGoals time: 0.320021
+
+Updating sprocess mesh before Etch/Depo relax.
+Generating SnMesh mesh... 
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (0.5 0.8)] at region=Silicon_1
+nVerts = 797  nTris = 801  nRegs = 10
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min area: 6.96537e-05  max area: 0.141029  min edge length : 6.96537e-05
+total area  : 6.22405 interface area: 2.93996
+total volume: 0.889745
+Conformal? true
+Are all boundaries on bbox? true
+==================================================================================
+SnMesh time: 0.379359
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %    1   3   1   4  24  24   4   1   3  34  .   .   .   .   .   .   .     
+---------------------------------------------------------------------------------
+minAngle: 0.280233  maxAngle: 159.221
+nVerts = 19918  nTris = 39600  nMats = 5
+max connectivity (tris per node): 27 [near (-0.229172 0.525)]
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min edgeLength: 6.96537e-05  [near (-0.215176 0.550019)]
+min volume: 6.41735e-08  max volume: 0.00124221  Total volume: 0.548968
+bbox  volume: 0.673636
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 0.00142795
+Initializing sprocess...time: 0.07863
+Interpolating...elapsed time: 0.14
+Mechanics:         0s   to         1s   step    :         1s   temp: 26.9C->26.9C
+------------------------------------------------------------------- etch -----
+etch time= 1.00<min> rate= {0.0840<um/min>} type= "anisotropic" material= {Nitride}
+------------------------------------------------------------------------------
+MGoals time: 0.370955
+
+Updating sprocess mesh before Etch/Depo relax.
+Generating SnMesh mesh... 
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (0.000816615 0.559989)] at region=Nitride_1
+nVerts = 793  nTris = 797  nRegs = 11
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min area: 6.96537e-05  max area: 0.141029  min edge length : 6.96537e-05
+total area  : 5.46005 interface area: 2.17596
+total volume: 0.620599
+Conformal? true
+Are all boundaries on bbox? true
+==================================================================================
+SnMesh time: 0.373246
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %    1   3   1   4  24  24   4   1   3  33  .   .   .   .   .   .         
+---------------------------------------------------------------------------------
+minAngle: 0.209567  maxAngle: 152.697
+nVerts = 19924  nTris = 39614  nMats = 5
+max connectivity (tris per node): 35 [near (-0.141029 0.525)]
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min edgeLength: 6.96537e-05  [near (-0.131176 0.550019)]
+min volume: 6.41735e-08  max volume: 0.00124221  Total volume: 0.499532
+bbox  volume: 0.673636
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 0.00142795
+Initializing sprocess...time: 0.075764
+Interpolating...elapsed time: 0.13
+Mechanics:         0s   to         1s   step    :         1s   temp: 26.9C->26.9C
+
+----------------------------------------------------------------- struct -----
+struct tdr= "nmos3"
+------------------------------------------------------------------------------
+Points: 19924
+Nodes: 21072
+Edges: 60673
+Faces: 39614
+Volumes: 0
+
+Writing file nmos3_fps.tdr...done
+
+---------------------------------------------------------------- deposit -----
+deposit time= 1.00<min> type= "isotropic" rate= {0.0300<um/min>} material= {Aluminum}
+------------------------------------------------------------------------------
+MGoals time: 0.720584
+
+Updating sprocess mesh before Etch/Depo relax.
+Generating SnMesh mesh... 
+
+=================================  brep2d quality  =====================================
+minAngle: 89.9928  [near (-0.211925 0)] at region=Aluminum_1
+nVerts = 893  nTris = 898  nRegs = 14
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min area: 6.96537e-05  max area: 0.141029  min edge length : 6.96537e-05
+total area  : 6.38907 interface area: 3.10498
+total volume: 0.653463
+Conformal? true
+Are all boundaries on bbox? true
+==================================================================================
+SnMesh time: 0.381686
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %    1   3   1   4  24  24   4   1   3  34  .   .   .   .   .   .         
+---------------------------------------------------------------------------------
+minAngle: 0.209567  maxAngle: 152.697
+nVerts = 20145  nTris = 40055  nMats = 6
+max connectivity (tris per node): 35 [near (-0.141029 0.525)]
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min edgeLength: 6.96537e-05  [near (-0.131176 0.550019)]
+min volume: 4.38009e-08  max volume: 0.00124221  Total volume: 0.527609
+bbox  volume: 0.673636
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 0.00142795
+Initializing sprocess...time: 0.083603
+Interpolating...elapsed time: 0.17
+Mechanics:         0s   to         1s   step    :         1s   temp: 26.9C->26.9C
+------------------------------------------------------------------- mask -----
+mask name= "contacts_mask" left= 0.600<um> right= 0.700<um>
+------------------------------------------------------------------------------
+------------------------------------------------------------------- etch -----
+etch time= 1.00<min> mask= "contacts_mask" rate= {0.250<um/min>} type= "anisotropic" material= {Aluminum}
+------------------------------------------------------------------------------
+MGoals time: 0.365371
+
+Updating sprocess mesh before Etch/Depo relax.
+Generating SnMesh mesh... 
+
+=================================  brep2d quality  =====================================
+minAngle: 89.0739  [near (-0.029109 0.6)] at region=Aluminum_1
+nVerts = 812  nTris = 817  nRegs = 15
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min area: 6.96537e-05  max area: 0.141029  min edge length : 6.96537e-05
+total area  : 5.61986 interface area: 2.33577
+total volume: 0.713575
+Conformal? true
+Are all boundaries on bbox? true
+==================================================================================
+SnMesh time: 0.377811
+
+========================  tri-grid quality (Gas excluded)  =======================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %    1   3   1   4  24  24   4   1   3  33  .   .   .   .   .   .         
+---------------------------------------------------------------------------------
+minAngle: 0.209567  maxAngle: 152.697
+nVerts = 19934  nTris = 39634  nMats = 6
+max connectivity (tris per node): 35 [near (-0.141029 0.525)]
+bmin: 0.5 0
+bmax: -0.342045 0.8
+min edgeLength: 6.96537e-05  [near (-0.131176 0.550019)]
+min volume: 6.41735e-08  max volume: 0.00124221  Total volume: 0.502521
+bbox  volume: 0.673636
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: Oxide_1  Total volume: 0.00142795
+Initializing sprocess...time: 0.082121
+Interpolating...elapsed time: 0.17
+Mechanics:         0s   to         1s   step    :         1s   temp: 26.9C->26.9C
+
+----------------------------------------------------------------- struct -----
+struct tdr= "nmos4"
+------------------------------------------------------------------------------
+Points: 19934
+Nodes: 21130
+Edges: 60747
+Faces: 39634
+Volumes: 0
+
+Writing file nmos4_fps.tdr...done
+
+-------------------------------------------------------------- transform -----
+transform left reflect
+------------------------------------------------------------------------------
+Time for adding meshes: 0.09
+Time for copying data: 0.04
+Time for merging regions: 0.1
+---------------------------------------------------------------- contact -----
+contact Silicon name= "body" bottom
+------------------------------------------------------------------------------
+---------------------------------------------------------------- contact -----
+contact Aluminum name= "source" xlo= -0.0400<um> xhi= 0.0400<um> ylo= -0.800<um> yhi= -0.550<um> box
+------------------------------------------------------------------------------
+---------------------------------------------------------------- contact -----
+contact Aluminum name= "drain" xlo= -0.0400<um> xhi= 0.0400<um> ylo= 0.550<um> yhi= 0.800<um> box
+------------------------------------------------------------------------------
+---------------------------------------------------------------- contact -----
+contact PolySilicon name= "gate" xlo= -0.300<um> xhi= 0.0400<um> ylo= -0.600<um> yhi= 0.600<um> box
+------------------------------------------------------------------------------
+----------------------------------------------------------------- struct -----
+struct tdr= "nmos_final"
+------------------------------------------------------------------------------
+Interpolating...elapsed time: 0.26
+Points: 39752
+Nodes: 42683
+Edges: 121923
+Faces: 79268
+Volumes: 0
+
+Writing file nmos_final_fps.tdr...done
+
+------------------------------------------------------------------------------
+Summary:
+Anneal time stepping:
+  reaction/mechanics steps=72 minimum=2.4000e+02s maximum=1.0000e+38s
+  diffusion steps=79 minimum=2.9674e-07s maximum=1.3321e+02s
+Edge/Face swapping:
+ calls=4 flips=0
+Grid cleanup: 
+ SAV=2
+ calls=31 done=2
+------------------------------------------------------------------------------
+License features used:
+    sprocess_all
+    sprocess2d_all
+------------------------------------------------------------------------------
+
+Peak memory usage: 1234 MB
+
+------------------------------------------------------------------------------
+
+Elapsed Time:	00:03:29
+User Time:	00:03:28
+CPU Time:	00:03:26
+
+Detailed CPU time report:
+
+146.76 sec (70.9%) Solver(PDE). (845 calls).
+13.88 sec (6.7%) Diffusion step time. (72 calls).
+9.88 sec (4.8%) Store nodal values: Serial. (5929 calls).
+5.16 sec (2.5%) Serial mode assembly. (1260 calls).
+4.49 sec (2.2%) Solver(Mechanics) (81 calls).
+4.36 sec (2.1%) implant command (334 calls).
+3.33 sec (1.6%) Mechanics step (72 calls).
+2.64 sec (1.3%) solution command (110082 calls).
+2.23 sec (1.1%) struct command (5 calls).
+1.94 sec (0.9%) SnMesh meshing (9 calls).
+1.83 sec (0.9%) mgoals (8 calls).
+1.75 sec (0.8%) Mechanics assembly (serial mode) (81 calls).
+1.39 sec (0.7%) Mechanics preassembly (81 calls).
+
+Detailed elapsed time report:
+
+146.89 sec (70.9%) Solver(PDE). (845 calls).
+13.88 sec (6.7%) Diffusion step time. (72 calls).
+9.89 sec (4.8%) Store nodal values: Serial. (5929 calls).
+5.16 sec (2.5%) Serial mode assembly. (1260 calls).
+4.50 sec (2.2%) Solver(Mechanics) (81 calls).
+4.36 sec (2.1%) implant command (334 calls).
+3.33 sec (1.6%) Mechanics step (72 calls).
+2.64 sec (1.3%) solution command (110082 calls).
+2.22 sec (1.1%) struct command (5 calls).
+1.94 sec (0.9%) SnMesh meshing (9 calls).
+1.83 sec (0.9%) mgoals (8 calls).
+1.75 sec (0.8%) Mechanics assembly (serial mode) (81 calls).
+1.39 sec (0.7%) Mechanics preassembly (81 calls).

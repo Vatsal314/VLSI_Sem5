@@ -1,0 +1,16 @@
+09:38:30 Oct 07 2025 <pmos> submitted to the batch system
+09:38:31 Oct 07 2025     job 1 <sprocess> started on host 'tcadpc04': "sprocess --max_threads 1  -u -b n1_fps.cmd"
+09:43:00 Oct 07 2025 +++ job 1 <sprocess> done: exit(0)
+09:43:03 Oct 07 2025 <pmos> done (273 sec)
+10:02:20 Oct 07 2025 <pmos> submitted to the batch system
+10:02:21 Oct 07 2025 <pmos> done (1 sec)
+10:02:55 Oct 07 2025 <pmos> submitted to the batch system
+10:02:56 Oct 07 2025 <pmos> done (1 sec)
+10:40:45 Oct 07 2025 <pmos> submitted to the batch system
+10:40:46 Oct 07 2025     job 2 <sdevice> started on host 'tcadpc04': "sdevice --max_threads 1  pp2_des.cmd"
+10:40:49 Oct 07 2025 --- job 2 <sdevice> exited abnormally: exit()
+10:40:51 Oct 07 2025 <pmos> failed
+10:41:25 Oct 07 2025 <pmos> submitted to the batch system
+10:41:26 Oct 07 2025     job 2 <sdevice> started on host 'tcadpc04': "sdevice --max_threads 1  pp2_des.cmd"
+10:57:45 Oct 07 2025 +++ job 2 <sdevice> done: exit(0)
+10:57:48 Oct 07 2025 <pmos> done (983 sec)

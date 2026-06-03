@@ -1,0 +1,112 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000                 AREA             SQUARE, CODE, READONLY
+    2 00000000         ENTRY
+    3 00000000         START
+    4 00000000 E59F0044        LDR              R0, =TABLE1
+    5 00000004 E59F1044        LDR              R1, =INP
+    6 00000008 E1A02001        MOV              R2,R1
+    7 0000000C E5911000        LDR              R1, [R1]
+    8 00000010 E1A01101        MOV              R1, R1, LSL#02
+    9 00000014 E0800001        ADD              R0, R0, R1
+   10 00000018 E5903000        LDR              R3, [R0]
+   11 0000001C E5A23004        STR              R3, [R2,#4]!
+   12 00000020         
+   13 00000020 EAFFFFFE 
+                       S       B                S
+   14 00000024 00000000 
+              00000001 
+              00000004 
+              00000009 
+              00000016 
+              00000025 
+              00000036 
+              00000049 
+              00000081 
+              00000100 TABLE1  DCD              0,1,4,9,0X16,0X25,0X36,0X49,0X8
+1,0X100
+   15 0000004C 00000000 
+              00000000         AREA             DATA1, DATA, READWRITE
+   16 00000000         
+   17 00000000 00000045 
+                       INP     DCD              0X0045
+   18 00000004                 END
+Command Line: --debug --xref --apcs=interwork --depend=.\question8.d -o.\questi
+on8.o -I"E:\MANIPAL\5th Sem\MES Lab\ARM\RV31\INC" -I"E:\MANIPAL\5th Sem\MES Lab
+\ARM\CMSIS\Include" -I"E:\MANIPAL\5th Sem\MES Lab\ARM\Inc\Philips" --predefine=
+"__EVAL SETA 1" --list=.\question8.lst question8.asm
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+ENTRY 00000000
+
+Symbol: ENTRY
+   Definitions
+      At line 2 in file question8.asm
+   Uses
+      None
+Comment: ENTRY unused
+S 00000020
+
+Symbol: S
+   Definitions
+      At line 13 in file question8.asm
+   Uses
+      At line 13 in file question8.asm
+Comment: S used once
+SQUARE 00000000
+
+Symbol: SQUARE
+   Definitions
+      At line 1 in file question8.asm
+   Uses
+      None
+Comment: SQUARE unused
+START 00000000
+
+Symbol: START
+   Definitions
+      At line 3 in file question8.asm
+   Uses
+      None
+Comment: START unused
+TABLE1 00000024
+
+Symbol: TABLE1
+   Definitions
+      At line 14 in file question8.asm
+   Uses
+      At line 4 in file question8.asm
+Comment: TABLE1 used once
+5 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+DATA1 00000000
+
+Symbol: DATA1
+   Definitions
+      At line 15 in file question8.asm
+   Uses
+      None
+Comment: DATA1 unused
+INP 00000000
+
+Symbol: INP
+   Definitions
+      At line 17 in file question8.asm
+   Uses
+      At line 5 in file question8.asm
+Comment: INP used once
+2 symbols
+340 symbols in table

@@ -1,0 +1,51 @@
+** Generating 2d grid **
+
+Creating binary tree...done.
+Imprinting binary tree on the boundary...done.
+Optimizing boundary nodes...done.
+
+Number of vertices after binary tree generation : 
+  6671 (tree) + 411 (boundary)
+
+** Delaunizing the mesh **
+
+Creating delaunizer input...done.
+Solving edges...done 
+Optimizing elements...done. (6979 vertices)
+Fixing diagonals...done.
+
+The final mesh has: 
+    6912 points.
+   13646 elements.
+       8 regions.
+Max. connectivity = 8 located at (0.0769453;0.175781)
+
+
+==============================  tri-grid quality  ================================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   .   .    3  24   6   6  24   3   1  33  .   .   .   .   .             
+---------------------------------------------------------------------------------
+minAngle: 1.4321  maxAngle: 142.513
+nVerts = 6912  nTris = 13646  nMats = 4
+max connectivity (tris per node): 8 [near (0.0769453 0.175781)]
+bmin: -0.007 -0
+bmax: 0.3 0.5
+min edgeLength: 7.57731e-05  [near (0.0756301 0.185577)]
+min volume: 2.79519e-09  max volume: 0.000149902  Total volume: 0.15063
+bbox  volume: 0.1535
+Are all boundaries on bbox? false
+=================================================================================
+
+Smallest region: region_4_tox  Total volume: 0.00063
+Interpolating data...done.
+Saving file nmos_90nm_msh.tdr...done.
+
+===============================  Timer Report===================================
+              Total Mesh Generation Time:      0.17s       100%
+                       Rate of #Vertices:  4.08e+04
+                          Rate of #Edges:  8.26e+04
+                          Rate of #Faces:  8.05e+04
+                       Rate of #Elements:         0
+
+                            Time Covered:         0s         0%
+

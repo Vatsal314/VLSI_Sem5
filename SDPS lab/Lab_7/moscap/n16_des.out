@@ -1,0 +1,2714 @@
+
+                               Sentaurus Device 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 1994 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+	Running on machine with the following configuration:
+	Host Name: tcadpc04
+	Operating System: Linux rel. 4.18.0-425.3.1.el8.x86_64 ver. #1 SMP Fri Sep 30 11:45:06 EDT 2022
+	Machine Type: x86_64
+	Process ID: 10684
+	Number of processors: 28
+	Domain Name: (none)
+	Date: Tue Sep 23 10:46:31 2025  (IST)
+
+Parsing "/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib/Molefraction.txt"
+Inputfile = pp16_des.cmd
+Tue Sep 23 10:46:31 2025: checked out 1 sdevice license(s)
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_vsource2.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_vsource.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_pGC.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/bs_psource.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_isource.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_isource2.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_SRL1.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_sRL.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/scm/MOS_harness.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/scm/satinductor.ccf
+Parsing circuit file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/scm/ferroelectric.ccf
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/scm/ferroelectric.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/scm/satinductor.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/scm/MOS_harness.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_sRL.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_SRL1.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_isource2.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_isource.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/bs_psource.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_pGC.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_vsource.so.linux64
+Loading shared object file /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice/sd_hb_vsource2.so.linux64
+
+Input source: pp16_des.cmd
+
+===============================
+
+Output file: moscap16_3_des.log
+
+ACExtract file: moscap16_3_ac_des.plt
+
+PMIPath file: /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice
+
+CMIPath file: /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/sdevice /usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/lib/scm
+
+SPICEPath file: 
+
+no DevicePath file
+
+no CIRCUITSAVENAME file
+
+no CIRCUITLOADNAME file
+
+Numerical parameters:
+  Absolute error : 
+    Poisson : 1.0000e-03
+    eqPoisson : 1.0000e-03
+    Electron : 1.0000e-05
+    Hole : 1.0000e-05
+    Photon-Rate-Equation : 1.0000e-07
+    Photon-Phase-Equation : 1.0000e-05
+    Rate-Stabilize-Equation : 1.0000e-07
+    QW-Scattering-Equations : 1.0000e-05
+    QW-eScattering-Equation : 1.0000e-05
+    QW-hScattering-Equation : 1.0000e-05
+    Optical Problem : 1.0000e-03
+    Wavelength : 1.0000e-03
+    Bandstructure : 1.0000e-03
+    EmissionTable : 1.0000e-03
+    DephasingRates : 1.0000e-03
+    Photon Recycling : 1.0000e-03
+    Electron-Temperature : 1.0000e-04
+    Hole-Temperature : 1.0000e-04
+    Lattice-Hole-Electron-Temperature : 1.0000e-03
+    Circuit : 1.0000e-03
+    TCircuit : 1.0000e-03
+    Contact : 1.0000e-03
+    TContact : 1.0000e-03
+    Continuation : 1.0000e-03
+    eLaplace : 1.0000e-03
+    hLaplace : 1.0000e-03
+    tLaplace : 1.0000e-03
+    electron quasi-fermi-potential : 1.0000e-03
+    hole quasi-fermi-potential : 1.0000e-03
+    MonteCarlo : 1.0000e-03
+    MCPoissonPDE : 1.0000e-03
+    eQuantumPotential : 1.0000e-03
+    hQuantumPotential : 1.0000e-03
+    quasi-fermi-potential : 1.0000e-03
+    ConductiveInsulator : 1.0000e-03
+    ContactAndConductiveInsulator : 1.0000e-03
+    SingletExciton : 1.0000e-05
+    FEPolarization : 1.0000e-05
+    FEPolarizationX : 1.0000e-05
+    FEPolarizationY : 1.0000e-05
+    FEPolarizationZ : 1.0000e-05
+    FEPolDivFree : 1.0000e-03
+    eHopping : 1.0000e-03
+    hHopping : 1.0000e-03
+    HydrogenAtom : 1.0000e-03
+    HydrogenMolecule : 1.0000e-03
+    HydrogenIon : 1.0000e-03
+    HydrogenSpeciesA : 1.0000e-03
+    HydrogenSpeciesB : 1.0000e-03
+    HydrogenSpeciesC : 1.0000e-03
+    HydrogenSiliconBondOccupation : 1.0000e-03
+    TrapPDE : 1.0000e-03
+    eSHEDistribution : 1.0000e-03
+    hSHEDistribution : 1.0000e-03
+    Landau-Lifshitz-Gilbert[theta] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[phi] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[x] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[y] : 1.0000e-03
+    Landau-Lifshitz-Gilbert[z] : 1.0000e-03
+    Mechanics : 1.0000e-03
+    ExternalTransportSolver : 1.0000e-03
+    ReactionDiffusionPDE : 1.0000e-03
+    eDensity_Valley1 : 1.0000e-05
+    eDensity_Valley2 : 1.0000e-05
+    eDensity_Valley3 : 1.0000e-05
+    eDensity_Valley4 : 1.0000e-05
+    hDensity_Valley1 : 1.0000e-05
+    hDensity_Valley2 : 1.0000e-05
+    hDensity_Valley3 : 1.0000e-05
+    hDensity_Valley4 : 1.0000e-05
+    eMVTransitionRate : 1.0000e-05
+    hMVTransitionRate : 1.0000e-05
+  RelErrControl (Reference error): 
+    Poisson : 0.025852
+    eqPoisson : 1
+    Electron : 1.0000e+10
+    Hole : 1.0000e+10
+    Photon-Rate-Equation : 1.0000e-07
+    Photon-Phase-Equation : 1
+    Rate-Stabilize-Equation : 1.0000e-07
+    QW-Scattering-Equations : 1.0000e+10
+    QW-eScattering-Equation : 1.0000e+10
+    QW-hScattering-Equation : 1.0000e+10
+    Optical Problem : 1
+    Wavelength : 1
+    Bandstructure : 1
+    EmissionTable : 1
+    DephasingRates : 1
+    Photon Recycling : 1
+    Electron-Temperature : 3.0000e+02
+    Hole-Temperature : 3.0000e+02
+    Lattice-Hole-Electron-Temperature : 3.0000e+02
+    Circuit : 1
+    TCircuit : 1
+    Contact : 0.025852
+    TContact : 1
+    Continuation : 1
+    eLaplace : 1
+    hLaplace : 1
+    tLaplace : 1
+    electron quasi-fermi-potential : 0.025852
+    hole quasi-fermi-potential : 0.025852
+    MonteCarlo : 1
+    MCPoissonPDE : 1
+    eQuantumPotential : 0.025852
+    hQuantumPotential : 0.025852
+    quasi-fermi-potential : 0.025852
+    ConductiveInsulator : 1
+    ContactAndConductiveInsulator : 1
+    SingletExciton : 1.0000e+10
+    FEPolarization : 0.025852
+    FEPolarizationX : 0.025852
+    FEPolarizationY : 0.025852
+    FEPolarizationZ : 0.025852
+    FEPolDivFree : 1
+    eHopping : 0.025852
+    hHopping : 0.025852
+    HydrogenAtom : 1.0000e+10
+    HydrogenMolecule : 1.0000e+10
+    HydrogenIon : 1.0000e+10
+    HydrogenSpeciesA : 1.0000e+10
+    HydrogenSpeciesB : 1.0000e+10
+    HydrogenSpeciesC : 1.0000e+10
+    HydrogenSiliconBondOccupation : 1
+    TrapPDE : 1.0000e-05
+    eSHEDistribution : 0.025852
+    hSHEDistribution : 0.025852
+    Landau-Lifshitz-Gilbert[theta] : 1
+    Landau-Lifshitz-Gilbert[phi] : 1
+    Landau-Lifshitz-Gilbert[x] : 1
+    Landau-Lifshitz-Gilbert[y] : 1
+    Landau-Lifshitz-Gilbert[z] : 1
+    Mechanics : 1
+    ExternalTransportSolver : 1
+    ReactionDiffusionPDE : 1
+    eDensity_Valley1 : 1.0000e+10
+    eDensity_Valley2 : 1.0000e+10
+    eDensity_Valley3 : 1.0000e+10
+    eDensity_Valley4 : 1.0000e+10
+    hDensity_Valley1 : 1.0000e+10
+    hDensity_Valley2 : 1.0000e+10
+    hDensity_Valley3 : 1.0000e+10
+    hDensity_Valley4 : 1.0000e+10
+    eMVTransitionRate : 1.0000e+10
+    hMVTransitionRate : 1.0000e+10
+  Relative error : 5 digits
+  Without checked transient error
+  Max. #iterations : 20
+  LineSearchDamping=1
+  #undamped iterations : 100
+  No incomplete Newton
+  transient method : TR-BDF
+  Linear solver : blocked decomposition
+  Linear solver for AC analysis : blocked decomposition
+  Linear solver for SHEDistribution Model : Super
+  do not use extrapolation in transient/quasistationary computations
+  use complex supernodal in ac-analysis (if possible)
+  do not use smoothed PDE's in transient/quasistationary computations
+  use automatic coupling of contact/circuit stuff
+  Spice temperature: 3.0015e+02
+  Spice nominal temperature of parameter measurements: 3.0015e+02
+  Spice minimum conductance gmin: 1.0000e-12
+  Use 64 bit (double) normal precision floating point arithmetic.
+  Mininum |rhs| : 1.0000e-05
+  Maximum |rhs| (transient): 1.0000e+15
+  Maximum |rhs| (non-transient): 1.0000e+100
+  Maximum |rhs| factor : 1.0000e+10
+  Maximum |rhs| factor1 : 1.0000e+100
+  Lattice Temperature Range : (50,5.0000e+03)
+  Carrier Temperature Range : (10,8.0000e+04)
+  Simplified first order SHE of BTE will be solved
+  SHERefinementCutoff : 20
+  No user dependencies.
+  Number of assembly threads: 1 (command line max_threads)
+  Number of solver threads: 1 (command line max_threads)
+  Go serial if not enough parallel licenses are available.
+  Model: Math  Switched on
+
+Default device parameters:
+  RayTrace Boundaries:
+  Files:
+    no Boundary file
+    no Grid file
+    no Doping file
+    no MobilityDoping file
+    MIMCurrent file: pp16_des_mimcur_des.plt
+    no MIMDefects file
+    no InitialDefects file
+    no CyclicNorm file
+    no MIMBand file
+    MIMSensitivity file: pp16_des_mimsa_des.tdr
+    no Load file
+    no Save file
+    no Plot file
+    no DevFieldsName file
+    AutoNewtonPlot file: moscap16_3_%ld_des.tdr
+    no Path file
+    no Lifetime file
+    no Temperature file
+    no Current file
+    no PMIUserFields file
+    no Extraction file
+    no ModelParameters file
+    ParameterPath directories: 
+    no Piezo file
+    no mcDOS file
+    no ModeGain file
+    no Optical emission table for stimulated emission file
+    no Optical emission table for spontaneous emission file
+    no Optical emission table for photon phase change coefficient file
+    no EmissionTable file
+    no DephasingRates file
+    no OpticalFarField file
+    no OpticalIntensityPattern file
+    no SaveOpticalIntensityPattern file
+    no IlluminationSpectrum file
+    no SpectralPlot file
+    no PlotCarrierPath file
+    no OpticalSolverInput file
+    no OpticalGenerationInput file
+    no OpticalGenerationOutuput file
+    no OptGenTransientScaling file
+    no MonteCarloInput file
+    no MonteCarloOutput file
+    no ACPlot file
+-----------------------------------------------
+  Numerical parameters:
+    With avalanche derivatives
+    Using New Plot Names
+    Using old wavelength search algorithm
+    Do not reinitialize quasi Fermi potentials in quasi-stationary simulations
+    Ignore ionization integral constraints
+    Without diagonal preconditioning
+    With Scharfetter-Gummel Discretization
+    Relative error : 5 digits
+    Delta for numerical tunnelling derivatives : 1.0000e-03
+    Linear solver (submethod) : Super
+    Linear solver for AC analysis (submethod) : Super
+    Do not compute breakdown paths, ionization integrals, and Off-state Breakdown Analysis (OBA)
+    QuasiFermiPotential is used for Contact Equation
+With usage of best vertex in element (maximum element-vertex volume angle) for impact ionization models
+-----------------------------------------------
+-----------------------------------------------
+Physical models:
+  Without incomplete ionization
+  Use Si parameters
+  TATNonlocalPathNC = 0.0000e+00
+  Without SRH-Recombination
+  Without CDL-Recombination
+  With optical generation computation 
+  Without Band-to-Band-Tunneling
+  Without Auger-Recombination
+  Without Radiative Recombination
+  Without Surface-Recombination
+  Without Trap-Assisted-Auger-Recombination
+  PMI recombination models: none
+  Without thermal resistance interfaces
+  Without distributed resistance interfaces for electrons
+  Without distributed resistance interfaces for holes
+  Without Piezo
+  Without Anisotropic Material Properties
+  Without Avalanche-Generation 
+  Without Alpha Particle
+  Without Heavy Ion
+  Without polarization
+  Volume charge density: 0.0000e+00 cm^-3
+  Device Temperature = 3.0000e+02 K
+  Electron Quasi Fermi Potential: 0.0000e+00 V
+  Hole Quasi Fermi Potential: 0.0000e+00 V
+  Without MagneticField
+  With SingletExciton Barrier Type
+  Intrinsic density models:
+    default bandgap model
+    Bandgap narrowing model: Bennett/Wilson with bandgap narrowing (no Fermi)
+  default affinity model
+  default effective mass model
+  Electron mobility:
+    no Doping dependence (using constant mobility)
+    no Carrier-Carrier scattering
+    no bulk trap Coulomb scattering 
+    no E_normal dependence
+    Without ThinLayer mobility model
+    no high-field saturation
+    Einstein relation for diffusivity-mobility ratio
+    no band tail high-field mobility
+  Hole mobility:
+    no Doping dependence (using constant mobility)
+    no Carrier-Carrier scattering
+    no bulk trap Coulomb scattering 
+    no E_normal dependence
+    Without ThinLayer mobility model
+    no high-field saturation
+    Einstein relation for diffusivity-mobility ratio
+    no band tail high-field mobility
+  Energy relaxation time model: according to formula in parameter file
+  Schottky resistance model: default bult-in model
+  Lattice thermal conductivity model: according to formula in parameter file
+  Metal Resistivity model: according to formula in parameter file
+  Thermo Electric Power model: according to formula in parameter file
+  Metal Thermo Electric Power model: MetalThermoElectricPower model not defined
+  Lattice heat capacity model: temperature dependent
+  no piezoelectric polarization model
+  Without default parameters from file (use built-in default parameters)
+-----------------------------------------------
+Process information for extraction purposes:
+  none
+Plot variables:
+  eDensity
+  hDensity
+  TotalCurrentDensity/Vector
+  eCurrentDensity/Vector
+  hCurrentDensity/Vector
+  eMobility
+  hMobility
+  eVelocity
+  hVelocity
+  eQuasiFermiPotential
+  hQuasiFermiPotential
+  eTemperature
+  LatticeTemperature
+  ElectricField/Vector
+  ElectrostaticPotential
+  SpaceCharge
+  DopingConcentration
+  DonorConcentration
+  AcceptorConcentration
+  SRHRecombination
+  Band2BandGeneration
+  ImpactIonization
+  eImpactIonization
+  hImpactIonization
+  eGradQuasiFermi/Vector
+  hGradQuasiFermi/Vector
+  eEparallel
+  hEparallel
+  eEnormal
+  hEnormal
+  BandGap
+  BandgapNarrowing
+  ElectronAffinity
+  ConductionBandEnergy
+  ValenceBandEnergy
+  eQuantumPotential
+
+------------------------------------------------
+NoisePlot variables:
+  none
+Plot groups:
+  none
+
+------------------------------------------------
+CurrentPlot variables:
+  none
+------------------------------------------------
+CarrierPathPlot variables:
+  none
+------------------------------------------------
+Devices:
+Device MOS:
+Parameters
+Electrodes:
+  "gate" : 0.0000e+00 V (Ohmic), area factor : 1
+  "body" : 0.0000e+00 V (Ohmic), area factor : 1
+RayTrace Boundaries:
+Files:
+  Grid file: moscap_n3_fps.tdr
+  MIMCurrent file: pp16_des_mimcur_des.plt
+  MIMSensitivity file: pp16_des_mimsa_des.tdr
+  Plot file: moscap_N_3 (extension see below)
+  AutoNewtonPlot file: moscap_N_3_%ld_des.tdr
+  Current file: moscap_des.plt
+-----------------------------------------------
+Numerical parameters:
+With usage of best vertex in element (maximum element-vertex volume angle) for impact ionization models
+-----------------------------------------------
+-----------------------------------------------
+Physical models:
+  With SRH-Recombination
+    Without field dependent lifetimes
+    With doping dependent lifetimes
+    With temperature dependent lifetimes (power law)
+  Without thermal resistance interfaces
+  Without distributed resistance interfaces for electrons
+  Without distributed resistance interfaces for holes
+  Fermi Statistic 
+  Intrinsic density models:
+    default bandgap model
+    Bandgap narrowing model: OldSlotboom with bandgap narrowing (Fermi)
+  Electron mobility:
+    Doping dependence:
+      Default
+    E_normal dependence:
+      Lombardi
+    High-field mobility: Caughey-Thomas saturation model, using gradient quasi-Fermi potential
+  Hole mobility:
+    Doping dependence:
+      Default
+    E_normal dependence:
+      Lombardi
+    High-field mobility: Caughey-Thomas saturation model, using gradient quasi-Fermi potential
+-----------------------------------------------
+
+------------------------------------------------
+
+------------------------------------------------
+------------------------------------------------
+CarrierPathPlot variables:
+  none
+------------------------------------------------
+Systems:
+System :
+DEVICE MOS_harness
+  PARAMETERS 
+END DEVICE
+DEVICE ferroelectric
+  PARAMETERS 
+    A = 1
+    Cint = 2.5e+07
+    T = 300
+    Tc = 665.7
+    alpha = 1
+    alpha0 = 0
+    beta = 0
+    gamma = 0
+    rho = 0
+    t = 1
+END DEVICE
+DEVICE satinductor
+  PARAMETERS 
+    Ms = 1.6e+06
+    N = 1
+    a = 1100
+    ae = 1
+    alpha = 0.0016
+    c = 0.17
+    k = 400
+    le = 1
+    lg = 0
+    ue = 0
+END DEVICE
+PSET MOS_harness_pset
+  PARAMETERS 
+END PSET
+PSET ferroelectric_pset
+  PARAMETERS 
+    A = 1e-08
+    Cint = 2.5e+07
+    T = 300
+    Tc = 665.7
+    alpha = -4e+07
+    alpha0 = 0
+    beta = -5e+06
+    gamma = 5e+07
+    rho = 0
+    t = 0.06
+END PSET
+PSET satinductor_pset
+  PARAMETERS 
+    Ms = 1.6e+06
+    N = 1
+    a = 1100
+    ae = 1
+    alpha = 0.0016
+    c = 0.17
+    k = 400
+    le = 1
+    lg = 0
+    ue = 0
+END PSET
+MOS nmos1 ( body=b gate=g ){
+RayTrace Boundaries:
+With usage of best vertex in element (maximum element-vertex volume angle) for impact ionization models
+-----------------------------------------------
+Physical models:
+  Without thermal resistance interfaces
+  Without distributed resistance interfaces for electrons
+  Without distributed resistance interfaces for holes
+-----------------------------------------------
+
+------------------------------------------------
+
+------------------------------------------------
+------------------------------------------------
+CarrierPathPlot variables:
+  none
+------------------------------------------------
+    }
+Vsource_pset vb ( b 0 ){
+	dc	= 0.0000e+00
+}
+Vsource_pset vg ( g 0 ){
+	dc	= 0.0000e+00
+}
+
+
+Solve BEGIN:
+ Poisson
+Coupled ( Digits : 5, Max. #iterations : 20, 
+    Solver : blocked decomposition,
+    #undamped iterations : 100 
+    )
+    { Poisson Electron Hole } 
+Quasistationary ( Digits : 5, Max. #iterations : 20, 
+      Initial step in t : 0.1, 
+      Minimum step in t : 1.0000e-05, Maximum step in t : 0.5, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Circuit element vg.dc : -3.0000e+00V
+    )
+  {
+    Coupled ( Digits : 5, Max. #iterations : 20, 
+        Solver : blocked decomposition,
+        #undamped iterations : 100 
+        )
+        { Poisson Electron Hole } 
+  }
+Quasistationary ( Digits : 5, Max. #iterations : 20, 
+      Initial step in t : 0.01, 
+      Minimum step in t : 1.0000e-05, Maximum step in t : 0.05, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Circuit element vg.dc : 3V
+    )
+  {
+    ACCoupled ( Digits : 5, Max. #iterations : 20, 
+          Solver : blocked decomposition,
+          AC Solver : blocked decomposition,
+          #undamped iterations : 100 ,
+          StartFrequency: 1.0000e+06, EndFrequency: 1.0000e+06, 
+          NumberOfPoints: 1 Mode: Decade, 
+          Node(g, b) 
+          Exclude(vg, vb) 
+
+          ACCompute (
+           Time (fixed times:
+               0.0000e+00 0.025 0.05 0.075 0.1
+               0.125 0.15 0.175 0.2 0.225
+               0.25 0.275 0.3 0.325 0.35
+               0.375 0.4 0.425 0.45 0.475
+               0.5 0.525 0.55 0.575 0.6
+               0.625 0.65 0.675 0.7 0.725
+               0.75 0.775 0.8 0.825 0.85
+               0.875 0.9 0.925 0.95 0.975
+               1) )
+        )
+      { Poisson Electron Hole }
+  }
+Solve END
+
+===============================
+
+Reading device instance 'nmos1'
+Reading grid 'moscap_n3_fps.tdr' ... 
+  coordinate system: UCS, 3d_sprocess (x is device down direction)
+  use coordinate system as is (no transformation)
+  Number of grid points is 42506.
+done.
+
+Adding interfaces and contacts .... done.
+
+Computing edges ...
+  Number of edges: 128147
+done.
+Computing boxes ...
+
+  CVPL_AverageBoxMethod = TRUE 
+   
+  Boxmethod Parallel Computing: nbThreads = 1 
+
+  Computing Delaunay coefficients ...   done.
+  Delaunay coefficients time: (wallclock = 0.0000e+00 s, tcpu = 0.0000e+00 s)
+
+  Parallel Computing Voronoi faces, coefficients, and measures ... 
+  CVPL_Algorithm = TRUE 
+
+    Computing Obtuse Elements ... 
+     Obtuse Elements time:  tcpu = 0.0000e+00 s
+      New Parameters time: (wallclock = 0.0000e+00 s, tcpu = 0.0000e+00 s)
+
+Info for all regions (NumberOfRegions = 4):
+        ElementWithMinVolume( 76266) Vertex0(  699)( 6.694817e-04, 3.500000e-01) Volume = 8.474083e-08 um3 (3.35e-07 from TotalVolume)
+          ElementWithMinEdge( 76000) Vertex0(  168)( 6.694817e-04, 8.400000e-02) Length = 1.694817e-04 um
+              MaxFlatElement( 83901) Vertex0(42456)(-6.180701e-03, 2.890000e-01)  Angle = 9.000000e+01 degrees
+         ElementWithMinAngle(  1780) Vertex0( 1032)( 5.000000e-01, 3.720000e-01)  Angle = 1.150437e+00 degrees
+   ElementWithMaxQualityEdge(  1710) Vertex0( 1032)( 5.000000e-01, 3.490000e-01)    R/L = 2.490342e+01 
+ ElementWithMaxQualityHeight(  1710) Vertex0( 1032)( 5.000000e-01, 3.490000e-01)    R/H = 2.490844e+01 
+
+Info for semiconductor regions (NumberOfRegions = 1):
+        ElementWithMinVolume(  1128) Vertex0(  697)( 6.694817e-04, 3.490000e-01) Volume = 1.652592e-07 um3 (6.54e-07 from TotalVolume)
+          ElementWithMinEdge(   332) Vertex0(  166)( 1.000000e-03, 8.300000e-02) Length = 3.305183e-04 um
+              MaxFlatElement( 67855) Vertex0(34401)( 6.000000e-03, 6.000000e-03)  Angle = 9.000000e+01 degrees
+         ElementWithMinAngle(  1780) Vertex0( 1032)( 5.000000e-01, 3.720000e-01)  Angle = 1.150437e+00 degrees
+   ElementWithMaxQualityEdge(  1710) Vertex0( 1032)( 5.000000e-01, 3.490000e-01)    R/L = 2.490342e+01 
+ ElementWithMaxQualityHeight(  1710) Vertex0( 1032)( 5.000000e-01, 3.490000e-01)    R/H = 2.490844e+01 
+
+   NumberOfEdges              = 128147 
+   NumberOfGeometricalEdges   = 126505 
+   NumberOfDoubleEdges        =      0 
+   MaxNumberOfEdgesPerVertex  =      6; vertex(0) = ( 4.058187e-01,  1.000000e-03) [um]
+   MaxNumberOfElementsPerEdge =      2; edge(0) = (0, 30999) 
+                                        vertex(0) = ( 4.058187e-01,  1.000000e-03) [um]
+                                        vertex(30999) = ( 4.058187e-01,  0.000000e+00) [um]
+
+                        NumberOfVertices =  43329 
+                        NumberOfElements =  84000 
+                       NumberOfTriangles =  84000  (100.00 %)
+                      NumberOfRectangles =      0  ( 0.00 %)
+                  NumberOfObtuseElements =      0  ( 0.00 %)
+
+  VertexWithMaxMeasure( 1075)( 4.502032e-01, 3.710000e-01)
+  MaxVertMeasure(4.709065e-05)/VertVolume(2.219225e-05) = 2.12e+00
+
+
+/-------- Region non-Delaunay elements --------------------------------------------------------------------
+ Region         Volume      BoxMethodVolume  DeltaVolume  Elements  non-Delaunay      non-DelaunayVolume 
+  name           [um2]          [um2]           [%]                   Elements              [um2]   [%]   
+ ----------------------------------------------------------------------------------------------------------
+ Silicon_1   1.9973221e-01  1.9973221e-01     4.6e-10     68000       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ Gas_1       4.6001576e-02  4.6001576e-02     1.2e-11      8000       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ Oxide_1     1.0085749e-03  1.0085749e-03     2.7e-12      4000       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ Aluminum_1  5.9996235e-03  5.9996235e-03     7.1e-12      4000       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+ ..........................................................................................................
+ Total       2.5274198e-01  2.5274198e-01     4.0e-10     84000       0 ( 0.00 %)   0.0000000e+00 ( 0.0000) 
+\----------------------------------------------------------------------------------------------------------
+    done.
+  done.
+  (times: wallclock = 0.03 s, tcpu = 0.04 s)
+done.
+Reading doping 'moscap_n3_fps.tdr' ...
+done.
+done.
+
+
+=======
+Region: "Aluminum_1"
+  (material is "Aluminum")
+=======
+  Using lattice crystal coordinate system from TDR file:
+    slice.angle                   : -9.0000e+01 [deg]
+    wafer.orient, vertical.orient : (0, 0, 1)
+    flat.orient, horizontal.orient: [1, 1, 0]
+    miscut.tilt                   : 0.0000e+00 [deg]
+    miscut.toward                 : [1, 1, 0]
+    lattice.system                : cubic
+    polytype                      : 4H
+    lattice.const                 : 4.0500e-08 [cm]
+    lattice.const.b               : 4.0500e-08 [cm]
+    lattice.const.c               : 4.0500e-08 [cm]
+    unit cell angles: alpha = 90, beta = 90, gamma = 90 [deg]
+    effective LatticeParameters:
+      X = (0.0000e+00, 0.0000e+00, -1.0000e+00)
+      Y = (-7.0711e-01, 0.707107, 0.0000e+00)
+      Z = (0.707107, 0.707107, 0.0000e+00)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "Gas_1"
+  (material is "Gas")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "Oxide_1"
+  (material is "Oxide")
+=======
+  Using default lattice crystal coordinate system:
+    effective LatticeParameters:
+      X = (1, 0.0000e+00, 0.0000e+00)
+      Y = (0.0000e+00, 1, 0.0000e+00)
+      Z = (0.0000e+00, 0.0000e+00, 1)
+  Constants are not modified and equal to default ones
+
+=======
+Region: "Silicon_1"
+  (material is "Silicon")
+=======
+  Using lattice crystal coordinate system from TDR file:
+    slice.angle                   : -9.0000e+01 [deg]
+    wafer.orient, vertical.orient : (0, 0, 1)
+    flat.orient, horizontal.orient: [1, 1, 0]
+    miscut.tilt                   : 0.0000e+00 [deg]
+    miscut.toward                 : [1, 1, 0]
+    lattice.system                : cubic
+    polytype                      : Zincblende
+    lattice.const                 : 5.4310e-08 [cm]
+    lattice.const.b               : 5.4310e-08 [cm]
+    lattice.const.c               : 5.4310e-08 [cm]
+    unit cell angles: alpha = 90, beta = 90, gamma = 90 [deg]
+    effective LatticeParameters:
+      X = (0.0000e+00, 0.0000e+00, -1.0000e+00)
+      Y = (-7.0711e-01, 0.707107, 0.0000e+00)
+      Z = (0.707107, 0.707107, 0.0000e+00)
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "Gas_1/Aluminum_1"
+  (material interface is "Gas/Aluminum")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "Oxide_1/Aluminum_1"
+  (material interface is "Oxide/Aluminum")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "Gas_1/Oxide_1"
+  (material interface is "Gas/Oxide")
+================
+  Constants are not modified and equal to default ones
+
+================
+RegionInterface: "Silicon_1/Oxide_1"
+  (material interface is "Silicon/Oxide")
+================
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "body"
+==========
+  Constants are not modified and equal to default ones
+
+==========
+Electrode: "gate"
+==========
+  Constants are not modified and equal to default ones
+
+
+Acceptor and donor concentrations (AcceptorConcentration, DonorConcentration):
+    computed based on the following species from the doping file:
+        BoronActiveConcentration (acceptor)
+Net doping concentration (DopingConcentration):
+    obtained from doping file
+Total doping concentration (TotalConcentration):
+    recomputed from acceptor and donor concentrations
+
+
+Done reading device instance 'nmos1'
+
+With Constant Reference Potential:
+  The Constant Reference Potential: 4.62578
+
+===============================
+Starting solve of next problem:
+ Poisson
+===============================
+
+Computing poisson-equation 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.17e+01                                                      0.01
+    1      2.23e-01   1.00e+00   2.04e+01   1.72e+05    0         1      0.08
+    2      6.45e-02   1.00e+00   6.30e-01   1.07e+04    0         1      0.14
+    3      1.49e-02   1.00e+00   4.83e-01   4.00e+03    0         1      0.20
+    4      2.17e-03   1.00e+00   2.85e-01   2.56e+03    0         1      0.26
+    5      8.59e-05   1.00e+00   6.91e-02   6.44e+02    0         1      0.32
+    6      1.60e-07   1.00e+00   2.94e-03   2.77e+01    0         1      0.38
+Finished, because...
+|RHS| less than 1.0000E-05.
+
+Accumulated times:
+Assembly time:        0.08 s
+Solve time:      0.30 s
+Total time:      0.38 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      5.075E-33    -5.075E-33    0.000E+00
+ gate         0.000E+00    0.000E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+===============================
+Starting solve of next problem:
+Coupled ( Digits : 5, Max. #iterations : 20, 
+    Solver : blocked decomposition,
+    #undamped iterations : 100 
+    )
+    { Poisson Electron Hole } 
+===============================
+
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.87e-06                                                      0.27
+    1      2.94e-03   1.00e+00   5.08e-06   2.93e-01    0         3      1.72
+Finished, because...
+Error smaller than 1 ( 2.9306E-01 ).
+
+Accumulated times:
+Assembly time:        0.61 s
+Solve time:      1.11 s
+Total time:      1.72 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      9.281E-27    -9.281E-27    0.000E+00
+ gate         0.000E+00    0.000E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+===============================
+Starting solve of next problem:
+Quasistationary ( Digits : 5, Max. #iterations : 20, 
+      Initial step in t : 0.1, 
+      Minimum step in t : 1.0000e-05, Maximum step in t : 0.5, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Circuit element vg.dc : -3.0000e+00V
+    )
+  {
+    Coupled ( Digits : 5, Max. #iterations : 20, 
+        Solver : blocked decomposition,
+        #undamped iterations : 100 
+        )
+        { Poisson Electron Hole } 
+  }
+===============================
+
+Computing step from t=0.0000e+00 to t=0.1 (Stepsize: 0.1) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.73e+10                                                      0.25
+    1      3.45e+06   1.00e+00   3.54e+00   9.62e+06    0         3      1.71
+    2      5.84e+05   1.00e+00   3.74e+00   1.48e+08    0         3      3.16
+    3      6.01e+03   1.00e+00   2.36e+00   5.00e+04    0         3      4.62
+    4      3.11e+03   1.00e+00   2.50e-01   2.46e+04    0         3      6.07
+    5      1.29e+03   1.00e+00   1.01e-02   9.02e+02    0         3      7.52
+    6      3.85e+02   1.00e+00   7.50e-04   7.43e+01    0         3      8.96
+    7      2.50e+01   1.00e+00   1.02e-05   1.02e+00    0         3     10.40
+    8      7.19e-02   1.00e+00   3.49e-07   3.48e-02    0         3     11.83
+Finished, because...
+Error smaller than 1 ( 3.4844E-02 ).
+
+Accumulated times:
+Assembly time:        3.02 s
+Solve time:      8.80 s
+Total time:     11.83 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -3.507E-29     3.507E-29    0.000E+00
+ gate        -3.000E-01   -3.000E-01      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.1 to t=0.216 (Stepsize: 0.116) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      4.33e+10                                                      0.01
+    1      1.82e+05   1.00e+00   7.39e+00   4.58e+07    0         3      1.47
+    2      1.22e+03   1.00e+00   5.20e+00   6.83e+05    0         3      2.92
+    3      8.65e-02   1.00e+00   1.27e+00   7.04e+03    0         3      4.36
+    4      4.27e-08   1.00e+00   2.79e-04   3.06e-01    0         3      5.79
+Finished, because...
+Error smaller than 1 ( 3.0629E-01 ).
+
+Accumulated times:
+Assembly time:        1.40 s
+Solve time:      4.37 s
+Total time:      5.79 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      3.439E-27    -3.439E-27    0.000E+00
+ gate        -6.480E-01   -6.480E-01      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.216 to t=0.35984 (Stepsize: 0.14384) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      5.36e+10                                                      0.00
+    1      3.70e+05   1.00e+00   8.88e+00   6.49e+04    0         3      1.46
+    2      4.76e+06   1.00e+00   4.59e+00   5.64e+04    0         3      2.92
+    3      3.46e+07   1.00e+00   1.01e+00   3.26e+04    0         3      4.37
+    4      3.50e+06   1.00e+00   3.39e-01   6.05e+03    0         3      5.83
+    5      6.32e+04   1.00e+00   2.59e-02   2.39e+02    0         3      7.27
+    6      9.84e+00   1.00e+00   5.78e-04   7.87e-01    0         3      8.71
+Finished, because...
+Error smaller than 1 ( 7.8697E-01 ).
+
+Accumulated times:
+Assembly time:        2.12 s
+Solve time:      6.58 s
+Total time:      8.71 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      2.056E-30    -2.056E-30    0.000E+00
+ gate        -1.080E+00   -1.080E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.35984 to t=0.532448 (Stepsize: 0.172608) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.44e+10                                                      0.01
+    1      1.30e+09   1.00e+00   4.54e+00   3.01e+04    0         3      1.46
+    2      8.61e+08   1.00e+00   1.44e+00   1.61e+04    0         3      2.91
+    3      3.75e+08   1.00e+00   7.18e-01   8.72e+03    0         3      4.37
+    4      1.67e+07   1.00e+00   4.47e-01   1.92e+03    0         3      5.82
+    5      7.15e+03   1.00e+00   2.11e-01   1.07e+02    0         3      7.25
+    6      9.14e-03   1.00e+00   5.53e-05   1.82e-01    0         3      8.67
+Finished, because...
+Error smaller than 1 ( 1.8211E-01 ).
+
+Accumulated times:
+Assembly time:        2.08 s
+Solve time:      6.57 s
+Total time:      8.67 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.139E-34     7.139E-34    0.000E+00
+ gate        -1.597E+00   -1.597E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.532448 to t=0.739578 (Stepsize: 0.20713) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.73e+10                                                      0.00
+    1      3.40e+09   1.00e+00   4.69e+00   1.39e+04    0         3      1.46
+    2      3.17e+08   1.00e+00   3.01e-01   2.22e+03    0         3      2.91
+    3      7.77e+06   1.00e+00   3.54e-02   1.63e+02    0         3      4.36
+    4      4.39e+03   1.00e+00   3.11e-02   1.19e+00    0         3      5.79
+    5      1.78e-04   1.00e+00   4.82e-02   1.60e-04    0         3      7.23
+Finished, because...
+Error smaller than 1 ( 1.6034E-04 ).
+
+Accumulated times:
+Assembly time:        1.74 s
+Solve time:      5.47 s
+Total time:      7.23 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -6.077E-30     6.077E-30    0.000E+00
+ gate        -2.219E+00   -2.219E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.739578 to t=0.992276 (Stepsize: 0.252698) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      9.43e+10                                                      0.01
+    1      2.52e+09   1.00e+00   5.68e+00   1.12e+04    0         3      1.46
+    2      5.05e+07   1.00e+00   1.86e-01   1.15e+03    0         3      2.91
+    3      1.39e+05   1.00e+00   5.12e-03   2.55e+01    0         3      4.35
+    4      7.35e-01   1.00e+00   6.33e-04   1.92e-02    0         3      5.78
+Finished, because...
+Error smaller than 1 ( 1.9244E-02 ).
+
+Accumulated times:
+Assembly time:        1.39 s
+Solve time:      4.38 s
+Total time:      5.78 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      4.895E-33    -4.895E-33    0.000E+00
+ gate        -2.977E+00   -2.977E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.992276 to t=1 (Stepsize: 7.7243e-03) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      2.88e+09                                                      0.00
+    1      2.05e+06   1.00e+00   1.73e-01   3.34e+02    0         3      1.44
+    2      7.31e+01   1.00e+00   7.70e-05   8.27e-01    0         3      2.88
+Finished, because...
+Error smaller than 1 ( 8.2688E-01 ).
+
+Accumulated times:
+Assembly time:        0.68 s
+Solve time:      2.20 s
+Total time:      2.88 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      1.035E-32    -1.035E-32    0.000E+00
+ gate        -3.000E+00   -3.000E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+Finished, because...
+Curve trace finished.
+
+
+===============================
+Starting solve of next problem:
+Quasistationary ( Digits : 5, Max. #iterations : 20, 
+      Initial step in t : 0.01, 
+      Minimum step in t : 1.0000e-05, Maximum step in t : 0.05, 
+      Increment : 1.3, Decrement : 2, 
+      Goal values :
+        Circuit element vg.dc : 3V
+    )
+  {
+    ACCoupled ( Digits : 5, Max. #iterations : 20, 
+          Solver : blocked decomposition,
+          AC Solver : blocked decomposition,
+          #undamped iterations : 100 ,
+          StartFrequency: 1.0000e+06, EndFrequency: 1.0000e+06, 
+          NumberOfPoints: 1 Mode: Decade, 
+          Node(g, b) 
+          Exclude(vg, vb) 
+
+          ACCompute (
+           Time (fixed times:
+               0.0000e+00 0.025 0.05 0.075 0.1
+               0.125 0.15 0.175 0.2 0.225
+               0.25 0.275 0.3 0.325 0.35
+               0.375 0.4 0.425 0.45 0.475
+               0.5 0.525 0.55 0.575 0.6
+               0.625 0.65 0.675 0.7 0.725
+               0.75 0.775 0.8 0.825 0.85
+               0.875 0.9 0.925 0.95 0.975
+               1) )
+        )
+      { Poisson Electron Hole }
+  }
+===============================
+
+Computing solution for t=0 :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.31e+01                                                      0.25
+    1      1.68e-04   1.00e+00   1.20e-07   1.51e-05    0         3      1.69
+Finished, because...
+Error smaller than 1 ( 1.5100E-05 ).
+
+Accumulated times:
+Assembly time:        0.57 s
+Solve time:      1.11 s
+Total time:      1.69 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.847E-35     7.847E-35    0.000E+00
+ gate        -3.000E+00   -3.000E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.10 s)
+
+Computing step from t=0.0000e+00 to t=0.01 (Stepsize: 0.01) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      7.46e+09                                                      0.00
+    1      1.39e+07   1.00e+00   4.48e-01   8.88e+02    0         3      1.45
+    2      4.42e+03   1.00e+00   4.77e-04   5.70e+00    0         3      2.89
+    3      2.95e-04   1.00e+00   5.08e-06   1.03e-03    0         3      4.32
+Finished, because...
+Error smaller than 1 ( 1.0331E-03 ).
+
+Accumulated times:
+Assembly time:        1.02 s
+Solve time:      3.30 s
+Total time:      4.32 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.864E-35     7.864E-35    0.000E+00
+ gate        -2.940E+00   -2.940E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.01 to t=0.0226 (Stepsize: 0.0126) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      9.40e+09                                                      0.00
+    1      2.25e+07   1.00e+00   5.65e-01   1.16e+03    0         3      1.44
+    2      1.32e+04   1.00e+00   7.76e-04   9.59e+00    0         3      2.89
+    3      2.25e-03   1.00e+00   1.37e-05   3.25e-03    0         3      4.32
+Finished, because...
+Error smaller than 1 ( 3.2487E-03 ).
+
+Accumulated times:
+Assembly time:        1.02 s
+Solve time:      3.30 s
+Total time:      4.32 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.858E-35     7.858E-35    0.000E+00
+ gate        -2.864E+00   -2.864E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.0226 to t=0.025 (Stepsize: 2.4000e-03) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.79e+09                                                      0.00
+    1      8.32e+05   1.00e+00   1.08e-01   2.21e+02    0         3      1.45
+    2      1.19e+01   1.00e+00   3.05e-05   3.57e-01    0         3      2.88
+Finished, because...
+Error smaller than 1 ( 3.5735E-01 ).
+
+Accumulated times:
+Assembly time:        0.67 s
+Solve time:      2.20 s
+Total time:      2.88 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      1.872E-33    -1.872E-33    0.000E+00
+ gate        -2.850E+00   -2.850E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.025 to t=0.040876 (Stepsize: 0.015876) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.18e+10                                                      0.00
+    1      3.73e+07   1.00e+00   7.12e-01   1.53e+03    0         3      1.45
+    2      4.22e+04   1.00e+00   1.29e-03   1.66e+01    0         3      2.89
+    3      3.89e-02   1.00e+00   3.73e-05   1.10e-02    0         3      4.32
+Finished, because...
+Error smaller than 1 ( 1.1039E-02 ).
+
+Accumulated times:
+Assembly time:        1.02 s
+Solve time:      3.30 s
+Total time:      4.32 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.658E-35     7.658E-35    0.000E+00
+ gate        -2.755E+00   -2.755E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.040876 to t=0.05 (Stepsize: 9.1240e-03) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      6.81e+09                                                      0.00
+    1      1.28e+07   1.00e+00   4.09e-01   9.02e+02    0         3      1.45
+    2      4.43e+03   1.00e+00   4.56e-04   5.82e+00    0         3      2.89
+    3      3.47e-04   1.00e+00   4.75e-06   1.12e-03    0         3      4.32
+Finished, because...
+Error smaller than 1 ( 1.1245E-03 ).
+
+Accumulated times:
+Assembly time:        1.02 s
+Solve time:      3.29 s
+Total time:      4.32 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.867E-35     7.867E-35    0.000E+00
+ gate        -2.700E+00   -2.700E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.05 to t=0.0700038 (Stepsize: 0.0200038) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.49e+10                                                      0.01
+    1      6.46e+07   1.00e+00   8.97e-01   2.10e+03    0         3      1.45
+    2      1.68e+05   1.00e+00   2.23e-03   3.07e+01    0         3      2.89
+    3      1.10e+00   1.00e+00   1.06e-04   4.44e-02    0         3      4.32
+Finished, because...
+Error smaller than 1 ( 4.4373E-02 ).
+
+Accumulated times:
+Assembly time:        1.01 s
+Solve time:      3.29 s
+Total time:      4.32 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -8.958E-35     8.958E-35    0.000E+00
+ gate        -2.580E+00   -2.580E+00      0.000E+00     0.000E+00    0.000E+00
+
+Computing step from t=0.0700038 to t=0.075 (Stepsize: 4.9962e-03) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      3.73e+09                                                      0.01
+    1      4.26e+06   1.00e+00   2.24e-01   5.31e+02    0         3      1.45
+    2      5.01e+02   1.00e+00   1.56e-04   2.02e+00    0         3      2.89
+    3      1.45e-04   1.00e+00   5.22e-07   1.19e-04    0         3      4.31
+Finished, because...
+Error smaller than 1 ( 1.1907E-04 ).
+
+Accumulated times:
+Assembly time:        1.02 s
+Solve time:      3.28 s
+Total time:      4.31 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.899E-35     7.899E-35    0.000E+00
+ gate        -2.550E+00   -2.550E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.075 to t=0.1 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      1.13e+08   1.00e+00   1.12e+00   2.89e+03    0         3      1.45
+    2      7.49e+05   1.00e+00   3.87e-03   5.70e+01    0         3      2.89
+    3      3.73e+01   1.00e+00   2.82e-04   1.85e-01    0         3      4.32
+Finished, because...
+Error smaller than 1 ( 1.8513E-01 ).
+
+Accumulated times:
+Assembly time:        1.02 s
+Solve time:      3.30 s
+Total time:      4.32 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.019E-34     7.019E-34    0.000E+00
+ gate        -2.400E+00   -2.400E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.1 to t=0.125 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.28e+08   1.00e+00   1.12e+00   3.15e+03    0         3      1.45
+    2      1.24e+06   1.00e+00   4.39e-03   6.74e+01    0         3      2.89
+    3      1.20e+02   1.00e+00   3.43e-04   2.93e-01    0         3      4.33
+Finished, because...
+Error smaller than 1 ( 2.9310E-01 ).
+
+Accumulated times:
+Assembly time:        1.02 s
+Solve time:      3.29 s
+Total time:      4.33 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -2.630E-33     2.630E-33    0.000E+00
+ gate        -2.250E+00   -2.250E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.125 to t=0.15 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      1.50e+08   1.00e+00   1.12e+00   3.47e+03    0         3      1.45
+    2      2.14e+06   1.00e+00   5.09e-03   8.17e+01    0         3      2.89
+    3      4.31e+02   1.00e+00   4.26e-04   5.10e-01    0         3      4.33
+Finished, because...
+Error smaller than 1 ( 5.0956E-01 ).
+
+Accumulated times:
+Assembly time:        1.03 s
+Solve time:      3.30 s
+Total time:      4.33 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -1.114E-32     1.114E-32    0.000E+00
+ gate        -2.100E+00   -2.100E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.15 to t=0.175 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.81e+08   1.00e+00   1.12e+00   3.87e+03    0         3      1.45
+    2      4.22e+06   1.00e+00   6.09e-03   1.03e+02    0         3      2.90
+    3      2.13e+03   1.00e+00   5.49e-04   1.01e+00    0         3      4.33
+    4      9.74e-05   1.00e+00   1.85e-05   2.94e-04    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 2.9402E-04 ).
+
+Accumulated times:
+Assembly time:        1.38 s
+Solve time:      4.38 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -8.014E-35     8.014E-35    0.000E+00
+ gate        -1.950E+00   -1.950E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.175 to t=0.2 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      2.25e+08   1.00e+00   1.12e+00   4.39e+03    0         3      1.44
+    2      8.93e+06   1.00e+00   7.63e-03   1.37e+02    0         3      2.89
+    3      1.16e+04   1.00e+00   7.47e-04   2.36e+00    0         3      4.33
+    4      1.17e-02   1.00e+00   3.34e-05   1.83e-03    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 1.8323E-03 ).
+
+Accumulated times:
+Assembly time:        1.36 s
+Solve time:      4.38 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -8.403E-35     8.403E-35    0.000E+00
+ gate        -1.800E+00   -1.800E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.2 to t=0.225 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      2.87e+08   1.00e+00   1.13e+00   5.13e+03    0         3      1.45
+    2      2.22e+07   1.00e+00   1.02e-02   2.05e+02    0         3      2.89
+    3      1.07e+05   1.00e+00   1.12e-03   6.97e+00    0         3      4.33
+    4      1.36e+00   1.00e+00   7.07e-05   1.76e-02    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 1.7612E-02 ).
+
+Accumulated times:
+Assembly time:        1.36 s
+Solve time:      4.40 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -1.009E-34     1.009E-34    0.000E+00
+ gate        -1.650E+00   -1.650E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.225 to t=0.25 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      3.69e+08   1.00e+00   1.13e+00   6.36e+03    0         3      1.45
+    2      6.19e+07   1.00e+00   1.53e-02   3.67e+02    0         3      2.89
+    3      1.47e+06   1.00e+00   2.06e-03   2.83e+01    0         3      4.33
+    4      4.59e+02   1.00e+00   2.13e-04   3.26e-01    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 3.2618E-01 ).
+
+Accumulated times:
+Assembly time:        1.37 s
+Solve time:      4.39 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      1.505E-32    -1.505E-32    0.000E+00
+ gate        -1.500E+00   -1.500E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.25 to t=0.275 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      4.47e+08   1.00e+00   1.13e+00   9.02e+03    0         3      1.45
+    2      1.83e+08   1.00e+00   2.82e-02   9.10e+02    0         3      2.90
+    3      2.68e+07   1.00e+00   5.99e-03   1.85e+02    0         3      4.35
+    4      5.10e+05   1.00e+00   1.32e-03   1.56e+01    0         3      5.79
+    5      2.47e+02   1.00e+00   1.58e-04   2.60e-01    0         3      7.21
+Finished, because...
+Error smaller than 1 ( 2.6020E-01 ).
+
+Accumulated times:
+Assembly time:        1.72 s
+Solve time:      5.47 s
+Total time:      7.21 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -1.552E-32     1.552E-32    0.000E+00
+ gate        -1.350E+00   -1.350E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.275 to t=0.3 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      4.54e+08   1.00e+00   1.14e+00   2.23e+04    0         3      1.46
+    2      4.83e+09   1.00e+00   1.05e-01   4.68e+03    0         3      2.91
+    3      6.33e+09   1.00e+00   3.08e-01   5.06e+05    0         3      4.36
+    4      1.60e+09   1.00e+00   2.35e-01   8.88e+03    0         3      5.81
+    5      6.86e+09   1.00e+00   2.79e-01   6.08e+06    0         3      7.26
+    6      7.23e+08   1.00e+00   2.18e-01   6.65e+07    0         3      8.71
+    7      6.33e+07   1.00e+00   2.12e-01   2.66e+03    0         3     10.15
+    8      9.87e+05   1.00e+00   1.11e-01   4.83e+02    0         3     11.59
+    9      4.75e+03   1.00e+00   3.70e-04   2.81e+00    0         3     13.02
+   10      3.49e-02   1.00e+00   3.12e-05   8.45e-03    0         3     14.45
+Finished, because...
+Error smaller than 1 ( 8.4497E-03 ).
+
+Accumulated times:
+Assembly time:        3.47 s
+Solve time:     10.91 s
+Total time:     14.45 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.028E-33     7.028E-33    0.000E+00
+ gate        -1.200E+00   -1.200E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.3 to t=0.325 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.16e+07   1.00e+00   1.20e+00   7.82e+05    0         3      1.46
+    2      1.25e+07   1.00e+00   2.24e-01   8.44e+03    0         3      2.91
+    3      1.09e+06   1.00e+00   2.18e-02   5.40e+02    0         3      4.35
+    4      5.34e+04   1.00e+00   1.70e-03   1.51e+01    0         3      5.79
+    5      7.46e+01   1.00e+00   7.65e-05   1.91e-01    0         3      7.22
+Finished, because...
+Error smaller than 1 ( 1.9090E-01 ).
+
+Accumulated times:
+Assembly time:        1.71 s
+Solve time:      5.49 s
+Total time:      7.22 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      2.096E-33    -2.096E-33    0.000E+00
+ gate        -1.050E+00   -1.050E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.325 to t=0.35 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      9.74e+05   1.00e+00   1.49e+00   2.75e+06    0         3      1.45
+    2      1.94e+05   1.00e+00   5.85e-01   4.66e+04    0         3      2.90
+    3      4.33e+05   1.00e+00   2.74e-01   1.35e+04    0         3      4.36
+    4      4.70e+05   1.00e+00   7.72e-02   6.74e+03    0         3      5.81
+    5      7.72e+05   1.00e+00   2.93e-01   9.07e+04    0         3      7.26
+    6      1.12e+05   1.00e+00   2.54e-01   7.87e+03    0         3      8.71
+    7      3.51e+04   1.00e+00   1.97e-03   1.81e+02    0         3     10.14
+    8      2.15e+03   1.00e+00   6.56e-05   6.18e+00    0         3     11.58
+    9      3.62e+00   1.00e+00   2.46e-06   2.31e-01    0         3     13.01
+Finished, because...
+Error smaller than 1 ( 2.3055E-01 ).
+
+Accumulated times:
+Assembly time:        3.11 s
+Solve time:      9.84 s
+Total time:     13.01 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      8.299E-32    -8.299E-32    0.000E+00
+ gate        -9.000E-01   -9.000E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.35 to t=0.375 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      9.28e+03   1.00e+00   3.02e+00   2.10e+07    0         3      1.45
+    2      6.17e+03   1.00e+00   1.31e+00   4.01e+04    0         3      2.90
+    3      2.17e+03   1.00e+00   4.78e-01   2.59e+04    0         3      4.35
+    4      2.55e+03   1.00e+00   2.75e-01   4.07e+03    0         3      5.80
+    5      1.97e+03   1.00e+00   7.42e-01   2.05e+03    0         3      7.25
+    6      3.37e-03   1.00e+00   5.64e-01   4.27e+02    0         3      8.68
+    7      1.73e-08   1.00e+00   4.58e-08   2.08e-04    0         3     10.10
+Finished, because...
+Error smaller than 1 ( 2.0806E-04 ).
+
+Accumulated times:
+Assembly time:        2.42 s
+Solve time:      7.66 s
+Total time:     10.10 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -2.919E-34     2.919E-34    0.000E+00
+ gate        -7.500E-01   -7.500E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.375 to t=0.4 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      5.31e+04   1.00e+00   3.85e+00   2.33e+07    0         3      1.46
+    2      5.62e+02   1.00e+00   1.66e+00   2.96e+04    0         3      2.91
+    3      1.03e-01   1.00e+00   1.07e-01   1.04e+04    0         3      4.35
+    4      1.07e-04   1.00e+00   3.57e-03   7.41e+01    0         3      5.79
+    5      6.95e-08   1.00e+00   2.35e-05   1.29e-01    0         3      7.22
+Finished, because...
+Error smaller than 1 ( 1.2888E-01 ).
+
+Accumulated times:
+Assembly time:        1.73 s
+Solve time:      5.48 s
+Total time:      7.22 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      2.166E-28    -2.166E-28    0.000E+00
+ gate        -6.000E-01   -6.000E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.4 to t=0.425 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      5.86e+04   1.00e+00   3.98e+00   1.17e+07    0         3      1.45
+    2      1.99e+02   1.00e+00   1.67e+00   4.12e+04    0         3      2.90
+    3      8.09e-04   1.00e+00   5.97e-03   3.95e+02    0         3      4.35
+    4      6.44e-09   1.00e+00   9.94e-06   8.62e-01    0         3      5.77
+Finished, because...
+Error smaller than 1 ( 8.6191E-01 ).
+
+Accumulated times:
+Assembly time:        1.36 s
+Solve time:      4.38 s
+Total time:      5.77 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      1.221E-30    -1.221E-30    0.000E+00
+ gate        -4.500E-01   -4.500E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.425 to t=0.45 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      4.13e+04   1.00e+00   3.99e+00   1.82e+06    0         3      1.45
+    2      2.69e+01   1.00e+00   1.67e+00   5.10e+04    0         3      2.90
+    3      2.11e-03   1.00e+00   2.64e-03   2.23e+02    0         3      4.34
+    4      2.63e-09   1.00e+00   1.01e-07   8.55e-03    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 8.5549E-03 ).
+
+Accumulated times:
+Assembly time:        1.39 s
+Solve time:      4.36 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      4.497E-31    -4.497E-31    0.000E+00
+ gate        -3.000E-01   -3.000E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.45 to t=0.475 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      2.73e+04   1.00e+00   3.98e+00   7.78e+05    0         3      1.45
+    2      3.58e+05   1.00e+00   1.63e+00   5.10e+04    0         3      2.91
+    3      5.55e+04   1.00e+00   1.02e-01   5.52e+03    0         3      4.36
+    4      7.01e+03   1.00e+00   3.70e-03   2.14e+02    0         3      5.80
+    5      2.97e+01   1.00e+00   9.62e-05   6.29e+00    0         3      7.23
+    6      3.17e-07   1.00e+00   1.37e-07   1.00e-02    0         3      8.65
+Finished, because...
+Error smaller than 1 ( 1.0019E-02 ).
+
+Accumulated times:
+Assembly time:        2.05 s
+Solve time:      6.58 s
+Total time:      8.65 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -1.498E-29     1.498E-29    0.000E+00
+ gate        -1.500E-01   -1.500E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.475 to t=0.5 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      7.21e+06   1.00e+00   3.63e+00   2.39e+05    0         3      1.46
+    2      5.16e+07   1.00e+00   1.27e+00   2.39e+04    0         3      2.91
+    3      4.32e+07   1.00e+00   7.50e-01   8.77e+03    0         3      4.37
+    4      2.64e+07   1.00e+00   1.79e-01   3.05e+04    0         3      5.82
+    5      1.32e+09   1.00e+00   4.66e-01   1.47e+07    0         3      7.28
+    6      5.74e+08   1.00e+00   4.15e-01   6.48e+07    0         3      8.73
+    7      5.93e+07   1.00e+00   4.47e-01   1.54e+04    0         3     10.18
+    8      2.73e+05   1.00e+00   2.96e-01   5.89e+02    0         3     11.62
+    9      6.60e+02   1.00e+00   2.80e-04   1.07e+00    0         3     13.07
+   10      2.24e-05   1.00e+00   7.49e-07   1.11e-03    0         3     14.49
+Finished, because...
+Error smaller than 1 ( 1.1117E-03 ).
+
+Accumulated times:
+Assembly time:        3.47 s
+Solve time:     10.98 s
+Total time:     14.49 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      2.976E-28    -2.976E-28    0.000E+00
+ gate         8.882E-16    8.882E-16      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.5 to t=0.525 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      4.20e+08   1.00e+00   1.81e+00   2.73e+04    0         3      1.45
+    2      8.58e+07   1.00e+00   9.32e-01   7.98e+03    0         3      2.90
+    3      1.29e+07   1.00e+00   9.23e-02   8.11e+02    0         3      4.36
+    4      2.90e+05   1.00e+00   5.07e-03   3.86e+01    0         3      5.80
+    5      8.76e+01   1.00e+00   7.25e-05   2.68e-01    0         3      7.23
+Finished, because...
+Error smaller than 1 ( 2.6761E-01 ).
+
+Accumulated times:
+Assembly time:        1.74 s
+Solve time:      5.47 s
+Total time:      7.23 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      5.890E-26    -5.890E-26    0.000E+00
+ gate         1.500E-01    1.500E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.525 to t=0.55 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.13e+09   1.00e+00   1.22e+00   1.39e+04    0         3      1.46
+    2      4.23e+07   1.00e+00   2.54e-01   2.20e+03    0         3      2.91
+    3      8.67e+05   1.00e+00   9.44e-03   1.02e+02    0         3      4.35
+    4      1.07e+03   1.00e+00   2.94e-04   1.03e+00    0         3      5.79
+    5      1.21e-04   1.00e+00   7.96e-07   5.70e-04    0         3      7.21
+Finished, because...
+Error smaller than 1 ( 5.6973E-04 ).
+
+Accumulated times:
+Assembly time:        1.70 s
+Solve time:      5.48 s
+Total time:      7.21 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      3.335E-28    -3.335E-28    0.000E+00
+ gate         3.000E-01    3.000E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.55 to t=0.575 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      1.32e+09   1.00e+00   1.15e+00   9.37e+03    0         3      1.45
+    2      3.18e+07   1.00e+00   9.97e-02   8.13e+02    0         3      2.90
+    3      2.70e+05   1.00e+00   1.47e-03   1.93e+01    0         3      4.34
+    4      1.38e+01   1.00e+00   1.39e-05   1.55e-01    0         3      5.77
+Finished, because...
+Error smaller than 1 ( 1.5521E-01 ).
+
+Accumulated times:
+Assembly time:        1.37 s
+Solve time:      4.37 s
+Total time:      5.77 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      5.792E-25    -5.792E-25    0.000E+00
+ gate         4.500E-01    4.500E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.575 to t=0.6 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      1.17e+09   1.00e+00   1.14e+00   7.29e+03    0         3      1.46
+    2      3.09e+08   1.00e+00   4.12e-02   4.70e+02    0         3      2.90
+    3      2.12e+07   1.00e+00   9.97e-03   7.10e+01    0         3      4.35
+    4      4.69e+05   1.00e+00   1.67e-03   5.63e+00    0         3      5.78
+    5      1.74e+02   1.00e+00   1.02e-04   1.18e-01    0         3      7.20
+Finished, because...
+Error smaller than 1 ( 1.1824E-01 ).
+
+Accumulated times:
+Assembly time:        1.72 s
+Solve time:      5.46 s
+Total time:      7.20 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -7.652E-26     7.652E-26    0.000E+00
+ gate         6.000E-01    6.000E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.6 to t=0.625 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      9.52e+08   1.00e+00   1.13e+00   6.07e+03    0         3      1.45
+    2      1.49e+08   1.00e+00   2.12e-02   2.85e+02    0         3      2.90
+    3      3.94e+06   1.00e+00   3.31e-03   2.02e+01    0         3      4.34
+    4      4.34e+03   1.00e+00   2.07e-04   8.43e-01    0         3      5.78
+Finished, because...
+Error smaller than 1 ( 8.4281E-01 ).
+
+Accumulated times:
+Assembly time:        1.38 s
+Solve time:      4.40 s
+Total time:      5.78 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -4.144E-24     4.144E-24    0.000E+00
+ gate         7.500E-01    7.500E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.625 to t=0.65 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      7.53e+08   1.00e+00   1.13e+00   5.22e+03    0         3      1.45
+    2      7.29e+07   1.00e+00   1.57e-02   1.86e+02    0         3      2.90
+    3      8.24e+05   1.00e+00   1.71e-03   7.73e+00    0         3      4.34
+    4      9.34e+01   1.00e+00   6.12e-05   8.17e-02    0         3      5.77
+Finished, because...
+Error smaller than 1 ( 8.1746E-02 ).
+
+Accumulated times:
+Assembly time:        1.37 s
+Solve time:      4.38 s
+Total time:      5.77 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -9.672E-25     9.672E-25    0.000E+00
+ gate         9.000E-01    9.000E-01      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.65 to t=0.675 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      6.04e+08   1.00e+00   1.13e+00   4.60e+03    0         3      1.45
+    2      3.80e+07   1.00e+00   1.20e-02   1.40e+02    0         3      2.89
+    3      2.06e+05   1.00e+00   1.05e-03   3.68e+00    0         3      4.33
+    4      5.50e+00   1.00e+00   2.45e-05   1.46e-01    0         3      5.75
+Finished, because...
+Error smaller than 1 ( 1.4560E-01 ).
+
+Accumulated times:
+Assembly time:        1.37 s
+Solve time:      4.37 s
+Total time:      5.75 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -6.313E-25     6.313E-25    0.000E+00
+ gate         1.050E+00    1.050E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.675 to t=0.7 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      4.96e+08   1.00e+00   1.13e+00   4.10e+03    0         3      1.44
+    2      2.11e+07   1.00e+00   1.26e-02   1.19e+02    0         3      2.89
+    3      6.68e+04   1.00e+00   7.73e-04   3.32e+00    0         3      4.32
+    4      4.55e-01   1.00e+00   1.30e-05   1.11e-01    0         3      5.75
+Finished, because...
+Error smaller than 1 ( 1.1054E-01 ).
+
+Accumulated times:
+Assembly time:        1.38 s
+Solve time:      4.36 s
+Total time:      5.75 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -2.548E-26     2.548E-26    0.000E+00
+ gate         1.200E+00    1.200E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.7 to t=0.725 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      4.21e+08   1.00e+00   1.12e+00   3.73e+03    0         3      1.44
+    2      1.28e+07   1.00e+00   7.16e-03   9.91e+01    0         3      2.89
+    3      2.18e+04   1.00e+00   4.84e-04   1.28e+00    0         3      4.33
+    4      3.63e-03   1.00e+00   4.34e-06   1.15e-02    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 1.1522E-02 ).
+
+Accumulated times:
+Assembly time:        1.36 s
+Solve time:      4.39 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      4.943E-26    -4.943E-26    0.000E+00
+ gate         1.350E+00    1.350E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.725 to t=0.75 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      3.66e+08   1.00e+00   1.12e+00   3.40e+03    0         3      1.45
+    2      8.14e+06   1.00e+00   6.85e-03   7.70e+01    0         3      2.89
+    3      9.06e+03   1.00e+00   3.74e-04   1.44e+00    0         3      4.33
+    4      5.85e-04   1.00e+00   2.46e-06   1.28e-02    0         3      5.75
+Finished, because...
+Error smaller than 1 ( 1.2758E-02 ).
+
+Accumulated times:
+Assembly time:        1.36 s
+Solve time:      4.38 s
+Total time:      5.75 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -5.210E-26     5.210E-26    0.000E+00
+ gate         1.500E+00    1.500E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.75 to t=0.775 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      3.28e+08   1.00e+00   1.12e+00   3.15e+03    0         3      1.45
+    2      5.33e+06   1.00e+00   8.46e-03   1.45e+02    0         3      2.90
+    3      3.91e+03   1.00e+00   2.98e-04   1.78e+00    0         3      4.34
+    4      4.88e-04   1.00e+00   1.65e-06   1.86e-02    0         3      5.77
+Finished, because...
+Error smaller than 1 ( 1.8632E-02 ).
+
+Accumulated times:
+Assembly time:        1.36 s
+Solve time:      4.40 s
+Total time:      5.77 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      1.053E-25    -1.053E-25    0.000E+00
+ gate         1.650E+00    1.650E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.775 to t=0.8 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      3.00e+08   1.00e+00   1.12e+00   2.91e+03    0         3      1.45
+    2      3.61e+06   1.00e+00   7.77e-03   1.30e+02    0         3      2.88
+    3      1.68e+03   1.00e+00   2.24e-04   1.06e+00    0         3      4.31
+    4      4.29e-04   1.00e+00   9.00e-07   1.00e-02    0         3      5.74
+Finished, because...
+Error smaller than 1 ( 9.9988E-03 ).
+
+Accumulated times:
+Assembly time:        1.34 s
+Solve time:      4.39 s
+Total time:      5.74 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      5.153E-26    -5.153E-26    0.000E+00
+ gate         1.800E+00    1.800E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.8 to t=0.825 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      2.80e+08   1.00e+00   1.12e+00   2.67e+03    0         3      1.45
+    2      2.57e+06   1.00e+00   7.00e-03   5.93e+01    0         3      2.90
+    3      8.23e+02   1.00e+00   2.08e-04   1.27e+00    0         3      4.33
+    4      5.49e-04   1.00e+00   9.23e-07   1.03e-02    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 1.0338E-02 ).
+
+Accumulated times:
+Assembly time:        1.35 s
+Solve time:      4.40 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -1.044E-25     1.044E-25    0.000E+00
+ gate         1.950E+00    1.950E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.825 to t=0.85 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      2.41e+08   1.00e+00   1.12e+00   2.50e+03    0         3      1.46
+    2      1.87e+06   1.00e+00   4.07e-03   5.81e+01    0         3      2.90
+    3      4.34e+02   1.00e+00   1.66e-04   9.06e-01    0         3      4.33
+Finished, because...
+Error smaller than 1 ( 9.0560E-01 ).
+
+Accumulated times:
+Assembly time:        1.03 s
+Solve time:      3.28 s
+Total time:      4.33 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      5.757E-24    -5.757E-24    0.000E+00
+ gate         2.100E+00    2.100E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.85 to t=0.875 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.97e+08   1.00e+00   1.12e+00   2.34e+03    0         3      1.45
+    2      1.37e+06   1.00e+00   3.91e-03   5.62e+01    0         3      2.90
+    3      2.28e+02   1.00e+00   1.23e-04   2.61e-01    0         3      4.33
+Finished, because...
+Error smaller than 1 ( 2.6080E-01 ).
+
+Accumulated times:
+Assembly time:        1.03 s
+Solve time:      3.29 s
+Total time:      4.33 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -3.604E-25     3.604E-25    0.000E+00
+ gate         2.250E+00    2.250E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.875 to t=0.9 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      1.84e+08   1.00e+00   1.12e+00   2.19e+03    0         3      1.45
+    2      1.08e+06   1.00e+00   3.53e-03   4.40e+01    0         3      2.89
+    3      1.22e+02   1.00e+00   1.04e-04   1.80e-01    0         3      4.31
+Finished, because...
+Error smaller than 1 ( 1.8039E-01 ).
+
+Accumulated times:
+Assembly time:        1.01 s
+Solve time:      3.28 s
+Total time:      4.31 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00     -1.071E-24     1.071E-24    0.000E+00
+ gate         2.400E+00    2.400E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.9 to t=0.925 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.69e+08   1.00e+00   1.12e+00   2.05e+03    0         3      1.45
+    2      7.82e+05   1.00e+00   8.32e-03   7.87e+01    0         3      2.89
+    3      7.12e+01   1.00e+00   2.15e-04   2.42e+00    0         3      4.33
+    4      6.42e-04   1.00e+00   2.64e-07   3.11e-03    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 3.1150E-03 ).
+
+Accumulated times:
+Assembly time:        1.36 s
+Solve time:      4.39 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      1.762E-26    -1.762E-26    0.000E+00
+ gate         2.550E+00    2.550E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.925 to t=0.95 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.59e+08   1.00e+00   1.12e+00   1.96e+03    0         3      1.45
+    2      6.25e+05   1.00e+00   7.56e-03   1.09e+02    0         3      2.90
+    3      4.52e+01   1.00e+00   2.15e-04   2.54e+00    0         3      4.33
+    4      5.61e-04   1.00e+00   2.46e-06   3.09e-02    0         3      5.76
+Finished, because...
+Error smaller than 1 ( 3.0950E-02 ).
+
+Accumulated times:
+Assembly time:        1.33 s
+Solve time:      4.40 s
+Total time:      5.76 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      2.603E-26    -2.603E-26    0.000E+00
+ gate         2.700E+00    2.700E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+Computing step from t=0.95 to t=0.975 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.01
+    1      1.48e+08   1.00e+00   1.12e+00   1.85e+03    0         3      1.44
+    2      4.94e+05   1.00e+00   5.24e-03   7.57e+01    0         3      2.89
+    3      2.73e+01   1.00e+00   1.30e-04   1.39e+00    0         3      4.32
+    4      6.46e-04   1.00e+00   9.34e-07   1.18e-02    0         3      5.75
+Finished, because...
+Error smaller than 1 ( 1.1800E-02 ).
+
+Accumulated times:
+Assembly time:        1.34 s
+Solve time:      4.37 s
+Total time:      5.75 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      1.611E-25    -1.611E-25    0.000E+00
+ gate         2.850E+00    2.850E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.09 s)
+
+Computing step from t=0.975 to t=1 (Stepsize: 0.025) :
+Computing Coupled( 2 +circuit-equation(s) , 1 circuit-equation(s) , 
+                   1 current-contact-equation(s) , 1 electron-equation(s) , 
+                   1 hole-equation(s) , 1 poisson-equation(s) ) 
+using Bank/Rose nonlinear solver.
+
+Iteration   |Rhs|      factor     |step|     error   #inner  #iterative  time
+------------------------------------------------------------------------------
+    0      1.86e+10                                                      0.00
+    1      1.38e+08   1.00e+00   1.12e+00   1.75e+03    0         3      1.44
+    2      3.92e+05   1.00e+00   3.27e-03   4.21e+01    0         3      2.89
+    3      1.51e+01   1.00e+00   6.57e-05   3.78e-01    0         3      4.32
+Finished, because...
+Error smaller than 1 ( 3.7849E-01 ).
+
+Accumulated times:
+Assembly time:        1.01 s
+Solve time:      3.30 s
+Total time:      4.32 s
+
+Device Instance 'nmos1':
+Contact              Voltage              Electron      Hole         Conduction 
+                 outer       inner        current       current      current
+ body         0.000E+00    0.000E+00      3.693E-25    -3.693E-25    0.000E+00
+ gate         3.000E+00    3.000E+00      0.000E+00     0.000E+00    0.000E+00
+
+
+AC small signal computation
+---------------------------
+(Using complex mode)
+
+
+Computing frequency 1.0000e+06 OK (time:  3.08 s)
+
+
+Finished, because...
+Curve trace finished.
+
+Writing plot 'nmos1_moscap_N_3_des.tdr' (TDR format) ... done.
+
+Tue Sep 23 10:54:15 2025: checked in 1 sdevice license(s)
+
+******************************************************************************
+Sentaurus Device peak memory usage: 1.79 gigabytes
+Sentaurus Device simulation times:
+  wallclock: 464.48 s (0 h:07 m:44 s)
+  total cpu: 464.07 s (0 h:07 m:44 s)
+Sentaurus Device simulation finished (Date: Tue Sep 23 10:54:15 2025  (IST)).
+********************************* Good Bye ! *********************************

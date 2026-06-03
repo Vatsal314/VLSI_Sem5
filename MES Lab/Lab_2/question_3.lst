@@ -1,0 +1,154 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000                 AREA             PROGRAM1, CODE, READONLY
+    2 00000000         ENTRY
+    3 00000000 E28F002C        ADR              R0, Q
+    4 00000004 E4901004        LDR              R1, [R0], #4
+    5 00000008 E5D02000        ldrb             r2, [r0]
+    6 0000000C E5B03004        LDR              R3, [R0, #4]!
+    7 00000010 E1D040B0        ldrh             r4, [r0]
+    8 00000014 E51F5004        LDR              R5, =R
+    9 00000018 00000000        LTORG
+   10 0000001C E4850004        STR              R0, [r5], #4
+   11 00000020 E3A06008        MOV              R6, #8
+   12 00000024 E6C51006        STRB             R1, [R5], R6
+   13 00000028 E1A520B6        STRH             R2, [R5, R6]!
+   14 0000002C E5853000        STR              R3, [R5]
+   15 00000030         
+   16 00000030 EAFFFFFE 
+                       s       B                s
+   17 00000034 4D 41 4E 
+              49 50 41 
+              4C 20 49 
+              4E 53 54 
+              55 54 55 
+              54 45 20 
+              4F 46 20 
+              54 45 43 
+              48 4E 4F 
+              4C 4F 47 
+              59 2C 20 
+              4D 41 4E 
+              49 50 41 
+              4C       Q       DCB              "MANIPAL INSTUTUTE OF TECHNOLOG
+Y, MANIPAL"
+   18 0000005C ABCDEF78 
+                       F       DCD              0XABCDEF78
+   19 00000060         
+   20 00000060         
+   21 00000060                 AREA             MEMORY, DATA, READWRITE
+   22 00000000 11223344 
+                       VALU    DCD              0X11223344
+   23 00000004 ABBCCDDE 
+                       R       DCD              0XABBCCDDE
+   24 00000008 11223344 
+                       T       DCD              0X11223344
+   25 0000000C         
+   26 0000000C 00 00 00 
+              00 00 00 
+              00 00 00 
+              00       RES     SPACE            10          ;
+   27 00000016                 end
+Command Line: --debug --xref --apcs=interwork --depend=.\question_3.d -o.\quest
+ion_3.o -I"E:\MANIPAL\5th Sem\MES Lab\ARM\RV31\INC" -I"E:\MANIPAL\5th Sem\MES L
+ab\ARM\CMSIS\Include" -I"E:\MANIPAL\5th Sem\MES Lab\ARM\Inc\Philips" --predefin
+e="__EVAL SETA 1" --list=.\question_3.lst question_3.asm
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+ENTRY 00000000
+
+Symbol: ENTRY
+   Definitions
+      At line 2 in file question_3.asm
+   Uses
+      None
+Comment: ENTRY unused
+F 0000005C
+
+Symbol: F
+   Definitions
+      At line 18 in file question_3.asm
+   Uses
+      None
+Comment: F unused
+PROGRAM1 00000000
+
+Symbol: PROGRAM1
+   Definitions
+      At line 1 in file question_3.asm
+   Uses
+      None
+Comment: PROGRAM1 unused
+Q 00000034
+
+Symbol: Q
+   Definitions
+      At line 17 in file question_3.asm
+   Uses
+      At line 3 in file question_3.asm
+Comment: Q used once
+s 00000030
+
+Symbol: s
+   Definitions
+      At line 16 in file question_3.asm
+   Uses
+      At line 16 in file question_3.asm
+Comment: s used once
+5 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+MEMORY 00000000
+
+Symbol: MEMORY
+   Definitions
+      At line 21 in file question_3.asm
+   Uses
+      None
+Comment: MEMORY unused
+R 00000004
+
+Symbol: R
+   Definitions
+      At line 23 in file question_3.asm
+   Uses
+      At line 8 in file question_3.asm
+Comment: R used once
+RES 0000000C
+
+Symbol: RES
+   Definitions
+      At line 26 in file question_3.asm
+   Uses
+      None
+Comment: RES unused
+T 00000008
+
+Symbol: T
+   Definitions
+      At line 24 in file question_3.asm
+   Uses
+      None
+Comment: T unused
+VALU 00000000
+
+Symbol: VALU
+   Definitions
+      At line 22 in file question_3.asm
+   Uses
+      None
+Comment: VALU unused
+5 symbols
+343 symbols in table

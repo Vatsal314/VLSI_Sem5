@@ -1,0 +1,77 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Aug 19, 2025. 11:06:11.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_4/IdVd_IdVd_MOSFET_exp4_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVd_IdVd_MOSFET_exp4_des
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_MOSFET_exp4_des} -plot Plot_1
+#-> Curve_1
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_4/IdVd_IdVd_MOSFET_exp4_des.plt
+#-> IdVd_IdVd_MOSFET_exp4_des_2
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_MOSFET_exp4_des} -plot Plot_1
+#-> Curve_2
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+remove_curves -plot Plot_1 {Curve_2}
+#-> Curve_2
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_MOSFET_exp4_des_2} -plot Plot_1
+#-> Curve_1
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_4/IdVd_MOSFET_exp4_des.tdr -fod
+create_plot -dataset IdVd_MOSFET_exp4_des
+select_plots {Plot_IdVd_MOSFET_exp4_des}
+#-> Plot_IdVd_MOSFET_exp4_des
+#-> Plot_IdVd_MOSFET_exp4_des
+#-> IdVd_MOSFET_exp4_des
+set_plot_prop -plot {Plot_IdVd_MOSFET_exp4_des} -not_axes_interchanged
+#-> 0
+set_field_prop ElectrostaticPotential -plot Plot_IdVd_MOSFET_exp4_des -geom IdVd_MOSFET_exp4_des -show_bands
+#-> 0
+set_field_prop ElectrostaticPotential -plot Plot_IdVd_MOSFET_exp4_des -geom IdVd_MOSFET_exp4_des -show
+#-> 0
+set_field_prop ElectrostaticPotential -plot Plot_IdVd_MOSFET_exp4_des -geom IdVd_MOSFET_exp4_des -hide
+#-> 0
+set_field_prop eDensity -plot Plot_IdVd_MOSFET_exp4_des -geom IdVd_MOSFET_exp4_des -show_bands
+#-> 0
+set_field_prop eDensity -plot Plot_IdVd_MOSFET_exp4_des -geom IdVd_MOSFET_exp4_des -hide_bands
+#-> 0
+set_field_prop eDensity -plot Plot_IdVd_MOSFET_exp4_des -geom IdVd_MOSFET_exp4_des -show_bands
+#-> 0
+set_field_prop eMobility -plot Plot_IdVd_MOSFET_exp4_des -geom IdVd_MOSFET_exp4_des -show_bands
+#-> 0
+move_plot -plot Plot_IdVd_MOSFET_exp4_des -position {-0.0477379 -0.0769111}
+#-> 0
+zoom_plot -plot Plot_IdVd_MOSFET_exp4_des -window {0.553877 -0.0794228 0.943736 0.108877}
+create_cutline -plot Plot_IdVd_MOSFET_exp4_des -type y -at 0.0116284
+#-> C1(IdVd_MOSFET_exp4_des)
+create_plot -dataset C1(IdVd_MOSFET_exp4_des) -1d
+select_plots {Plot_C1(IdVd_MOSFET_exp4_des)}
+#-> Plot_C1(IdVd_MOSFET_exp4_des)
+#-> Plot_C1(IdVd_MOSFET_exp4_des)
+create_curve -axisX X -axisY eMobility -dataset {C1(IdVd_MOSFET_exp4_des)} -plot Plot_C1(IdVd_MOSFET_exp4_des)
+#-> Curve_1
+set_axis_prop -plot Plot_C1(IdVd_MOSFET_exp4_des) -axis x -range {0.607342 0.924243}
+#-> 0
+zoom_plot -plot Plot_C1(IdVd_MOSFET_exp4_des) -reset
+move_plot -plot Plot_C1(IdVd_MOSFET_exp4_des) -position {0 0}
+#-> 0
+windows_style -style max
+#-> 0
+remove_curves -plot Plot_C1(IdVd_MOSFET_exp4_des) {Curve_1}
+#-> Curve_1
+create_curve -axisX X -axisY ConductionBandEnergy -dataset {C1(IdVd_MOSFET_exp4_des)} -plot Plot_C1(IdVd_MOSFET_exp4_des)
+#-> Curve_1
+create_curve -axisX X -axisY ValenceBandEnergy -dataset {C1(IdVd_MOSFET_exp4_des)} -plot Plot_C1(IdVd_MOSFET_exp4_des)
+#-> Curve_2

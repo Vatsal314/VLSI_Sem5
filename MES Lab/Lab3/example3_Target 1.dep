@@ -1,0 +1,2 @@
+Dependencies for Project 'example3', Target 'Target 1': (DO NOT MODIFY !)
+F (.\example3.asm)(0x68B1E93B)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I "E:\MANIPAL\5th Sem\MES Lab\ARM\RV31\INC"-I "E:\MANIPAL\5th Sem\MES Lab\ARM\CMSIS\Include"-I "E:\MANIPAL\5th Sem\MES Lab\ARM\Inc\Philips"--list .\example3.lst --xref -o .\example3.o --depend .\example3.d)

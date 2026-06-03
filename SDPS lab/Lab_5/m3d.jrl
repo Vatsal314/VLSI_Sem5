@@ -1,0 +1,176 @@
+;;
+;; (journal:on "/home/student/STUDENT/230959166_Vatsal/Lab_5/m3d.jrl")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_5/m3d ...
+(sdegeo:set-auto-region-naming OFF)
+;; #t
+(bound? 'region_substrate)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 1.5 0.7 0) "Silicon" "region_substrate")
+;; #[body 5 1]
+(roll)
+;; -1
+(bound? 'region_substrate)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 1.5 0.7 0) "Silicon" "region_substrate")
+;; #[body 6 1]
+(sdegeo:set-default-boolean "ABA")
+;; "ABA"
+(bound? 'region_source)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 0.25 0.1 0) "Silicon" "region_source")
+;; #[body 7 1]
+(roll)
+;; -1
+(roll)
+;; -1
+(bound? 'region_substrate)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 1.5 0.7 0) "Silicon" "region_substrate")
+;; #[body 8 1]
+(bound? 'region_source)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 0.25 0.1 0) "Silicon" "region_source")
+;; #[body 9 1]
+(bound? 'region_drain)
+;; #f
+(sdegeo:create-rectangle (position 1.25 0 0)  (position 1.5 0.1 0) "Silicon" "region_drain")
+;; #[body 10 1]
+(sde:set-default-material "Silicide")
+;; "Silicon"
+(sde:set-default-material "SiO2")
+;; "Silicide"
+(bound? 'region_sio2)
+;; #f
+(sdegeo:create-rectangle (position 0.25 0 0)  (position 1.25 -0.005 0) "SiO2" "region_sio2")
+;; #[body 11 1]
+(sdegeo:insert-vertex (position 0.2 0 0))
+;; (#[vertex 12 1])
+(sdegeo:insert-vertex (position 1.3 0 0))
+;; (#[vertex 13 1])
+
+;; ()
+
+;; ()
+(sdegeo:fillet-2d (list (car (find-vertex-id (position 0.2 0 0)))) 0.1)
+
+;; ()
+(sdegeo:fillet-2d (list (car (find-vertex-id (position 0.25 -0.005 0)))) 0.1)
+
+;; ()
+(roll)
+;; -1
+(sdegeo:set-default-boolean "BAB")
+;; "ABA"
+(sdegeo:fillet-2d (list (car (find-vertex-id (position 0.25 0.1 0)))) 0)
+
+;; ()
+
+;; ()
+
+;; ()
+(sdegeo:fillet-2d (list (car (find-vertex-id (position 0.25 0.1 0)))) 0.1)
+
+;; ()
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(sdegeo:insert-vertex (position 0.2 0 0))
+;; (#[vertex 93 1])
+(sdegeo:insert-vertex (position 1.3 0 0))
+;; (#[vertex 94 1])
+(sdegeo:fillet-2d (list (car (find-vertex-id (position 0.25 0.1 0)))) 0.1)
+
+;; ()
+(sdegeo:fillet-2d (list (car (find-vertex-id (position 1.25 0.1 0)))) 0.1)
+
+;; ()
+(sdegeo:define-contact-set "drain" 4  (color:rgb 1 0 0 ) "##")
+;; ()
+(sdegeo:define-contact-set "source" 4  (color:rgb 1 1 0 ) "##")
+;; ()
+(sdegeo:define-contact-set "gate" 4  (color:rgb 1 1 1 ) "##")
+;; ()
+(sdegeo:define-contact-set "substrate" 4  (color:rgb 1 0 1 ) "##")
+;; ()
+(sdegeo:set-current-contact-set "drain")
+;; ""
+(sdegeo:set-current-contact-set "source")
+;; "drain"
+(sdegeo:set-current-contact-set "gate")
+;; "source"
+(sdegeo:set-current-contact-set "substrate")
+;; "gate"
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "substrate")
+;; "substrate"
+(sdegeo:set-contact (list (car (find-edge-id (position 0.75 0 0)))) "substrate")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "gate")
+;; "substrate"
+(sdegeo:set-contact (list (car (find-edge-id (position 0.75 -0.005 0)))) "gate")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "source")
+;; "gate"
+(sdegeo:set-contact (list (car (find-edge-id (position 0.1 0 0)))) "source")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "drain")
+;; "source"
+(sdegeo:set-contact (list (car (find-edge-id (position 1.4 0 0)))) "drain")
+
+;; ()
+(render:rebuild)
+;; ()
+
+;; ()
+
+;; ()
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(sdegeo:set-contact (list (car (find-edge-id (position 1.4 0 0)))) "drain")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "source")
+;; "drain"
+(sdegeo:set-contact (list (car (find-edge-id (position 0.1 0 0)))) "source")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "substrate")
+;; "source"
+(sdegeo:set-contact (list (car (find-edge-id (position 0.75 0.7 0)))) "substrate")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "gate")
+;; "substrate"
+(sdegeo:set-contact (list (car (find-edge-id (position 0.75 -0.005 0)))) "gate")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdedr:define-constant-profile "ConstantProfileDefinition_substr

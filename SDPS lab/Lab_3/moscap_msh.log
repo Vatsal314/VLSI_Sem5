@@ -1,0 +1,51 @@
+** Generating 2d grid **
+
+Creating binary tree...done.
+Imprinting binary tree on the boundary...done.
+Optimizing boundary nodes...done.
+
+Number of vertices after binary tree generation : 
+  2535 (tree) + 334 (boundary)
+
+** Delaunizing the mesh **
+
+Creating delaunizer input...done.
+Solving edges...done 
+Optimizing elements...done. (2669 vertices)
+Fixing diagonals...done.
+
+The final mesh has: 
+    2665 points.
+    5120 elements.
+       5 regions.
+Max. connectivity = 6 located at (0.046875;0.0375)
+
+
+==============================  tri-grid quality  ================================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   10  12   2      10  10       2  12  43                                
+---------------------------------------------------------------------------------
+minAngle: 0.477454  maxAngle: 90
+nVerts = 2665  nTris = 5120  nMats = 3
+max connectivity (tris per node): 6 [near (0.046875 0.0375)]
+bmin: -0 -0
+bmax: 3 0.6
+min edgeLength: 0.000390625  [near (2.4375 0.500195)]
+min volume: 9.15527e-06  max volume: 0.000878906  Total volume: 1.8
+bbox  volume: 1.8
+Are all boundaries on bbox? true
+=================================================================================
+
+Smallest region: oxide_region  Total volume: 0.15
+Interpolating data...done.
+Saving file /home/student/STUDENT/230959166_Vatsal/Lab_3/moscap_msh.tdr...done.
+
+===============================  Timer Report===================================
+              Total Mesh Generation Time:    0.0563s       100%
+                       Rate of #Vertices:  4.73e+04
+                          Rate of #Edges:  9.73e+04
+                          Rate of #Faces:  9.09e+04
+                       Rate of #Elements:         0
+
+                            Time Covered:         0s         0%
+

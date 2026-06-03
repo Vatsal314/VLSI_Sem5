@@ -1,0 +1,466 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Sep 30, 2025. 09:59:39.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/nmos1_fps.tdr -fod
+create_plot -dataset nmos1_fps
+select_plots {Plot_nmos1_fps}
+#-> Plot_nmos1_fps
+#-> Plot_nmos1_fps
+#-> nmos1_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/nmos2_fps.tdr -fod
+create_plot -dataset nmos2_fps
+select_plots {Plot_nmos2_fps}
+#-> Plot_nmos2_fps
+#-> Plot_nmos2_fps
+#-> nmos2_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/nmos3_fps.tdr -fod
+create_plot -dataset nmos3_fps
+select_plots {Plot_nmos3_fps}
+#-> Plot_nmos3_fps
+#-> Plot_nmos3_fps
+#-> nmos3_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/nmos4_fps.tdr -fod
+create_plot -dataset nmos4_fps
+select_plots {Plot_nmos4_fps}
+#-> Plot_nmos4_fps
+#-> Plot_nmos4_fps
+#-> nmos4_fps
+export_view /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/nmos.jpg -format jpg
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/nmos_final_fps.tdr -fod
+create_plot -dataset nmos_final_fps
+select_plots {Plot_nmos_final_fps}
+#-> Plot_nmos_final_fps
+#-> Plot_nmos_final_fps
+#-> nmos_final_fps
+export_view /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/nmos.jpg -format jpg -overwrite
+#-> 0
+set_material_prop {Aluminum Interface Gas Nitride Oxide PolySilicon Silicon RefinementBox Contact JunctionLine} -plot Plot_nmos_final_fps -geom nmos_final_fps -show_mesh
+#-> 0
+set_material_prop {Aluminum Interface Gas Nitride Oxide PolySilicon Silicon RefinementBox Contact JunctionLine} -plot Plot_nmos_final_fps -geom nmos_final_fps -hide_mesh
+#-> 0
+select_plots {Plot_nmos1_fps}
+#-> Plot_nmos1_fps
+select_plots {Plot_nmos1_fps Plot_nmos_final_fps}
+#-> Plot_nmos1_fps Plot_nmos_final_fps
+select_plots {Plot_nmos1_fps Plot_nmos_final_fps Plot_nmos2_fps}
+#-> Plot_nmos1_fps Plot_nmos2_fps Plot_nmos_final_fps
+select_plots {Plot_nmos1_fps Plot_nmos2_fps Plot_nmos_final_fps Plot_nmos3_fps}
+#-> Plot_nmos1_fps Plot_nmos2_fps Plot_nmos3_fps Plot_nmos_final_fps
+select_plots {Plot_nmos1_fps Plot_nmos2_fps Plot_nmos3_fps Plot_nmos_final_fps Plot_nmos4_fps}
+#-> Plot_nmos1_fps Plot_nmos2_fps Plot_nmos3_fps Plot_nmos4_fps Plot_nmos_final_fps
+set_material_prop {Aluminum Interface Gas Nitride Oxide PolySilicon Silicon RefinementBox JunctionLine} -plot Plot_nmos4_fps -geom nmos4_fps -show_mesh
+#-> 0
+set_material_prop {Aluminum Interface Gas Nitride Oxide PolySilicon Silicon RefinementBox JunctionLine} -plot Plot_nmos4_fps -geom nmos4_fps -hide_mesh
+#-> 0
+select_plots {Plot_nmos1_fps}
+#-> Plot_nmos1_fps
+set_legend_prop -plot Plot_nmos1_fps -position {0.8 0.5} -size {0.152131 0.3}
+#-> 0
+set_material_prop {Gas Interface Oxide PolySilicon Silicon JunctionLine} -plot Plot_nmos1_fps -geom nmos1_fps -show_mesh
+#-> 0
+select_plots {Plot_nmos2_fps}
+#-> Plot_nmos2_fps
+set_material_prop {Gas Interface Oxide PolySilicon Silicon RefinementBox JunctionLine} -plot Plot_nmos2_fps -geom nmos2_fps -show_mesh
+#-> 0
+select_plots {Plot_nmos3_fps}
+#-> Plot_nmos3_fps
+set_material_prop {Gas Interface Nitride Oxide PolySilicon Silicon RefinementBox JunctionLine} -plot Plot_nmos3_fps -geom nmos3_fps -show_mesh
+#-> 0
+select_plots {Plot_nmos4_fps}
+#-> Plot_nmos4_fps
+set_material_prop {Aluminum Interface Gas Nitride Oxide PolySilicon Silicon RefinementBox JunctionLine} -plot Plot_nmos4_fps -geom nmos4_fps -show_mesh
+#-> 0
+select_plots {Plot_nmos_final_fps}
+#-> Plot_nmos_final_fps
+set_material_prop {Aluminum Interface Gas Nitride Oxide PolySilicon Silicon RefinementBox Contact JunctionLine} -plot Plot_nmos_final_fps -geom nmos_final_fps -show_mesh
+#-> 0
+windows_style -style max
+#-> 0
+set_material_prop {Aluminum Interface Gas Nitride Oxide PolySilicon Silicon RefinementBox Contact JunctionLine} -plot Plot_nmos_final_fps -geom nmos_final_fps -hide_mesh
+#-> 0
+create_cutline -plot Plot_nmos_final_fps -type x -at 0.0278992
+#-> C1(nmos_final_fps)
+create_plot -dataset C1(nmos_final_fps) -1d
+select_plots {Plot_C1(nmos_final_fps)}
+#-> Plot_C1(nmos_final_fps)
+#-> Plot_C1(nmos_final_fps)
+set_axis_prop -plot Plot_C1(nmos_final_fps) -axis y -type log
+#-> 0
+create_curve -axisX Y -axisY NetActive -dataset {C1(nmos_final_fps)} -plot Plot_C1(nmos_final_fps)
+#-> Curve_1
+set_axis_prop -plot Plot_C1(nmos_final_fps) -axis x -range {-1.23117 1.26178}
+#-> 0
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.2
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.7
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.8
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.2
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+remove_curves -plot Plot_C1(nmos_final_fps) {Curve_1}
+#-> Curve_1
+create_curve -axisX Y -axisY Arsenic -dataset {C1(nmos_final_fps)} -plot Plot_C1(nmos_final_fps)
+#-> Curve_1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.8
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 0.9
+zoom_plot -plot Plot_C1(nmos_final_fps) -factor 1.1
+create_curve -axisX Y -axisY Boron -dataset {C1(nmos_final_fps)} -plot Plot_C1(nmos_final_fps)
+#-> Curve_2
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/IdVg_IdVg_nMOSFET_des.plt
+#-> IdVg_IdVg_nMOSFET_des
+set_plot_prop -plot {Plot_C1(nmos_final_fps)} -hide
+select_plots {Plot_nmos_final_fps}
+#-> Plot_nmos_final_fps
+#-> 0
+set_plot_prop -plot {Plot_nmos_final_fps} -hide
+select_plots {Plot_nmos4_fps}
+#-> Plot_nmos4_fps
+#-> 0
+set_plot_prop -plot {Plot_nmos4_fps} -hide
+select_plots {Plot_nmos3_fps}
+#-> Plot_nmos3_fps
+#-> 0
+set_plot_prop -plot {Plot_nmos3_fps} -hide
+select_plots {Plot_nmos2_fps}
+#-> Plot_nmos2_fps
+#-> 0
+set_plot_prop -plot {Plot_nmos2_fps} -hide
+select_plots {Plot_nmos1_fps}
+#-> Plot_nmos1_fps
+#-> 0
+set_plot_prop -plot {Plot_nmos1_fps} -hide
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/IdVg_IdVg_nMOSFET_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVg_IdVg_nMOSFET_des_2
+remove_plots {Plot_1}
+select_plots {Plot_nmos1_fps}
+#-> Plot_nmos1_fps
+#-> Plot_1
+remove_plots {Plot_nmos1_fps}
+select_plots {Plot_nmos2_fps}
+#-> Plot_nmos2_fps
+#-> Plot_nmos1_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/IdVg_IdVg_nMOSFET_des.plt
+create_plot -1d
+select_plots {Plot_2}
+#-> Plot_2
+#-> Plot_2
+#-> IdVg_IdVg_nMOSFET_des_3
+create_curve -axisX {gate OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVg_IdVg_nMOSFET_des} -plot Plot_2
+#-> Curve_1
+set_axis_prop -plot Plot_2 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_2 -axis y -type linear
+#-> 0
+set_axis_prop -plot Plot_2 -axis y -type log
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/IdVg_nMOSFET_des.tdr -fod
+create_plot -dataset IdVg_nMOSFET_des
+select_plots {Plot_IdVg_nMOSFET_des}
+#-> Plot_IdVg_nMOSFET_des
+#-> Plot_IdVg_nMOSFET_des
+#-> IdVg_nMOSFET_des
+set_field_prop DopingConcentration -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -hide_bands
+#-> 0
+set_field_prop DopingConcentration -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop eDensity -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop eDensity -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -hide_bands
+#-> 0
+set_field_prop eDensity -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop eDensity -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show
+#-> 0
+set_field_prop eDensity -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -hide
+#-> 0
+set_field_prop eDensity -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show
+#-> 0
+set_field_prop eDensity -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -hide
+#-> 0
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.61051
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 2.6923
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.961398
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.61051
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.21
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.751315
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.751315
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.751315
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.513158
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.21
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+move_plot -plot Plot_IdVg_nMOSFET_des -position {0.0295338 -0.118135}
+#-> 0
+move_plot -plot Plot_IdVg_nMOSFET_des -position {0.00399106 -0.0614623}
+#-> 0
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.21
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.21
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.4641
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.331
+move_plot -plot Plot_IdVg_nMOSFET_des -position {-0.0103514 -0.0304948}
+#-> 0
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.4641
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.21
+move_plot -plot Plot_IdVg_nMOSFET_des -position {0.00118649 0.0310861}
+#-> 0
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.751315
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+move_plot -plot Plot_IdVg_nMOSFET_des -position {-0.00173714 -0.0132023}
+#-> 0
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.331
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.826446
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.826446
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.826446
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.826446
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.826446
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.751315
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.826446
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.826446
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_nMOSFET_des -factor 1.1
+set_field_prop ElectrostaticPotential -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop ImpactIonization -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop BandGap -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop ValenceBandEnergy -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop QuasiFermiPotential -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop Band2BandGeneration -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop DonorConcentration -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop DopingConcentration -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop BandgapNarrowing -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop DonorConcentration -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+set_field_prop DopingConcentration -plot Plot_IdVg_nMOSFET_des -geom IdVg_nMOSFET_des -show_bands
+#-> 0
+create_cutline -plot Plot_IdVg_nMOSFET_des -type y -at -0.05
+#-> C1(IdVg_nMOSFET_des)
+create_plot -dataset C1(IdVg_nMOSFET_des) -1d
+select_plots {Plot_C1(IdVg_nMOSFET_des)}
+#-> Plot_C1(IdVg_nMOSFET_des)
+#-> Plot_C1(IdVg_nMOSFET_des)
+set_axis_prop -plot Plot_C1(IdVg_nMOSFET_des) -axis y -type log
+#-> 0
+create_curve -axisX X -axisY DopingConcentration -dataset {C1(IdVg_nMOSFET_des)} -plot Plot_C1(IdVg_nMOSFET_des)
+#-> Curve_1
+set_axis_prop -plot Plot_C1(IdVg_nMOSFET_des) -axis x -range {-0.843436 0.73314}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.3
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.7
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.7
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.3
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {0.0776857 2.00254e+14}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.00493355 2.46366e+36}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.3
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.4
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {0.0930848 -1.60185e+14}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.0136446 6.10017e+15}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.0525205 6.40398e+16}
+#-> 0
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {0.0896691 -2.21046e+14}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.0252316 6.83817e+15}
+#-> 0
+remove_curves -plot Plot_C1(IdVg_nMOSFET_des) {Curve_1}
+#-> Curve_1
+create_curve -axisX X -axisY ConductionBandEnergy -dataset {C1(IdVg_nMOSFET_des)} -plot Plot_C1(IdVg_nMOSFET_des)
+#-> Curve_1
+create_curve -axisX X -axisY ValenceBandEnergy -dataset {C1(IdVg_nMOSFET_des)} -plot Plot_C1(IdVg_nMOSFET_des)
+#-> Curve_2
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+set_axis_prop -plot Plot_C1(IdVg_nMOSFET_des) -axis y -type linear
+#-> 0
+set_axis_prop -plot Plot_C1(IdVg_nMOSFET_des) -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_C1(IdVg_nMOSFET_des) -axis y -type linear
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.3
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.7
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.4
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.7
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {0.0294434 -24.9441}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.7
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.6
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.3
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.5
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.3
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.5
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.4
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.0109232 -7.93668}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.2
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.1
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.8
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 0.9
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.0806202 -5.5574}
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 2
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 3
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 4
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 5
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 6
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 2
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 3
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 4
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 5
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 4
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 3
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 5
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 4
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_C1(IdVg_nMOSFET_des) -line_width 3
+#-> 0
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.0175261 5.257}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -factor 1.01134
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -reset
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -window {-0.0348847 -8.15375 0.046145 2.92653}
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {-0.00158882 0.194879}
+#-> 0
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -reset
+zoom_plot -plot Plot_C1(IdVg_nMOSFET_des) -window {-0.0251053 -7.8954 0.0230934 3.04135}
+move_plot -plot Plot_C1(IdVg_nMOSFET_des) -position {0.00352585 0.0824378}
+#-> 0
+exit 0

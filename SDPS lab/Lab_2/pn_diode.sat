@@ -1,0 +1,439 @@
+1600 0 13 0           
+3 SDE 19 ACIS 30.0.1 Unknown 24 Tue Aug  5 11:10:06 2025 
+1 9.9999999999999995e-07 1e-10 
+eye_refinement $13 -1 @5 grid  3 @3 tri 1 @4 surf 0 @3 adj 0 @4 grad 0 @9 postcheck 0 @4 stol 0 @4 ntol 15 @4 dsil 0 @8 flatness 0 @7 pixarea 0 @4 hmax 0 @6 gridar 0 @5 mgrid 2048 @5 ugrid 0 @5 vgrid 0 @10 end_fields #
+wcs $14 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+wcs $15 -1 0 1 0 0 0 1 1 0 0 0 0 0 1 rotate no_reflect no_shear #
+wcs $16 -1 1 0 0 -0 0 1 0 -1 0 0 0 0 1 rotate no_reflect no_shear #
+body $17 -1 -1 $-1 $18 $-1 $19 T 0 0 0 5 1 0 #
+body $20 -1 -1 $-1 $21 $-1 $22 T 4 1 0 5 1.5 0 #
+body $23 -1 -1 $-1 $24 $-1 $25 T 1.75 1 0 3 1.5 0 #
+body $26 -1 -1 $-1 $27 $-1 $28 T 0 1 0 1.25 1.5 0 #
+body $29 -1 -1 $-1 $30 $-1 $31 T 1 1 0 2 3.5 0 #
+body $32 -1 -1 $-1 $33 $-1 $34 T 2.75 1 0 4.25 3.5 0 #
+body $35 -1 -1 $-1 $36 $-1 $37 T 1 0.69999999999999996 0 2 1 0 #
+body $38 -1 -1 $-1 $39 $-1 $-1 T 1 1 0 2 1 0 #
+body $40 -1 -1 $-1 $41 $-1 $-1 T -1.3026 -0.54869999999999997 0 5.9622000000000002 3.8992 0 #
+name_attrib-gen-attrib $-1 -1 $-1 $-1 $0 2 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @7 sde-ref #
+entity_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $1 2 1 1 2 1 1 1 1 1 1 1 1 0 1 0 1 1 1 @4 base $1 #
+entity_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $2 2 1 1 2 1 1 1 1 1 1 1 1 0 1 0 1 1 1 @5 wp_yz $1 #
+entity_attrib-name_attrib-gen-attrib $-1 -1 $-1 $-1 $3 2 1 1 2 1 1 1 1 1 1 1 1 0 1 0 1 1 1 @5 wp_xz $1 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $42 $-1 $4 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @5 black #
+lump $-1 -1 -1 $-1 $-1 $43 $4 T 0 0 0 5 1 0 #
+transform $-1 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+string_attrib-name_attrib-gen-attrib $-1 -1 $44 $-1 $5 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @5 black #
+lump $-1 -1 -1 $-1 $-1 $45 $5 T 4 1 0 5 1.5 0 #
+transform $-1 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+string_attrib-name_attrib-gen-attrib $-1 -1 $46 $-1 $6 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @5 black #
+lump $-1 -1 -1 $-1 $-1 $47 $6 T 1.75 1 0 3 1.5 0 #
+transform $-1 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+string_attrib-name_attrib-gen-attrib $-1 -1 $48 $-1 $7 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @5 black #
+lump $-1 -1 -1 $-1 $-1 $49 $7 T 0 1 0 1.25 1.5 0 #
+transform $-1 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+string_attrib-name_attrib-gen-attrib $-1 -1 $50 $-1 $8 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @5 black #
+lump $-1 -1 -1 $-1 $-1 $51 $8 T 1 1 0 2 3.5 0 #
+transform $-1 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+string_attrib-name_attrib-gen-attrib $-1 -1 $52 $-1 $9 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @5 black #
+lump $-1 -1 -1 $-1 $-1 $53 $9 T 2.75 1 0 4.25 3.5 0 #
+transform $-1 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+string_attrib-name_attrib-gen-attrib $-1 -1 $54 $-1 $10 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @5 black #
+lump $-1 -1 -1 $-1 $-1 $55 $10 T 1 0.69999999999999996 0 2 1 0 #
+transform $-1 -1 1 0 0 0 1 0 0 0 1 0 0 0 1 no_rotate no_reflect no_shear #
+string_attrib-name_attrib-gen-attrib $-1 -1 $56 $-1 $11 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @3 DRS @12 RefEvalWin_n #
+lump $-1 -1 -1 $-1 $-1 $57 $11 T 1 1 0 2 1 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $58 $-1 $12 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @3 DRS @17 RefEvalWin_global #
+lump $-1 -1 -1 $-1 $-1 $59 $12 T -1.3026 -0.54869999999999997 0 5.9622000000000002 3.8992 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $60 $17 $4 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @6 region @9 substrate #
+shell $-1 -1 -1 $-1 $-1 $-1 $61 $-1 $18 T 0 0 0 5 1 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $62 $20 $5 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @6 region @6 sio2_1 #
+shell $-1 -1 -1 $-1 $-1 $-1 $63 $-1 $21 T 4 1 0 5 1.5 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $64 $23 $6 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @6 region @6 sio2_2 #
+shell $-1 -1 -1 $-1 $-1 $-1 $65 $-1 $24 T 1.75 1 0 3 1.5 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $66 $26 $7 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @6 region @6 sio2_3 #
+shell $-1 -1 -1 $-1 $-1 $-1 $67 $-1 $27 T 0 1 0 1.25 1.5 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $68 $29 $8 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @6 region @5 anode #
+shell $-1 -1 -1 $-1 $-1 $-1 $69 $-1 $30 T 1 1 0 2 3.5 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $70 $32 $9 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @6 region @7 cathode #
+shell $-1 -1 -1 $-1 $-1 $-1 $71 $-1 $33 T 2.75 1 0 4.25 3.5 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $72 $35 $10 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @6 region @8 n_region #
+shell $-1 -1 -1 $-1 $-1 $-1 $73 $-1 $36 T 1 0.69999999999999996 0 2 1 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $74 $38 $11 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @4 gray #
+shell $-1 -1 -1 $-1 $-1 $-1 $-1 $75 $39 T 1 1 0 2 1 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $76 $40 $12 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @12 transmission @4 gray #
+shell $-1 -1 -1 $-1 $-1 $-1 $77 $-1 $41 T -1.3026 -0.54869999999999997 0 5.9622000000000002 3.8992 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $78 $42 $4 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @8 material @7 Silicon #
+face $-1 -1 -1 $-1 $-1 $79 $43 $-1 $80 forward double out T 0 0 0 5 1 0 F #
+string_attrib-name_attrib-gen-attrib $-1 -1 $81 $44 $5 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @8 material @4 SiO2 #
+face $-1 -1 -1 $-1 $-1 $82 $45 $-1 $83 forward double out T 4 1 0 5 1.5 0 F #
+string_attrib-name_attrib-gen-attrib $-1 -1 $84 $46 $6 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @8 material @4 SiO2 #
+face $-1 -1 -1 $-1 $-1 $85 $47 $-1 $86 forward double out T 1.75 1 0 3 1.5 0 F #
+string_attrib-name_attrib-gen-attrib $-1 -1 $87 $48 $7 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @8 material @4 SiO2 #
+face $-1 -1 -1 $-1 $-1 $88 $49 $-1 $89 forward double out T 0 1 0 1.25 1.5 0 F #
+string_attrib-name_attrib-gen-attrib $-1 -1 $90 $50 $8 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @8 material @3 TiN #
+face $-1 -1 -1 $-1 $-1 $91 $51 $-1 $92 forward double out T 1 1 0 2 3.5 0 F #
+string_attrib-name_attrib-gen-attrib $-1 -1 $93 $52 $9 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @8 material @3 TiN #
+face $-1 -1 -1 $-1 $-1 $94 $53 $-1 $95 forward double out T 2.75 1 0 4.25 3.5 0 F #
+string_attrib-name_attrib-gen-attrib $-1 -1 $96 $54 $10 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @8 material @7 Silicon #
+face $-1 -1 -1 $-1 $-1 $97 $55 $-1 $98 forward double out T 1 0.69999999999999996 0 2 1 0 F #
+render-rbase-attrib $-1 -1 $-1 $56 $11 1 1 1 1 1 1 1 1 1 1 1 1 0 1 0 1 1 1 $99 $-1 0 0 #
+wire $-1 -1 -1 $-1 $-1 $100 $57 $-1 out T 1 1 0 2 1 0 #
+render-rbase-attrib $-1 -1 $-1 $58 $12 1 1 1 1 1 1 1 1 1 1 1 1 0 1 0 1 1 1 $101 $-1 0 0 #
+face $-1 -1 -1 $-1 $-1 $102 $59 $-1 $103 forward double out F F #
+rgb_color-st-attrib $-1 -1 $-1 $60 $4 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 0.71372549019607845 0.75686274509803919 #
+loop $-1 -1 -1 $-1 $-1 $104 $61 T 0 0 0 5 1 0 unknown #
+plane-surface $-1 -1 -1 $-1 2.5 0.5 0 0 0 1 1 0 0 forward_v I I I I #
+rgb_color-st-attrib $-1 -1 $-1 $62 $5 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0.49019607843137253 0.019607843137254902 0.019607843137254902 #
+loop $-1 -1 -1 $-1 $-1 $105 $63 T 4 1 0 5 1.5 0 unknown #
+plane-surface $-1 -1 -1 $-1 4.5 1.2499999999999998 0 0 0 1 1 0 0 forward_v I I I I #
+rgb_color-st-attrib $-1 -1 $-1 $64 $6 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0.49019607843137253 0.019607843137254902 0.019607843137254902 #
+loop $-1 -1 -1 $-1 $-1 $106 $65 T 1.75 1 0 3 1.5 0 unknown #
+plane-surface $-1 -1 -1 $-1 2.375 1.25 0 0 0 1 1 0 0 forward_v I I I I #
+rgb_color-st-attrib $-1 -1 $-1 $66 $7 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0.49019607843137253 0.019607843137254902 0.019607843137254902 #
+loop $-1 -1 -1 $-1 $-1 $107 $67 T 0 1 0 1.25 1.5 0 unknown #
+plane-surface $-1 -1 -1 $-1 0.625 1.25 0 0 0 1 1 0 0 forward_v I I I I #
+rgb_color-st-attrib $-1 -1 $-1 $68 $8 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0.80392156862745101 0.72941176470588232 0.58823529411764708 #
+loop $-1 -1 -1 $-1 $-1 $108 $69 T 1 1 0 2 3.5 0 unknown #
+plane-surface $-1 -1 -1 $-1 1.5 2.25 0 0 0 1 1 0 0 forward_v I I I I #
+rgb_color-st-attrib $-1 -1 $-1 $70 $9 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 0.80392156862745101 0.72941176470588232 0.58823529411764708 #
+loop $-1 -1 -1 $-1 $-1 $109 $71 T 2.75 1 0 4.25 3.5 0 unknown #
+plane-surface $-1 -1 -1 $-1 3.5 2.25 0 0 0 1 1 0 0 forward_v I I I I #
+rgb_color-st-attrib $-1 -1 $-1 $72 $10 2 1 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 0.71372549019607845 0.75686274509803919 #
+loop $-1 -1 -1 $-1 $-1 $110 $73 T 1 0.69999999999999996 0 2 1 0 unknown #
+plane-surface $-1 -1 -1 $-1 1.5000000000000004 0.8500000000000002 0 0 0 1 1 0 0 forward_v I I I I #
+rh_material-rh_entity $-1 -1 4 0 @5 plain @5 color -4 0 1 0 @5 phong @14 ambient factor -2 1 @14 diffuse factor -2 0.75 @15 specular factor -2 0.5 @8 exponent -2 10 @14 specular color -4 1 1 1 @4 none @4 none #
+coedge $-1 -1 -1 $-1 $100 $100 $-1 $111 forward $75 $-1 #
+rh_material-rh_entity $-1 -1 4 0 @5 plain @5 color -4 0 1 0 @5 phong @14 ambient factor -2 1 @14 diffuse factor -2 0.75 @15 specular factor -2 0.5 @8 exponent -2 10 @14 specular color -4 1 1 1 @4 none @4 none #
+loop $-1 -1 -1 $-1 $-1 $112 $77 T -1.3026 -0.54869999999999997 0 5.9622000000000002 3.8992 0 periphery $103 F #
+plane-surface $-1 -1 -1 $-1 2.3298000000000001 1.6752499999999999 0 0 0 1 1 0 0 forward_v I I I I #
+coedge $-1 -1 -1 $-1 $113 $114 $-1 $115 forward $79 $-1 #
+coedge $-1 -1 -1 $-1 $116 $117 $-1 $118 forward $82 $-1 #
+coedge $-1 -1 -1 $-1 $119 $120 $-1 $121 forward $85 $-1 #
+coedge $-1 -1 -1 $-1 $122 $123 $-1 $124 forward $88 $-1 #
+coedge $-1 -1 -1 $-1 $125 $126 $-1 $127 forward $91 $-1 #
+coedge $-1 -1 -1 $-1 $128 $129 $-1 $130 forward $94 $-1 #
+coedge $-1 -1 -1 $-1 $131 $132 $-1 $133 forward $97 $-1 #
+edge $-1 -1 -1 $-1 $134 0 $135 1 $100 $136 forward @7 unknown T 1 1 0 2 1 0 #
+coedge $-1 -1 -1 $-1 $137 $138 $-1 $139 reversed $102 $-1 #
+coedge $-1 -1 -1 $-1 $140 $104 $-1 $141 forward $79 $-1 #
+coedge $-1 -1 -1 $-1 $104 $142 $-1 $143 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $144 -0.30000000000000004 $145 -0 $104 $146 forward @7 unknown T 2 0.69999999999999996 0 2 1 0 #
+coedge $-1 -1 -1 $-1 $147 $105 $-1 $148 forward $82 $-1 #
+coedge $-1 -1 -1 $-1 $105 $149 $-1 $150 forward $82 $-1 #
+edge $-1 -1 -1 $-1 $151 0 $152 0.25 $105 $153 forward @7 unknown T 4 1 0 4.25 1 0 #
+coedge $-1 -1 -1 $-1 $154 $106 $-1 $155 forward $85 $-1 #
+coedge $-1 -1 -1 $-1 $106 $156 $-1 $157 forward $85 $-1 #
+edge $-1 -1 -1 $-1 $158 0 $159 0.25 $106 $160 forward @7 unknown T 1.75 1 0 2 1 0 #
+coedge $-1 -1 -1 $-1 $161 $107 $-1 $162 forward $88 $-1 #
+coedge $-1 -1 -1 $-1 $107 $163 $-1 $164 forward $88 $-1 #
+edge $-1 -1 -1 $-1 $165 0 $166 1 $107 $167 forward @7 unknown T 0 1 0 1 1 0 #
+coedge $-1 -1 -1 $-1 $168 $108 $-1 $169 forward $91 $-1 #
+coedge $-1 -1 -1 $-1 $108 $170 $-1 $171 forward $91 $-1 #
+edge $-1 -1 -1 $-1 $172 -0.25 $173 0 $108 $174 forward @7 unknown T 1 1.5 0 1.25 1.5 0 #
+coedge $-1 -1 -1 $-1 $175 $109 $-1 $176 forward $94 $-1 #
+coedge $-1 -1 -1 $-1 $109 $177 $-1 $178 forward $94 $-1 #
+edge $-1 -1 -1 $-1 $179 -0.25 $180 0 $109 $181 forward @7 unknown T 2.75 1.5 0 3 1.5 0 #
+coedge $-1 -1 -1 $-1 $182 $110 $-1 $183 forward $97 $-1 #
+coedge $-1 -1 -1 $-1 $110 $184 $-1 $185 forward $97 $-1 #
+edge $-1 -1 -1 $-1 $186 0 $187 1 $110 $188 forward @7 unknown T 1 0.69999999999999996 0 2 0.69999999999999996 0 #
+vertex $-1 -1 -1 $-1 $111 $189 #
+vertex $-1 -1 -1 $-1 $111 $190 #
+straight-curve $-1 -1 -1 $-1 1 1 0 1 0 0 I I #
+coedge $-1 -1 -1 $-1 $191 $112 $-1 $192 reversed $102 $-1 #
+coedge $-1 -1 -1 $-1 $112 $191 $-1 $193 reversed $102 $-1 #
+edge $-1 -1 -1 $-1 $194 0 $195 4.4478999999999997 $112 $196 forward @7 unknown T -1.3026 -0.54869999999999997 0 -1.3026 3.8992 0 #
+coedge $-1 -1 -1 $-1 $197 $113 $-1 $198 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $145 -1 $199 -0 $113 $200 forward @7 unknown T 1 0.69999999999999996 0 2 0.69999999999999996 0 #
+coedge $-1 -1 -1 $-1 $114 $201 $-1 $202 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $203 2.25 $144 3 $114 $204 forward @7 unknown T 2 1 0 2.75 1 0 #
+vertex $-1 -1 -1 $-1 $115 $205 #
+vertex $-1 -1 -1 $-1 $141 $206 #
+straight-curve $-1 -1 -1 $-1 2 0.69999999999999996 0 -0 -1 -0 F -0.30000000000000004 F -0 #
+coedge $-1 -1 -1 $-1 $207 $116 $-1 $208 forward $82 $-1 #
+edge $-1 -1 -1 $-1 $152 0.25 $209 1 $116 $210 forward @7 unknown T 4.25 1 0 5 1 0 #
+coedge $-1 -1 -1 $-1 $117 $207 $-1 $211 forward $82 $-1 #
+edge $-1 -1 -1 $-1 $212 0 $151 0.5 $117 $213 forward @7 unknown T 4 1 0 4 1.5 0 #
+vertex $-1 -1 -1 $-1 $118 $214 #
+vertex $-1 -1 -1 $-1 $148 $215 #
+straight-curve $-1 -1 -1 $-1 4 1 0 1 0 0 I I #
+coedge $-1 -1 -1 $-1 $216 $119 $-1 $217 forward $85 $-1 #
+edge $-1 -1 -1 $-1 $159 0.25 $218 1 $119 $219 forward @7 unknown T 2 1 0 2.75 1 0 #
+coedge $-1 -1 -1 $-1 $120 $220 $-1 $221 forward $85 $-1 #
+edge $-1 -1 -1 $-1 $222 0 $158 0.5 $120 $223 forward @7 unknown T 1.75 1 0 1.75 1.5 0 #
+vertex $-1 -1 -1 $-1 $121 $224 #
+vertex $-1 -1 -1 $-1 $155 $225 #
+straight-curve $-1 -1 -1 $-1 1.75 1 0 1 0 0 I I #
+coedge $-1 -1 -1 $-1 $226 $122 $-1 $227 forward $88 $-1 #
+edge $-1 -1 -1 $-1 $166 1 $228 1.25 $122 $229 forward @7 unknown T 1 1 0 1.25 1 0 #
+coedge $-1 -1 -1 $-1 $123 $226 $-1 $230 forward $88 $-1 #
+edge $-1 -1 -1 $-1 $231 0 $165 0.5 $123 $232 forward @7 unknown T 0 1 0 0 1.5 0 #
+vertex $-1 -1 -1 $-1 $124 $233 #
+vertex $-1 -1 -1 $-1 $162 $234 #
+straight-curve $-1 -1 -1 $-1 0 1 0 1 0 0 I I #
+coedge $-1 -1 -1 $-1 $235 $125 $-1 $236 forward $91 $-1 #
+edge $-1 -1 -1 $-1 $173 -0.5 $237 -0 $125 $238 forward @7 unknown T 1.25 1 0 1.25 1.5 0 #
+coedge $-1 -1 -1 $-1 $126 $239 $-1 $240 forward $91 $-1 #
+edge $-1 -1 -1 $-1 $241 0 $172 2 $126 $242 forward @7 unknown T 1 1.5 0 1 3.5 0 #
+vertex $-1 -1 -1 $-1 $127 $243 #
+vertex $-1 -1 -1 $-1 $169 $244 #
+straight-curve $-1 -1 -1 $-1 1.25 1.5 0 1 -0 -0 F -1.25 F -0 #
+coedge $-1 -1 -1 $-1 $245 $128 $-1 $246 forward $94 $-1 #
+edge $-1 -1 -1 $-1 $180 -0.5 $247 -0 $128 $248 forward @7 unknown T 3 1 0 3 1.5 0 #
+coedge $-1 -1 -1 $-1 $129 $249 $-1 $250 forward $94 $-1 #
+edge $-1 -1 -1 $-1 $251 0 $179 2 $129 $252 forward @7 unknown T 2.75 1.5 0 2.75 3.5 0 #
+vertex $-1 -1 -1 $-1 $130 $253 #
+vertex $-1 -1 -1 $-1 $176 $254 #
+straight-curve $-1 -1 -1 $-1 3 1.5 0 1 -0 -0 F -1 F -0 #
+coedge $-1 -1 -1 $-1 $255 $131 $-1 $256 forward $97 $-1 #
+edge $-1 -1 -1 $-1 $187 0 $257 0.30000000000000004 $131 $258 forward @7 unknown T 2 0.69999999999999996 0 2 1 0 #
+coedge $-1 -1 -1 $-1 $132 $255 $-1 $259 forward $97 $-1 #
+edge $-1 -1 -1 $-1 $260 0 $186 0.30000000000000004 $132 $261 forward @7 unknown T 1 0.69999999999999996 0 1 1 0 #
+vertex $-1 -1 -1 $-1 $133 $262 #
+vertex $-1 -1 -1 $-1 $133 $263 #
+straight-curve $-1 -1 -1 $-1 1 0.69999999999999996 0 1 0 0 I I #
+point $-1 -1 -1 $-1 1 1 0 #
+point $-1 -1 -1 $-1 2 1 0 #
+coedge $-1 -1 -1 $-1 $138 $137 $-1 $264 reversed $102 $-1 #
+edge $-1 -1 -1 $-1 $265 0 $194 7.2648000000000001 $137 $266 forward @7 unknown T -1.3026 -0.54869999999999997 0 5.9622000000000002 -0.54869999999999997 0 #
+edge $-1 -1 -1 $-1 $195 0 $267 7.2648000000000001 $138 $268 forward @7 unknown T -1.3026 3.8992 0 5.9622000000000002 3.8992 0 #
+vertex $-1 -1 -1 $-1 $192 $269 #
+vertex $-1 -1 -1 $-1 $193 $270 #
+straight-curve $-1 -1 -1 $-1 -1.3026 -0.54869999999999997 0 0 1 0 I I #
+coedge $-1 -1 -1 $-1 $271 $140 $-1 $272 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $199 -0.30000000000000004 $273 0 $140 $274 forward @7 unknown T 1 0.69999999999999996 0 1 1 0 #
+vertex $-1 -1 -1 $-1 $141 $275 #
+straight-curve $-1 -1 -1 $-1 1 0.69999999999999996 0 -1 -0 -0 F -1 F -0 #
+coedge $-1 -1 -1 $-1 $142 $276 $-1 $277 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $278 2 $203 2.25 $142 $204 forward @7 unknown T 2.75 1 0 3 1 0 #
+vertex $-1 -1 -1 $-1 $143 $279 #
+straight-curve $-1 -1 -1 $-1 5 1 0 -1 0 0 I I #
+point $-1 -1 -1 $-1 2 1 0 #
+point $-1 -1 -1 $-1 2 0.69999999999999996 0 #
+coedge $-1 -1 -1 $-1 $149 $147 $-1 $280 forward $82 $-1 #
+edge $-1 -1 -1 $-1 $209 0 $281 0.5 $147 $282 forward @7 unknown T 5 1 0 5 1.5 0 #
+vertex $-1 -1 -1 $-1 $148 $283 #
+straight-curve $-1 -1 -1 $-1 4 1 0 1 0 0 I I #
+edge $-1 -1 -1 $-1 $284 0.75 $212 1 $149 $285 forward @7 unknown T 4 1.5 0 4.25 1.5 0 #
+vertex $-1 -1 -1 $-1 $211 $286 #
+straight-curve $-1 -1 -1 $-1 4 1.5 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 4 1 0 #
+point $-1 -1 -1 $-1 4.25 1 0 #
+coedge $-1 -1 -1 $-1 $287 $154 $-1 $288 forward $85 $-1 #
+edge $-1 -1 -1 $-1 $218 1 $289 1.25 $154 $290 forward @7 unknown T 2.75 1 0 3 1 0 #
+vertex $-1 -1 -1 $-1 $217 $291 #
+straight-curve $-1 -1 -1 $-1 1.75 1 0 1 0 0 I I #
+coedge $-1 -1 -1 $-1 $156 $287 $-1 $292 forward $85 $-1 #
+edge $-1 -1 -1 $-1 $293 1 $222 1.25 $156 $294 forward @7 unknown T 1.75 1.5 0 2 1.5 0 #
+vertex $-1 -1 -1 $-1 $221 $295 #
+straight-curve $-1 -1 -1 $-1 1.75 1.5 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 1.75 1 0 #
+point $-1 -1 -1 $-1 2 1 0 #
+coedge $-1 -1 -1 $-1 $163 $161 $-1 $296 forward $88 $-1 #
+edge $-1 -1 -1 $-1 $228 0 $297 0.5 $161 $298 forward @7 unknown T 1.25 1 0 1.25 1.5 0 #
+vertex $-1 -1 -1 $-1 $162 $299 #
+straight-curve $-1 -1 -1 $-1 0 1 0 1 0 0 I I #
+edge $-1 -1 -1 $-1 $300 0.25 $231 1.25 $163 $301 forward @7 unknown T 0 1.5 0 1 1.5 0 #
+vertex $-1 -1 -1 $-1 $230 $302 #
+straight-curve $-1 -1 -1 $-1 0 1.5 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 0 1 0 #
+point $-1 -1 -1 $-1 1 1 0 #
+coedge $-1 -1 -1 $-1 $303 $168 $-1 $304 forward $91 $-1 #
+edge $305 -1 -1 $-1 $237 0.25 $306 0.75 $168 $307 forward @7 unknown T 1.25 1 0 1.75 1 0 #
+vertex $308 -1 -1 $-1 $236 $309 #
+straight-curve $-1 -1 -1 $-1 1.25 1 0 -0 -1 -0 F -0.5 F -0 #
+coedge $-1 -1 -1 $-1 $170 $303 $-1 $310 forward $91 $-1 #
+edge $311 -1 -1 $-1 $312 0 $241 1 $170 $313 forward @7 unknown T 1 3.5 0 2 3.5 0 #
+vertex $314 -1 -1 $-1 $240 $315 #
+straight-curve $-1 -1 -1 $-1 1 3.5 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 1 1.5 0 #
+point $-1 -1 -1 $-1 1.25 1.5 0 #
+coedge $-1 -1 -1 $-1 $316 $175 $-1 $317 forward $94 $-1 #
+edge $-1 -1 -1 $-1 $247 0.25 $318 1.25 $175 $319 forward @7 unknown T 3 1 0 4 1 0 #
+vertex $-1 -1 -1 $-1 $246 $320 #
+straight-curve $-1 -1 -1 $-1 3 1 0 -0 -1 -0 F -0.5 F -0 #
+coedge $-1 -1 -1 $-1 $177 $316 $-1 $321 forward $94 $-1 #
+edge $322 -1 -1 $-1 $323 0 $251 1.5 $177 $324 forward @7 unknown T 2.75 3.5 0 4.25 3.5 0 #
+vertex $325 -1 -1 $-1 $250 $326 #
+straight-curve $-1 -1 -1 $-1 2.75 3.5 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 2.75 1.5 0 #
+point $-1 -1 -1 $-1 3 1.5 0 #
+coedge $-1 -1 -1 $-1 $184 $182 $-1 $327 forward $97 $-1 #
+edge $-1 -1 -1 $-1 $257 0 $328 0.25 $182 $329 forward @7 unknown T 1.75 1 0 2 1 0 #
+vertex $-1 -1 -1 $-1 $183 $330 #
+straight-curve $-1 -1 -1 $-1 2 0.69999999999999996 0 0 1 0 I I #
+edge $-1 -1 -1 $-1 $331 0.75 $260 1 $184 $332 forward @7 unknown T 1 1 0 1.25 1 0 #
+vertex $-1 -1 -1 $-1 $259 $333 #
+straight-curve $-1 -1 -1 $-1 1 1 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 1 0.69999999999999996 0 #
+point $-1 -1 -1 $-1 2 0.69999999999999996 0 #
+edge $-1 -1 -1 $-1 $267 0 $265 4.4478999999999997 $191 $334 forward @7 unknown T 5.9622000000000002 -0.54869999999999997 0 5.9622000000000002 3.8992 0 #
+vertex $-1 -1 -1 $-1 $264 $335 #
+straight-curve $-1 -1 -1 $-1 5.9622000000000002 -0.54869999999999997 0 -1 0 0 I I #
+vertex $-1 -1 -1 $-1 $193 $336 #
+straight-curve $-1 -1 -1 $-1 -1.3026 3.8992 0 1 0 0 I I #
+point $-1 -1 -1 $-1 -1.3026 -0.54869999999999997 0 #
+point $-1 -1 -1 $-1 -1.3026 3.8992 0 #
+coedge $-1 -1 -1 $-1 $337 $197 $-1 $338 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $273 4 $339 5 $197 $204 forward @7 unknown T 0 1 0 1 1 0 #
+vertex $-1 -1 -1 $-1 $272 $340 #
+straight-curve $-1 -1 -1 $-1 1 1 0 -0 1 -0 F -0.30000000000000004 F -0 #
+point $-1 -1 -1 $-1 1 0.69999999999999996 0 #
+coedge $-1 -1 -1 $-1 $201 $341 $-1 $342 forward $79 $-1 #
+edge $343 -1 -1 $-1 $344 1 $278 2 $201 $204 forward @7 unknown T 3 1 0 4 1 0 #
+vertex $345 -1 -1 $-1 $202 $346 #
+point $-1 -1 -1 $-1 2.75 1 0 #
+edge $-1 -1 -1 $-1 $281 0 $284 0.75 $207 $285 forward @7 unknown T 4.25 1.5 0 5 1.5 0 #
+vertex $-1 -1 -1 $-1 $208 $347 #
+straight-curve $-1 -1 -1 $-1 5 1 0 0 1 0 I I #
+point $-1 -1 -1 $-1 5 1 0 #
+vertex $-1 -1 -1 $-1 $211 $348 #
+straight-curve $-1 -1 -1 $-1 5 1.5 0 -1 0 0 I I #
+point $-1 -1 -1 $-1 4 1.5 0 #
+coedge $-1 -1 -1 $-1 $220 $216 $-1 $349 forward $85 $-1 #
+edge $-1 -1 -1 $-1 $289 0 $350 0.5 $216 $351 forward @7 unknown T 3 1 0 3 1.5 0 #
+vertex $-1 -1 -1 $-1 $217 $352 #
+straight-curve $-1 -1 -1 $-1 1.75 1 0 1 0 0 I I #
+point $-1 -1 -1 $-1 2.75 1 0 #
+edge $-1 -1 -1 $-1 $353 0.25 $293 1 $220 $294 forward @7 unknown T 2 1.5 0 2.75 1.5 0 #
+vertex $-1 -1 -1 $-1 $221 $354 #
+straight-curve $-1 -1 -1 $-1 3 1.5 0 -1 0 0 I I #
+point $-1 -1 -1 $-1 1.75 1.5 0 #
+edge $-1 -1 -1 $-1 $297 0 $300 0.25 $226 $301 forward @7 unknown T 1 1.5 0 1.25 1.5 0 #
+vertex $-1 -1 -1 $-1 $227 $355 #
+straight-curve $-1 -1 -1 $-1 1.25 1 0 0 1 0 I I #
+point $-1 -1 -1 $-1 1.25 1 0 #
+vertex $-1 -1 -1 $-1 $230 $356 #
+straight-curve $-1 -1 -1 $-1 1.25 1.5 0 -1 0 0 I I #
+point $-1 -1 -1 $-1 0 1.5 0 #
+coedge $-1 -1 -1 $-1 $239 $235 $-1 $357 forward $91 $-1 #
+edge $-1 -1 -1 $-1 $306 -0.5 $358 0 $235 $359 forward @7 unknown T 1.75 1 0 1.75 1.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $360 $-1 $236 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+vertex $361 -1 -1 $-1 $304 $362 #
+straight-curve $-1 -1 -1 $-1 1 1 0 1 0 0 I I #
+no_merge_attribute-st-attrib $-1 -1 $363 $-1 $237 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 1.25 1 0 #
+edge $-1 -1 -1 $-1 $364 0.5 $312 2.5 $239 $365 forward @7 unknown T 2 1.5 0 2 3.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $366 $-1 $240 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+vertex $367 -1 -1 $-1 $310 $368 #
+straight-curve $-1 -1 -1 $-1 2 3.5 0 -1 0 0 I I #
+no_merge_attribute-st-attrib $-1 -1 $369 $-1 $241 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 1 3.5 0 #
+coedge $-1 -1 -1 $-1 $249 $245 $-1 $370 forward $94 $-1 #
+edge $-1 -1 -1 $-1 $318 -0.5 $371 0 $245 $372 forward @7 unknown T 4 1 0 4 1.5 0 #
+vertex $-1 -1 -1 $-1 $317 $373 #
+straight-curve $-1 -1 -1 $-1 2.75 1 0 1 0 0 I I #
+point $-1 -1 -1 $-1 3 1 0 #
+edge $-1 -1 -1 $-1 $374 0.5 $323 2.5 $249 $375 forward @7 unknown T 4.25 1.5 0 4.25 3.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $376 $-1 $250 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+vertex $377 -1 -1 $-1 $321 $378 #
+straight-curve $-1 -1 -1 $-1 4.25 3.5 0 -1 0 0 I I #
+no_merge_attribute-st-attrib $-1 -1 $379 $-1 $251 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 2.75 3.5 0 #
+edge $-1 -1 -1 $-1 $328 0.25 $331 0.75 $255 $380 forward @7 unknown T 1.25 1 0 1.75 1 0 #
+vertex $-1 -1 -1 $-1 $327 $381 #
+straight-curve $-1 -1 -1 $-1 2 1 0 -1 0 0 I I #
+point $-1 -1 -1 $-1 2 1 0 #
+vertex $-1 -1 -1 $-1 $259 $382 #
+straight-curve $-1 -1 -1 $-1 2 1 0 -1 0 0 I I #
+point $-1 -1 -1 $-1 1 1 0 #
+straight-curve $-1 -1 -1 $-1 5.9622000000000002 3.8992 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 5.9622000000000002 -0.54869999999999997 0 #
+point $-1 -1 -1 $-1 5.9622000000000002 3.8992 0 #
+coedge $-1 -1 -1 $-1 $383 $271 $-1 $384 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $339 0 $385 1 $271 $386 forward @7 unknown T 0 0 0 0 1 0 #
+vertex $-1 -1 -1 $-1 $272 $387 #
+point $-1 -1 -1 $-1 1 1 0 #
+coedge $-1 -1 -1 $-1 $276 $383 $-1 $388 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $389 0.75 $344 1 $276 $204 forward @7 unknown T 4 1 0 4.25 1 0 #
+no_merge_attribute-st-attrib $-1 -1 $390 $-1 $277 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+vertex $391 -1 -1 $-1 $277 $392 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $-1 $278 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 3 1 0 #
+point $-1 -1 -1 $-1 5 1.5 0 #
+point $-1 -1 -1 $-1 4.25 1.5 0 #
+edge $-1 -1 -1 $-1 $350 0 $353 0.25 $287 $294 forward @7 unknown T 2.75 1.5 0 3 1.5 0 #
+vertex $-1 -1 -1 $-1 $288 $393 #
+straight-curve $-1 -1 -1 $-1 3 1 0 0 1 0 I I #
+point $-1 -1 -1 $-1 3 1 0 #
+vertex $-1 -1 -1 $-1 $292 $394 #
+point $-1 -1 -1 $-1 2 1.5 0 #
+point $-1 -1 -1 $-1 1.25 1.5 0 #
+point $-1 -1 -1 $-1 1 1.5 0 #
+edge $-1 -1 -1 $-1 $358 -1.25 $364 -1 $303 $395 forward @7 unknown T 1.75 1.5 0 2 1.5 0 #
+vertex $-1 -1 -1 $-1 $357 $396 #
+straight-curve $-1 -1 -1 $-1 1.75 1.5 0 -0 1 -0 F -0.5 F -0 #
+no_merge_attribute-st-attrib $-1 -1 $397 $305 $236 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $398 $-1 $306 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 1.75 1 0 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $308 $237 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+vertex $-1 -1 -1 $-1 $310 $399 #
+straight-curve $-1 -1 -1 $-1 2 1 0 0 1 0 I I #
+no_merge_attribute-st-attrib $-1 -1 $400 $311 $240 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $401 $-1 $312 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 2 3.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $402 $314 $241 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+edge $-1 -1 -1 $-1 $371 -1 $374 -0.75 $316 $403 forward @7 unknown T 4 1.5 0 4.25 1.5 0 #
+vertex $-1 -1 -1 $-1 $370 $404 #
+straight-curve $-1 -1 -1 $-1 4 1.5 0 -0 1 -0 F -0.5 F -0 #
+point $-1 -1 -1 $-1 4 1 0 #
+vertex $-1 -1 -1 $-1 $321 $405 #
+straight-curve $-1 -1 -1 $-1 4.25 1 0 0 1 0 I I #
+no_merge_attribute-st-attrib $-1 -1 $406 $322 $250 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $407 $-1 $323 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 4.25 3.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $408 $325 $251 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+straight-curve $-1 -1 -1 $-1 2 1 0 -1 0 0 I I #
+point $-1 -1 -1 $-1 1.75 1 0 #
+point $-1 -1 -1 $-1 1.25 1 0 #
+coedge $-1 -1 -1 $-1 $341 $337 $-1 $409 forward $79 $-1 #
+edge $-1 -1 -1 $-1 $385 0 $410 5 $337 $411 forward @7 unknown T 0 0 0 5 0 0 #
+vertex $-1 -1 -1 $-1 $384 $412 #
+straight-curve $-1 -1 -1 $-1 0 1 0 0 -1 0 I I #
+point $-1 -1 -1 $-1 0 1 0 #
+edge $-1 -1 -1 $-1 $413 0 $389 0.75 $341 $204 forward @7 unknown T 4.25 1 0 5 1 0 #
+vertex $-1 -1 -1 $-1 $342 $414 #
+no_merge_attribute-st-attrib $-1 -1 $415 $343 $277 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $-1 $344 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 4 1 0 #
+point $-1 -1 -1 $-1 3 1.5 0 #
+point $-1 -1 -1 $-1 2.75 1.5 0 #
+straight-curve $-1 -1 -1 $-1 3 1.5 0 1 -0 -0 F -1.25 F -0 #
+point $-1 -1 -1 $-1 1.75 1.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $416 $360 $236 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $361 $306 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+point $-1 -1 -1 $-1 2 1.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $417 $366 $240 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $418 $367 $312 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $419 $369 $241 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+straight-curve $-1 -1 -1 $-1 5 1.5 0 1 -0 -0 F -1 F -0 #
+point $-1 -1 -1 $-1 4 1.5 0 #
+point $-1 -1 -1 $-1 4.25 1.5 0 #
+no_merge_attribute-st-attrib $-1 -1 $420 $376 $250 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $421 $377 $323 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $422 $379 $251 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+edge $-1 -1 -1 $-1 $410 0 $413 1 $383 $423 forward @7 unknown T 5 0 0 5 1 0 #
+vertex $-1 -1 -1 $-1 $384 $424 #
+straight-curve $-1 -1 -1 $-1 0 0 0 1 0 0 I I #
+point $-1 -1 -1 $-1 0 0 0 #
+vertex $-1 -1 -1 $-1 $409 $425 #
+point $-1 -1 -1 $-1 4.25 1 0 #
+string_attrib-name_attrib-gen-attrib $-1 -1 $-1 $390 $277 2 4 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @10 2d-contact @13 anode_contact #
+string_attrib-name_attrib-gen-attrib $-1 -1 $-1 $397 $236 2 4 2 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 @10 2d-contact @15 cathode_contact #
+no_merge_attribute-st-attrib $-1 -1 $426 $400 $240 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $427 $401 $312 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $428 $402 $241 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $429 $406 $250 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $430 $407 $323 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $431 $408 $251 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+straight-curve $-1 -1 -1 $-1 5 0 0 0 1 0 I I #
+point $-1 -1 -1 $-1 5 0 0 #
+point $-1 -1 -1 $-1 5 1 0 #
+no_merge_attribute-st-attrib $-1 -1 $432 $417 $240 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $433 $418 $312 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $419 $241 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $420 $250 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $434 $421 $323 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $422 $251 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $426 $240 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $427 $312 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+no_merge_attribute-st-attrib $-1 -1 $-1 $430 $323 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 #
+End-of-ACIS-data 

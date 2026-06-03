@@ -1,0 +1,205 @@
+
+                           Sentaurus Workbench gsub 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 1994 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+gsub is running on host 'tcadpc04' by user 'student'
+Binary '/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/bin/../lib/gsub0'
+Command line options '-verbose -swb_pid 4423 -q local:default -e {8 + 16 + 20 + 24} /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap'
+Current directory '/home/student/STUDENT/230959166_Vatsal/Lab_7'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/usr/tools/synopsys/sentaurus/X-2025.06
+	STRELEASE=current
+	STROOT_LIB=/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib
+	STDB=/home/student/STUDENT/230959166_Vatsal/Lab_7
+	DATEX=/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib/datexcodes.txt
+	DISPLAY=:0
+
+Starting swblm daemon...OK
+Project '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap'
+Application mode : traditional
+10:39:02 Sep 23 2025 <moscap> submitted to the batch system
+Loading global queue configuration file '/usr/tools/synopsys/sentaurus/X-2025.06/queues/gqueues.dat'...ok
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gtree.dat'
+>>>>> Preprocessing the project to run in normal mode
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gexec.cmd"'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gtree.dat'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sprocess_fps.cmd
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 8
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 16
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 20
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 24
++++Node successfully preprocessed+++
+Writing 'gexec.cmd'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gexec.cmd"'
+>>>>>>>>>> job '8' status changed from 'failed' to 'queued'
+>>>>>>>>>> job '16' status changed from 'failed' to 'queued'
+>>>>>>>>>> job '20' status changed from 'failed' to 'queued'
+>>>>>>>>>> job '24' status changed from 'failed' to 'queued'
+-----------------------------------------------------------------
+queue "local:default" - 8 16 20 24
+-----------------------------------------------------------------
+>>>>>>>>>> Initializing back-end schedulers...
+>>>>>>>> Loaded Schedulers are ... local
+local% initialize 'local' scheduler data
+>>>>> List of Active Schedulers : local
+<<<<<<<<<<
+>>>>>>>>>> job '8' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gtree.dat'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gexec.cmd"'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 8
++++Preprocessed results written to /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/pp8_des.cmd
++++Node successfully preprocessed+++
+>>>>>>>>>> os_rm /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/n8_des.job
+local% submit job 8 for local execution
+>>>>>>>>>> job '8' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '16' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gtree.dat'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gexec.cmd"'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 16
++++Preprocessed results written to /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/pp16_des.cmd
++++Node successfully preprocessed+++
+>>>>>>>>>> os_rm /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/n16_des.job
+local% submit job 16 for local execution
+>>>>>>>>>> job '16' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '20' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gtree.dat'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gexec.cmd"'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 20
++++Preprocessed results written to /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/pp20_des.cmd
++++Node successfully preprocessed+++
+>>>>>>>>>> os_rm /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/n20_des.job
+local% submit job 20 for local execution
+>>>>>>>>>> job '20' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '24' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gtree.dat'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gexec.cmd"'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sdevice_des.cmd for node 24
++++Preprocessed results written to /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/pp24_des.cmd
++++Node successfully preprocessed+++
+>>>>>>>>>> os_rm /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/n24_des.job
+local% submit job 24 for local execution
+>>>>>>>>>> job '24' status changed from 'ready' to 'pending'
+local% exec /usr/tools/synopsys/sentaurus/X-2025.06/bin/gjob -verbose -nice 19 --max_threads 1  -job 8 -swb_pid 4423 -gsub_pid 8919 -gsub_host tcadpc04 -gsub_port 39885  "/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap"
+>>>>>>>>>> job '8' status changed from 'pending' to 'running'
+10:39:03 Sep 23 2025     job 8 <sdevice> started on host 'tcadpc04': "sdevice pp8_des.cmd"
+>>>>>>>>>> job '8' status changed from 'running' to 'done'
+10:46:28 Sep 23 2025 +++ job 8 <sdevice> done: exit(0)
+local% exec /usr/tools/synopsys/sentaurus/X-2025.06/bin/gjob -verbose -nice 19 --max_threads 1  -job 16 -swb_pid 4423 -gsub_pid 8919 -gsub_host tcadpc04 -gsub_port 39885  "/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap"
+>>>>>>>>>> job '16' status changed from 'pending' to 'running'
+10:46:29 Sep 23 2025     job 16 <sdevice> started on host 'tcadpc04': "sdevice pp16_des.cmd"
+>>>>>>>>>> job '16' status changed from 'running' to 'done'
+10:54:16 Sep 23 2025 +++ job 16 <sdevice> done: exit(0)
+local% exec /usr/tools/synopsys/sentaurus/X-2025.06/bin/gjob -verbose -nice 19 --max_threads 1  -job 20 -swb_pid 4423 -gsub_pid 8919 -gsub_host tcadpc04 -gsub_port 39885  "/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap"
+>>>>>>>>>> job '20' status changed from 'pending' to 'running'
+10:54:17 Sep 23 2025     job 20 <sdevice> started on host 'tcadpc04': "sdevice pp20_des.cmd"
+>>>>>>>>>> job '20' status changed from 'running' to 'done'
+11:01:37 Sep 23 2025 +++ job 20 <sdevice> done: exit(0)
+local% exec /usr/tools/synopsys/sentaurus/X-2025.06/bin/gjob -verbose -nice 19 --max_threads 1  -job 24 -swb_pid 4423 -gsub_pid 8919 -gsub_host tcadpc04 -gsub_port 39885  "/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap"
+>>>>>>>>>> job '24' status changed from 'pending' to 'running'
+11:01:38 Sep 23 2025     job 24 <sdevice> started on host 'tcadpc04': "sdevice --max_threads 1  pp24_des.cmd"
+>>>>>>>>>> job '24' status changed from 'running' to 'done'
+11:09:33 Sep 23 2025 +++ job 24 <sdevice> done: exit(0)
+
+SCHEDULING REPORT
++++ done     : 8 16 20 24
+
+11:09:35 Sep 23 2025 <moscap> done (1833 sec)
+>>>>>> Writing to status file 1833
+gsub exits with status 0

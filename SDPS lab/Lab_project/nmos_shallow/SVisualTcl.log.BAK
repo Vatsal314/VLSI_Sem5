@@ -1,0 +1,138 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Oct 10, 2025. 15:31:21.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/IdVd_shallow_IdVd_MOSFET_shallow_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVd_shallow_IdVd_MOSFET_shallow_des
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_shallow_IdVd_MOSFET_shallow_des} -plot Plot_1
+#-> Curve_1
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/IdVd_IdVd_MOSFET_lp_des.plt
+#-> IdVd_IdVd_MOSFET_lp_des
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_MOSFET_lp_des} -plot Plot_1
+#-> Curve_2
+zoom_plot -plot Plot_1 -factor 0.9
+zoom_plot -plot Plot_1 -factor 0.9
+zoom_plot -plot Plot_1 -factor 1.1
+set_curve_prop {Curve_2} -plot Plot_1 -line_width 2
+#-> 0
+set_curve_prop {Curve_2} -plot Plot_1 -line_width 3
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_1 -line_width 2
+#-> 0
+set_curve_prop {Curve_1} -plot Plot_1 -line_width 3
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/nmos_shallow_msh.tdr -fod
+create_plot -dataset nmos_shallow_msh
+select_plots {Plot_nmos_shallow_msh}
+#-> Plot_nmos_shallow_msh
+#-> Plot_nmos_shallow_msh
+#-> nmos_shallow_msh
+set_plot_prop -plot {Plot_1} -hide
+#-> 0
+zoom_plot -plot Plot_nmos_shallow_msh -factor 1.1
+zoom_plot -plot Plot_nmos_shallow_msh -factor 1.1
+export_view /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/nmos_shallow_device.jpg -format jpg
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/IdVg_MOSFET_shallow_des.tdr -fod
+create_plot -dataset IdVg_MOSFET_shallow_des
+select_plots {Plot_IdVg_MOSFET_shallow_des}
+#-> Plot_IdVg_MOSFET_shallow_des
+#-> Plot_IdVg_MOSFET_shallow_des
+#-> IdVg_MOSFET_shallow_des
+set_plot_prop -plot {Plot_nmos_shallow_msh} -hide
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/IdVg_MOSFET_shallow_des.tdr -fod
+create_plot -dataset IdVg_MOSFET_shallow_des_2
+select_plots {Plot_IdVg_MOSFET_shallow_des_2}
+#-> Plot_IdVg_MOSFET_shallow_des_2
+#-> Plot_IdVg_MOSFET_shallow_des_2
+#-> IdVg_MOSFET_shallow_des_2
+select_plots {Plot_IdVg_MOSFET_shallow_des}
+#-> Plot_IdVg_MOSFET_shallow_des
+set_field_prop ElectrostaticPotential -plot Plot_IdVg_MOSFET_shallow_des -geom IdVg_MOSFET_shallow_des -show_bands
+#-> 0
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 1.1
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+zoom_plot -plot Plot_IdVg_MOSFET_shallow_des -factor 0.909091
+select_plots {Plot_IdVg_MOSFET_shallow_des_2}
+#-> Plot_IdVg_MOSFET_shallow_des_2
+set_field_prop eDensity -plot Plot_IdVg_MOSFET_shallow_des_2 -geom IdVg_MOSFET_shallow_des_2 -show_bands
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/IdVg_MOSFET_shallow_des.tdr -fod
+create_plot -dataset IdVg_MOSFET_shallow_des_3
+select_plots {Plot_IdVg_MOSFET_shallow_des_3}
+#-> Plot_IdVg_MOSFET_shallow_des_3
+#-> Plot_IdVg_MOSFET_shallow_des_3
+#-> IdVg_MOSFET_shallow_des_3
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/IdVg_MOSFET_shallow_des.tdr -fod
+create_plot -dataset IdVg_MOSFET_shallow_des_4
+select_plots {Plot_IdVg_MOSFET_shallow_des_4}
+#-> Plot_IdVg_MOSFET_shallow_des_4
+#-> Plot_IdVg_MOSFET_shallow_des_4
+#-> IdVg_MOSFET_shallow_des_4
+select_plots {Plot_IdVg_MOSFET_shallow_des_3}
+#-> Plot_IdVg_MOSFET_shallow_des_3
+set_field_prop eMobility -plot Plot_IdVg_MOSFET_shallow_des_3 -geom IdVg_MOSFET_shallow_des_3 -show_bands
+#-> 0
+select_plots {Plot_IdVg_MOSFET_shallow_des_4}
+#-> Plot_IdVg_MOSFET_shallow_des_4
+set_field_prop hMobility -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop hMobility -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -hide_bands
+#-> 0
+set_field_prop ElectricField-X -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop ElectricField-Y -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop ElectricField-X -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop Abs(TotalCurrentDensity-V) -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop Abs(ElectricField-V) -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop ElectronAffinity -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop ElectricField-X -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop ElectricField-Y -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop ValenceBandEnergy -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+set_field_prop eVelocity -plot Plot_IdVg_MOSFET_shallow_des_4 -geom IdVg_MOSFET_shallow_des_4 -show_bands
+#-> 0
+export_view /home/student/STUDENT/230959166_Vatsal/Lab_project/nmos_shallow/nmos_shallow_parameters.jpg -format jpg
+#-> 0
+exit 0

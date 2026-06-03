@@ -1,0 +1,25 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Oct 10, 2025. 14:14:29.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/mosfet_nmos_90nm_ac_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> mosfet_nmos_90nm_ac_des
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/CV_Vd0.05_mosfet_nmos_90nm_ac_des.plt
+#-> CV_Vd0.05_mosfet_nmos_90nm_ac_des
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_project/init_sat_nmos1_nmos_90nm_ac_des.plt
+#-> init_sat_nmos1_nmos_90nm_ac_des
+exit 0
+ 

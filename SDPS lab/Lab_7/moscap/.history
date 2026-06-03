@@ -1,0 +1,40 @@
+09:55:17 Sep 23 2025 <moscap> submitted to the batch system
+09:55:19 Sep 23 2025     job 1 <sprocess> started on host 'tcadpc04': "sprocess -u -b n1_fps.cmd"
+09:55:34 Sep 23 2025 +++ job 1 <sprocess> done: exit(0)
+09:55:35 Sep 23 2025     job 3 <sprocess> started on host 'tcadpc04': "sprocess -u -b n3_fps.cmd"
+09:55:50 Sep 23 2025 +++ job 3 <sprocess> done: exit(0)
+09:55:51 Sep 23 2025     job 4 <sprocess> started on host 'tcadpc04': "sprocess -u -b n4_fps.cmd"
+09:56:06 Sep 23 2025 +++ job 4 <sprocess> done: exit(0)
+09:56:07 Sep 23 2025     job 5 <sprocess> started on host 'tcadpc04': "sprocess --max_threads 1  -u -b n5_fps.cmd"
+09:56:24 Sep 23 2025 +++ job 5 <sprocess> done: exit(0)
+09:56:27 Sep 23 2025 <moscap> done (70 sec)
+10:36:05 Sep 23 2025 <moscap> submitted to the batch system
+10:36:06 Sep 23 2025     job 8 <sdevice> started on host 'tcadpc04': "sdevice pp8_des.cmd"
+10:36:08 Sep 23 2025 --- job 8 <sdevice> exited abnormally: exit()
+10:36:09 Sep 23 2025     job 16 <sdevice> started on host 'tcadpc04': "sdevice pp16_des.cmd"
+10:36:11 Sep 23 2025 --- job 16 <sdevice> exited abnormally: exit()
+10:36:12 Sep 23 2025     job 20 <sdevice> started on host 'tcadpc04': "sdevice pp20_des.cmd"
+10:36:14 Sep 23 2025 --- job 20 <sdevice> exited abnormally: exit()
+10:36:15 Sep 23 2025     job 24 <sdevice> started on host 'tcadpc04': "sdevice --max_threads 1  pp24_des.cmd"
+10:36:17 Sep 23 2025 --- job 24 <sdevice> exited abnormally: exit()
+10:36:20 Sep 23 2025 <moscap> failed
+10:37:30 Sep 23 2025 <moscap> submitted to the batch system
+10:37:32 Sep 23 2025     job 1 <sprocess> started on host 'tcadpc04': "sprocess -u -b n1_fps.cmd"
+10:37:46 Sep 23 2025 +++ job 1 <sprocess> done: exit(0)
+10:37:47 Sep 23 2025     job 3 <sprocess> started on host 'tcadpc04': "sprocess -u -b n3_fps.cmd"
+10:38:01 Sep 23 2025 +++ job 3 <sprocess> done: exit(0)
+10:38:02 Sep 23 2025     job 4 <sprocess> started on host 'tcadpc04': "sprocess -u -b n4_fps.cmd"
+10:38:17 Sep 23 2025 +++ job 4 <sprocess> done: exit(0)
+10:38:18 Sep 23 2025     job 5 <sprocess> started on host 'tcadpc04': "sprocess --max_threads 1  -u -b n5_fps.cmd"
+10:38:33 Sep 23 2025 +++ job 5 <sprocess> done: exit(0)
+10:38:35 Sep 23 2025 <moscap> done (65 sec)
+10:39:02 Sep 23 2025 <moscap> submitted to the batch system
+10:39:03 Sep 23 2025     job 8 <sdevice> started on host 'tcadpc04': "sdevice pp8_des.cmd"
+10:46:28 Sep 23 2025 +++ job 8 <sdevice> done: exit(0)
+10:46:29 Sep 23 2025     job 16 <sdevice> started on host 'tcadpc04': "sdevice pp16_des.cmd"
+10:54:16 Sep 23 2025 +++ job 16 <sdevice> done: exit(0)
+10:54:17 Sep 23 2025     job 20 <sdevice> started on host 'tcadpc04': "sdevice pp20_des.cmd"
+11:01:37 Sep 23 2025 +++ job 20 <sdevice> done: exit(0)
+11:01:38 Sep 23 2025     job 24 <sdevice> started on host 'tcadpc04': "sdevice --max_threads 1  pp24_des.cmd"
+11:09:33 Sep 23 2025 +++ job 24 <sdevice> done: exit(0)
+11:09:35 Sep 23 2025 <moscap> done (1833 sec)

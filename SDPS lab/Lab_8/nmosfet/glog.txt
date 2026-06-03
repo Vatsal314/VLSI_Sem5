@@ -1,0 +1,109 @@
+
+                           Sentaurus Workbench gsub 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 1994 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+gsub is running on host 'tcadpc04' by user 'student'
+Binary '/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/bin/../lib/gsub0'
+Command line options '-verbose -swb_pid 4185 -q local:default -e 3 /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet'
+Current directory '/home/student/STUDENT/230959166_Vatsal/Lab_8'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/usr/tools/synopsys/sentaurus/X-2025.06
+	STRELEASE=current
+	STROOT_LIB=/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib
+	STDB=/home/student/STUDENT/230959166_Vatsal/Lab_8
+	DATEX=/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib/datexcodes.txt
+	DISPLAY=:0
+
+Starting swblm daemon...OK
+Project '/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet'
+Application mode : traditional
+10:56:56 Sep 30 2025 <nmosfet> submitted to the batch system
+Loading global queue configuration file '/usr/tools/synopsys/sentaurus/X-2025.06/queues/gqueues.dat'...ok
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gtree.dat'
+>>>>> Preprocessing the project to run in normal mode
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gexec.cmd"'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gtree.dat'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/sprocess_fps.cmd
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/sdevice_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/sdevice_des.cmd for node 3
++++Node successfully preprocessed+++
+Writing 'gexec.cmd'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gexec.cmd"'
+>>>>>>>>>> job '3' status changed from 'done' to 'queued'
+-----------------------------------------------------------------
+queue "local:default" - 3
+-----------------------------------------------------------------
+>>>>>>>>>> Initializing back-end schedulers...
+>>>>>>>> Loaded Schedulers are ... local
+local% initialize 'local' scheduler data
+>>>>> List of Active Schedulers : local
+<<<<<<<<<<
+>>>>>>>>>> job '3' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gtree.dat'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gexec.cmd"'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/sdevice_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/sdevice_des.cmd for node 3
++++Preprocessed results written to /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/pp3_des.cmd
++++Node successfully preprocessed+++
+>>>>>>>>>> os_rm /home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet/n3_des.job
+local% submit job 3 for local execution
+>>>>>>>>>> job '3' status changed from 'ready' to 'pending'
+local% exec /usr/tools/synopsys/sentaurus/X-2025.06/bin/gjob -verbose -nice 19 --max_threads 1  -job 3 -swb_pid 4185 -gsub_pid 12170 -gsub_host tcadpc04 -gsub_port 41011  "/home/student/STUDENT/230959166_Vatsal/Lab_8/nmosfet"
+>>>>>>>>>> job '3' status changed from 'pending' to 'running'
+10:56:57 Sep 30 2025     job 3 <sdevice> started on host 'tcadpc04': "sdevice --max_threads 1  pp3_des.cmd"
+>>>>>>>>>> job '3' status changed from 'running' to 'done'
+11:12:46 Sep 30 2025 +++ job 3 <sdevice> done: exit(0)
+
+SCHEDULING REPORT
++++ done     : 3
+
+11:12:49 Sep 30 2025 <nmosfet> done (953 sec)
+>>>>>> Writing to status file 953
+gsub exits with status 0

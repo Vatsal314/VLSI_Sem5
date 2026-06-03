@@ -1,0 +1,50 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000                 AREA             PROG_2_1, CODE, READONLY
+    2 00000000         ENTRY
+    3 00000000 E3A01025        MOV              R1, #0x25   ;R1 = 0x25 
+    4 00000004 E3A02034        MOV              R2, #0x34   ;R2 = 0x34 
+    5 00000008 E0823001        ADD              R3, R2,R1   ;R3 = R2 + R1
+    6 0000000C EAFFFFFE 
+                       HERE    B                HERE
+    7 00000010                 END
+Command Line: --debug --xref --apcs=interwork --depend=.\example6.d -o.\example
+6.o -I"E:\MANIPAL\5th Sem\MES Lab\ARM\RV31\INC" -I"E:\MANIPAL\5th Sem\MES Lab\A
+RM\CMSIS\Include" -I"E:\MANIPAL\5th Sem\MES Lab\ARM\Inc\Philips" --predefine="_
+_EVAL SETA 1" --list=.\example6.lst example6.asm
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+ENTRY 00000000
+
+Symbol: ENTRY
+   Definitions
+      At line 2 in file example6.asm
+   Uses
+      None
+Comment: ENTRY unused
+HERE 0000000C
+
+Symbol: HERE
+   Definitions
+      At line 6 in file example6.asm
+   Uses
+      At line 6 in file example6.asm
+Comment: HERE used once
+PROG_2_1 00000000
+
+Symbol: PROG_2_1
+   Definitions
+      At line 1 in file example6.asm
+   Uses
+      None
+Comment: PROG_2_1 unused
+3 symbols
+334 symbols in table

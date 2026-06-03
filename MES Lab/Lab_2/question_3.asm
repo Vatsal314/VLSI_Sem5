@@ -1,0 +1,27 @@
+ AREA PROGRAM1, CODE, READONLY
+ENTRY
+   ADR R0, Q
+   LDR R1, [R0], #4
+   ldrb r2, [r0]
+   LDR R3, [R0, #4]!
+   ldrh r4, [r0]
+   LDR R5, =R
+   LTORG
+   STR R0, [r5], #4
+   MOV R6, #8
+   STRB R1, [R5], R6
+   STRH R2, [R5, R6]!
+   STR R3, [R5]
+   
+s   B   s
+Q   DCB "MANIPAL INSTUTUTE OF TECHNOLOGY, MANIPAL"
+F   DCD 0XABCDEF78
+	
+	
+	AREA MEMORY, DATA, READWRITE
+VALU  DCD  0X11223344
+R     DCD  0XABBCCDDE
+T     DCD  0X11223344
+	
+RES SPACE 10 ;
+	end

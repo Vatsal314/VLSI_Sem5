@@ -1,0 +1,854 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Sep 23, 2025. 10:01:56.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n5_fps.tdr -fod
+create_plot -dataset moscap_n5_fps
+select_plots {Plot_moscap_n5_fps}
+#-> Plot_moscap_n5_fps
+#-> Plot_moscap_n5_fps
+#-> moscap_n5_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n4_fps.tdr -fod
+create_plot -dataset moscap_n4_fps
+select_plots {Plot_moscap_n4_fps}
+#-> Plot_moscap_n4_fps
+#-> Plot_moscap_n4_fps
+#-> moscap_n4_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n3_fps.tdr -fod
+create_plot -dataset moscap_n3_fps
+select_plots {Plot_moscap_n3_fps}
+#-> Plot_moscap_n3_fps
+#-> Plot_moscap_n3_fps
+#-> moscap_n3_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n1_fps.tdr -fod
+create_plot -dataset moscap_n1_fps
+select_plots {Plot_moscap_n1_fps}
+#-> Plot_moscap_n1_fps
+#-> Plot_moscap_n1_fps
+#-> moscap_n1_fps
+export_view /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap1_4.jpeg -format jpeg
+#-> 0
+select_plots {Plot_moscap_n5_fps}
+#-> Plot_moscap_n5_fps
+windows_style -style max
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.823029
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.0319668 -0.16701}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0965528 0.0176144}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.069983 -0.0189784}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.00245073 -0.0323496}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.0173779 0.0191602}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.00850666 0.000405079}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+move_plot -plot Plot_moscap_n5_fps -position {0.0276675 -0.0495247}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.4641
+move_plot -plot Plot_moscap_n5_fps -position {0.00696982 -0.0185862}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.61051
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.00182263 -0.00719458}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+move_plot -plot Plot_moscap_n5_fps -position {0.000178401 -0.00104383}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.683013
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+move_plot -plot Plot_moscap_n5_fps -position {-0.0364571 0.0158349}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+move_plot -plot Plot_moscap_n5_fps -position {0.0240617 0.040994}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {-0.00490146 -0.0178235}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.000891174 0.0164867}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+move_plot -plot Plot_moscap_n5_fps -position {-0.12759 -0.0310973}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.0621507 -0.00581836}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.000481699 -0.00818889}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+move_plot -plot Plot_moscap_n5_fps -position {0.0565072 0.00553713}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0954091 0.00752482}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0753902 -0.00411736}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0556553 -0.00397538}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0708469 0.00212967}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.00866064 -0.000993844}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.013608 -0.0117414}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.0100572 -0.00444907}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+move_plot -plot Plot_moscap_n5_fps -position {-0.0420749 0.00657171}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+move_plot -plot Plot_moscap_n5_fps -position {-0.068219 0.00510226}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+move_plot -plot Plot_moscap_n5_fps -position {-0.053916 0.0220566}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+move_plot -plot Plot_moscap_n5_fps -position {-0.00415153 0.0225369}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0118615 0.170806}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.683013
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.00260497 -0.026918}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.00347329 -0.00173665}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.0882262 -0.102039}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+move_plot -plot Plot_moscap_n5_fps -position {-0.0900852 -0.109259}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.0414317 0.00593725}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.0157154 0.00228807}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+move_plot -plot Plot_moscap_n5_fps -position {0.14578 0.00273908}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.171649 0.00760855}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0368254 0.00152171}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {-0.320555 0.0597978}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {-0.0823445 0.00441131}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+move_plot -plot Plot_moscap_n5_fps -position {0.0438605 -0.0434448}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+move_plot -plot Plot_moscap_n5_fps -position {0.0148271 -0.0304009}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.77156
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+move_plot -plot Plot_moscap_n5_fps -position {-0.00873585 -0.000337075}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+move_plot -plot Plot_moscap_n5_fps -position {-0.00388886 7.87617e-05}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.61051
+zoom_plot -plot Plot_moscap_n5_fps -factor 1.21
+move_plot -plot Plot_moscap_n5_fps -position {-0.000170809 0.000869228}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {-3.41618e-05 0.00102106}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.683013
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.683013
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+move_plot -plot Plot_moscap_n5_fps -position {0.0133562 0.00306536}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps -position {0.0134657 0.00602124}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+move_plot -plot Plot_moscap_n5_fps -position {0.0446585 0.0103257}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+move_plot -plot Plot_moscap_n5_fps -position {0.0179524 -0.00245664}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n5_fps -factor 0.826446
+move_plot -plot Plot_moscap_n5_fps -position {0.154793 0.0551561}
+#-> 0
+set_plot_prop -plot {Plot_moscap_n5_fps} -hide
+select_plots {Plot_moscap_n1_fps}
+#-> Plot_moscap_n1_fps
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.21
+move_plot -plot Plot_moscap_n1_fps -position {0.00535955 -0.187584}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.4641
+move_plot -plot Plot_moscap_n1_fps -position {-0.106886 -0.0678135}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.61051
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.4641
+move_plot -plot Plot_moscap_n1_fps -position {-0.0363437 -0.00072424}
+#-> 0
+move_plot -plot Plot_moscap_n1_fps -position {-0.00829584 -0.00704488}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.826446
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+move_plot -plot Plot_moscap_n1_fps -position {-0.0123016 0.00553758}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.21
+move_plot -plot Plot_moscap_n1_fps -position {-0.0026964 -0.00128958}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.751315
+zoom_plot -plot Plot_moscap_n1_fps -factor 0.909091
+set_plot_prop -plot {Plot_moscap_n1_fps} -hide
+select_plots {Plot_moscap_n3_fps}
+#-> Plot_moscap_n3_fps
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+move_plot -plot Plot_moscap_n3_fps -position {-0.00853091 -0.119158}
+#-> 0
+move_plot -plot Plot_moscap_n3_fps -position {-0.0225656 -0.108975}
+#-> 0
+move_plot -plot Plot_moscap_n3_fps -position {-0.0178874 -0.0627435}
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+move_plot -plot Plot_moscap_n3_fps -position {-0.110708 0.0293216}
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+move_plot -plot Plot_moscap_n3_fps -position {0.0186732 0.00268428}
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps -factor 1.21
+set_plot_prop -plot {Plot_moscap_n3_fps} -hide
+select_plots {Plot_moscap_n4_fps}
+#-> Plot_moscap_n4_fps
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.21
+move_plot -plot Plot_moscap_n4_fps -position {-0.0302818 -0.125257}
+#-> 0
+move_plot -plot Plot_moscap_n4_fps -position {-0.0115622 -0.132414}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.4641
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.331
+move_plot -plot Plot_moscap_n4_fps -position {-0.0502699 -0.00656113}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+move_plot -plot Plot_moscap_n4_fps -position {-0.0100764 0.00543692}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.331
+zoom_plot -plot Plot_moscap_n4_fps -factor 1.1
+set_plot_prop -plot {Plot_moscap_n4_fps} -hide
+#-> 0
+windows_style -style grid
+#-> 0
+windows_style -style max
+#-> 0
+set_plot_prop -plot {Plot_moscap_n4_fps} -hide
+#-> 0
+set_plot_prop -plot {Plot_moscap_n4_fps} -hide
+#-> 0
+set_plot_prop -plot {Plot_moscap_n4_fps} -hide
+#-> 0
+windows_style -style grid
+#-> 0
+windows_style -style max
+#-> 0
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n5_fps.tdr -fod
+create_plot -dataset moscap_n5_fps_2
+select_plots {Plot_moscap_n5_fps_2}
+#-> Plot_moscap_n5_fps_2
+#-> Plot_moscap_n5_fps_2
+#-> moscap_n5_fps_2
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n4_fps.tdr -fod
+create_plot -dataset moscap_n4_fps_2
+select_plots {Plot_moscap_n4_fps_2}
+#-> Plot_moscap_n4_fps_2
+#-> Plot_moscap_n4_fps_2
+#-> moscap_n4_fps_2
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n3_fps.tdr -fod
+create_plot -dataset moscap_n3_fps_2
+select_plots {Plot_moscap_n3_fps_2}
+#-> Plot_moscap_n3_fps_2
+#-> Plot_moscap_n3_fps_2
+#-> moscap_n3_fps_2
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/moscap_n1_fps.tdr -fod
+create_plot -dataset moscap_n1_fps_2
+select_plots {Plot_moscap_n1_fps_2}
+#-> Plot_moscap_n1_fps_2
+#-> Plot_moscap_n1_fps_2
+#-> moscap_n1_fps_2
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 0.909091
+windows_style -style grid
+#-> 0
+select_plots {Plot_moscap_n3_fps_2}
+#-> Plot_moscap_n3_fps_2
+windows_style -style max
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+move_plot -plot Plot_moscap_n3_fps_2 -position {0.0101891 -0.235958}
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.4641
+move_plot -plot Plot_moscap_n3_fps_2 -position {-0.111579 -0.0293899}
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.61051
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n3_fps_2 -position {-0.00101418 0.005578}
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.331
+move_plot -plot Plot_moscap_n3_fps_2 -position {-0.00492911 0.000580592}
+#-> 0
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.751315
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.683013
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.751315
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.61051
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n3_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n3_fps_2 -position {0.00330961 0.00282619}
+#-> 0
+windows_style -style grid
+#-> 0
+select_plots {Plot_moscap_n5_fps_2}
+#-> Plot_moscap_n5_fps_2
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.331
+move_plot -plot Plot_moscap_n5_fps_2 -position {-0.118235 -0.211004}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.21
+move_plot -plot Plot_moscap_n5_fps_2 -position {-0.0339059 -0.0707097}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n5_fps_2 -position {0.0047092 0.0220686}
+#-> 0
+move_plot -plot Plot_moscap_n5_fps_2 -position {0.00590959 0.00230843}
+#-> 0
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n5_fps_2 -factor 1.1
+select_plots {Plot_moscap_n4_fps_2}
+#-> Plot_moscap_n4_fps_2
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n4_fps_2 -position {-0.0477905 -0.156405}
+#-> 0
+move_plot -plot Plot_moscap_n4_fps_2 -position {-0.000620656 -0.116063}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n4_fps_2 -position {-0.0583392 0.019776}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n4_fps_2 -position {0.00025205 -0.00573413}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n4_fps_2 -position {-0.00285618 -0.000273881}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+move_plot -plot Plot_moscap_n4_fps_2 -position {-0.00160341 0.000187064}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+select_plots {Plot_moscap_n1_fps_2}
+#-> Plot_moscap_n1_fps_2
+move_plot -plot Plot_moscap_n1_fps_2 -position {-2.77556e-17 -0.0476096}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.4641
+move_plot -plot Plot_moscap_n1_fps_2 -position {-0.0238384 -0.102722}
+#-> 0
+move_plot -plot Plot_moscap_n1_fps_2 -position {-0.017337 -0.0836511}
+#-> 0
+move_plot -plot Plot_moscap_n1_fps_2 -position {-0.0962205 0.00910194}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.77156
+move_plot -plot Plot_moscap_n1_fps_2 -position {0.000514506 -0.0102901}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+move_plot -plot Plot_moscap_n1_fps_2 -position {0.000400034 -0.0022802}
+#-> 0
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.4641
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.21
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n1_fps_2 -factor 0.909091
+select_plots {Plot_moscap_n4_fps_2}
+#-> Plot_moscap_n4_fps_2
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.751315
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.331
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.1
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 1.21
+move_plot -plot Plot_moscap_n4_fps_2 -position {0 0.00109842}
+#-> 0
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.751315
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.826446
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.909091
+zoom_plot -plot Plot_moscap_n4_fps_2 -factor 0.909091
+exit 0

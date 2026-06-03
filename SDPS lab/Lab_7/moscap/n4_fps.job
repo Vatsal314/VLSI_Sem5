@@ -1,0 +1,67 @@
+
+                           Sentaurus Workbench gjob 
+
+                  Version X-2025.06 for linux64 - May 23, 2025
+           Changelist number: 9833470, Compile host: sce-tcad-build04
+
+                    Copyright (c) 1994 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+gjob is running on host 'tcadpc04' by user 'student'
+Binary '/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/linux64/bin/gjob'
+Command line options '-verbose -nice 19 --max_threads 1 -job 4 -swb_pid 4423 -gsub_pid 8001 -gsub_host tcadpc04 -gsub_port 33705 /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap'
+Current directory '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/usr/tools/synopsys/sentaurus/X-2025.06
+	STRELEASE=current
+	STROOT_LIB=/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib
+	STDB=/home/student/STUDENT/230959166_Vatsal/Lab_7
+	DATEX=/usr/tools/synopsys/sentaurus/X-2025.06/tcad/current/lib/datexcodes.txt
+	DISPLAY=:0
+
+Project '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap'
+INITIALIZING PREPROCESSOR:
+Application mode : traditional
+Loading project tree '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gtree.dat'
+Loading jobs and dependence graph '"/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gexec.cmd"'
+Loading project variables '/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sprocess_fps.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/sprocess_fps.cmd for node 4
++++Preprocessed results written to /home/student/STUDENT/230959166_Vatsal/Lab_7/moscap/pp4_fps.cmd
++++Node successfully preprocessed+++
+Start Simulation section
+10:38:02 Sep 23 2025     job 4 <sprocess> started on host 'tcadpc04': "sprocess --max_threads 1  -u -b n4_fps.cmd"
+10:38:16 Sep 23 2025 +++ job 4 <sprocess> done: exit(0)
+End Simulation section
+Elapsed Simulation Time: 14 sec
+Start Epilogue section
+10:38:16 Sep 23 2025 *** job 4 pre/post execution: eval "  gjob::find_extracted_vars "/home/student/STUDENT/230959166_Vatsal/Lab_7/moscap" n4_fps.out 4; catch {os_cp "n4_mdr.cmd" "n4_msh.cmd"}; catch {os_cp "n4_mdr.bnd" "n4_msh.bnd"} "
+End Epilogue section
+Job succeeded
+gjob exits with status 0

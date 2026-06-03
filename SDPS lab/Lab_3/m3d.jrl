@@ -1,0 +1,204 @@
+;;
+;; (journal:on "/home/student/STUDENT/230959166_Vatsal/Lab_3/m3d.jrl")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/m3d ...
+(sdegeo:set-auto-region-naming OFF)
+;; #t
+(bound? 'si_region)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 3 0.5 0) "Silicon" "si_region")
+;; #[body 5 1]
+(sde:set-default-material "SiO2")
+;; "Silicon"
+(bound? 'oxide_region)
+;; #f
+(sdegeo:create-rectangle (position 0 0.5 0)  (position 3 0.55 0) "SiO2" "oxide_region")
+;; #[body 6 1]
+(sde:set-default-material "Metal")
+;; "SiO2"
+(bound? 'metal_region)
+;; #f
+(sdegeo:create-rectangle (position 0 0.55 0)  (position 3 0.6 0) "Metal" "metal_region")
+;; #[body 7 1]
+(sdedr:define-constant-profile "ConstantProfileDefinition_si" "BoronActiveConcentration" 1e16)
+;; #t
+(sdedr:define-constant-profile-material "ConstantProfilePlacement_si" "ConstantProfileDefinition_si" "Silicon")
+;; #t
+(roll)
+;; -1
+(roll)
+;; -1
+(roll +1)
+;; 1
+(roll +1)
+;; 1
+(sdedr:define-constant-profile "ConstantProfileDefinition_si" "BoronActiveConcentration" 1e+12)
+;; #t
+(sdedr:define-constant-profile-material "ConstantProfilePlacement_si" "ConstantProfileDefinition_si" "Silicon")
+;; #t
+(bound? 'RefEvalWin_mesh)
+;; #f
+(sdedr:define-refeval-window "RefEvalWin_mesh" "Rectangle"  (position -0.5 -0.5 0) (position 3.5 0.65 0))
+;; #[body 8 1]
+(sdedr:define-refinement-size "RefinementDefinition_1" 0.05 0.05 0.01 0.01 )
+;; #t
+(sdedr:define-refinement-placement "RefinementPlacement_1" "RefinementDefinition_1" (list "window" "RefEvalWin_mesh" ) )
+;; ("RefinementPlacement_1")
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "si_region" "si_region" 0.001 1.5 "DoubleSide" "UseRegionNames")
+;; #t
+(sde:save-model "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; 0
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:set-meshing-command "snmesh")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:build-mesh "" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+"Meshing successful"
+;; #t
+(system:command "svisual /home/student/STUDENT/230959166_Vatsal/Lab_3/moscap_msh.tdr &")
+;; 0
+(sdedr:define-refinement-size "RefinementDefinition_1" 0.05 0.05 0.01 0.01 )
+;; #t
+(sdedr:define-refinement-placement "RefinementPlacement_1" "RefinementDefinition_1" (list "window" "RefEvalWin_mesh" ) )
+;; ("RefinementPlacement_1")
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "si_region" "oxide_region" 0.001 1.5 "DoubleSide" "UseRegionNames")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:set-meshing-command "snmesh")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:build-mesh "" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+"Meshing successful"
+;; #t
+(system:command "svisual /home/student/STUDENT/230959166_Vatsal/Lab_3/moscap_msh.tdr &")
+;; 0
+(sde:save-model "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; 0
+(sdegeo:define-contact-set "gate" 4  (color:rgb 1 0 0 ) "##")
+;; ()
+(sdegeo:define-contact-set "body" 4  (color:rgb 1 1 0 ) "##")
+;; ()
+(sdegeo:set-current-contact-set "body")
+;; "none"
+(sdegeo:set-current-contact-set "gate")
+;; "body"
+(sdegeo:set-current-contact-set "gate")
+;; "gate"
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "body")
+;; "gate"
+(sdegeo:set-current-contact-set "gate")
+;; "body"
+(sdegeo:set-contact (list (car (find-edge-id (position 1.5 0.6 0)))) "gate")
+(sdegeo:set-contact (list (car (find-edge-id (position 1.5 0.6 0)))) "gate")
+
+;; ()
+(render:rebuild)
+;; ()
+(sdegeo:set-current-contact-set "body")
+;; "gate"
+(sdegeo:set-contact (list (car (find-edge-id (position 1.5 0 0)))) "body")
+(sdegeo:set-contact (list (car (find-edge-id (position 1.5 0 0)))) "body")
+
+;; ()
+(render:rebuild)
+;; ()
+(sde:save-model "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; 0
+(sdegeo:set-current-contact-set "gate")
+;; "body"
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:set-meshing-command "snmesh")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:build-mesh "" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+"Meshing successful"
+;; #t
+(system:command "svisual /home/student/STUDENT/230959166_Vatsal/Lab_3/moscap_msh.tdr &")
+;; 0
+
+;; ()
+(sde:set-default-material "AluminumOxide")
+;; "Metal"
+
+;; ()
+(sde:save-model "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; 0
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:set-meshing-command "snmesh")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:build-mesh "" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+"Meshing successful"
+;; #t
+(system:command "svisual /home/student/STUDENT/230959166_Vatsal/Lab_3/moscap_msh.tdr &")
+;; 0
+(sdedr:delete-refeval-window (sde:selected-refinements))
+;; #t
+(sdedr:define-refinement-size "RefinementDefinition_1" 0.05 0.05 0.01 0.01 )
+;; #t
+(sdedr:define-refinement-placement "RefinementPlacement_1" "RefinementDefinition_1" (list "window" "RefEvalWin_mesh" ) )
+;; ("RefinementPlacement_1")
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "si_region" "oxide_region" 0.001 1.5 "DoubleSide" "UseRegionNames")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:set-meshing-command "snmesh")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:build-mesh "" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+"Meshing successful"
+;; #t
+(system:command "svisual /home/student/STUDENT/230959166_Vatsal/Lab_3/moscap_msh.tdr &")
+;; 0
+(sdedr:delete-refeval-window (sde:selected-refinements))
+;; #t
+(bound? 'RefEvalWin_2)
+;; #f
+(sdedr:define-refeval-window "RefEvalWin_2" "Rectangle"  (position -0.0692 0.7581 0) (position 3.1951 -0.2328 0))
+;; #[body 39 1]
+(sdedr:define-refinement-size "RefinementDefinition_1" 0.05 0.05 0.01 0.01 )
+;; #t
+(sdedr:define-refinement-placement "RefinementPlacement_1" "RefinementDefinition_1" (list "window" "RefEvalWin_2" ) )
+;; ("RefinementPlacement_1")
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "si_region" "oxide_region" 0.001 1.5 "DoubleSide" "UseRegionNames")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_3/mos ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; #t
+(sde:set-meshing-command "snmesh")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_3/moscap")
+;; "/home/student

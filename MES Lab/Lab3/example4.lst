@@ -1,0 +1,118 @@
+
+
+
+ARM Macro Assembler    Page 1 
+
+
+    1 00000000                 AREA             ADDITION, CODE, READONLY
+    2 00000000         ENTRY
+    3 00000000         START
+    4 00000000 E3A00000        MOV              R0, #0
+    5 00000004 E3A0500A        MOV              R5, #10
+    6 00000008 E59F6030        LDR              R6, =NUM_ARRAY
+    7 0000000C         NEXT_ELEMENT
+    8 0000000C E1D610B0        LDRH             R1, [R6]
+    9 00000010 E0800001        ADD              R0, R0, R1
+   10 00000014 E2866002        ADD              R6, R6, #2
+   11 00000018 E2455001        SUB              R5, R5, #1
+   12 0000001C 1AFFFFFA        BNE              NEXT_ELEMENT
+   13 00000020 E59F401C        LDR              R4, =RESULT
+   14 00000024 E5840000        STR              R0, [R4]
+   15 00000028 EAFFFFFE 
+                       S       B                S
+   16 0000002C 11 01 22 
+              22 33 33 
+              44 44 55 
+              55 66 66 
+              AA AA BB 
+              BB CC CC NUM_ARRAY
+                               DCW              0X111, 0X2222, 0X3333, 0X4444, 
+0X5555, 0X6666, 0XAAAA, 0XBBBB, 0XCCCC
+   17 0000003E 00 00 00000000 
+              00000000         AREA             DATA2, DATA, READWRITE
+   18 00000000 00000000 
+              00000000 RESULT  DCD              0X0, 0X0
+   19 00000008                 END
+Command Line: --debug --xref --apcs=interwork --depend=.\example4.d -o.\example
+4.o -I"E:\MANIPAL\5th Sem\MES Lab\ARM\RV31\INC" -I"E:\MANIPAL\5th Sem\MES Lab\A
+RM\CMSIS\Include" -I"E:\MANIPAL\5th Sem\MES Lab\ARM\Inc\Philips" --predefine="_
+_EVAL SETA 1" --list=.\example4.lst example4.asm
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+ADDITION 00000000
+
+Symbol: ADDITION
+   Definitions
+      At line 1 in file example4.asm
+   Uses
+      None
+Comment: ADDITION unused
+ENTRY 00000000
+
+Symbol: ENTRY
+   Definitions
+      At line 2 in file example4.asm
+   Uses
+      None
+Comment: ENTRY unused
+NEXT_ELEMENT 0000000C
+
+Symbol: NEXT_ELEMENT
+   Definitions
+      At line 7 in file example4.asm
+   Uses
+      At line 12 in file example4.asm
+Comment: NEXT_ELEMENT used once
+NUM_ARRAY 0000002C
+
+Symbol: NUM_ARRAY
+   Definitions
+      At line 16 in file example4.asm
+   Uses
+      At line 6 in file example4.asm
+Comment: NUM_ARRAY used once
+S 00000028
+
+Symbol: S
+   Definitions
+      At line 15 in file example4.asm
+   Uses
+      At line 15 in file example4.asm
+Comment: S used once
+START 00000000
+
+Symbol: START
+   Definitions
+      At line 3 in file example4.asm
+   Uses
+      None
+Comment: START unused
+6 symbols
+
+
+
+ARM Macro Assembler    Page 1 Alphabetic symbol ordering
+Relocatable symbols
+
+DATA2 00000000
+
+Symbol: DATA2
+   Definitions
+      At line 17 in file example4.asm
+   Uses
+      None
+Comment: DATA2 unused
+RESULT 00000000
+
+Symbol: RESULT
+   Definitions
+      At line 18 in file example4.asm
+   Uses
+      At line 13 in file example4.asm
+Comment: RESULT used once
+2 symbols
+341 symbols in table

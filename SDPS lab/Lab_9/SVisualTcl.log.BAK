@@ -1,0 +1,44 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Oct 07, 2025. 10:03:08.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_9/pmos/nmos4_fps.tdr -fod
+create_plot -dataset nmos4_fps
+select_plots {Plot_nmos4_fps}
+#-> Plot_nmos4_fps
+#-> Plot_nmos4_fps
+#-> nmos4_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_9/pmos/nmos3_fps.tdr -fod
+create_plot -dataset nmos3_fps
+select_plots {Plot_nmos3_fps}
+#-> Plot_nmos3_fps
+#-> Plot_nmos3_fps
+#-> nmos3_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_9/pmos/nmos2_fps.tdr -fod
+create_plot -dataset nmos2_fps
+select_plots {Plot_nmos2_fps}
+#-> Plot_nmos2_fps
+#-> Plot_nmos2_fps
+#-> nmos2_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_9/pmos/nmos1_fps.tdr -fod
+create_plot -dataset nmos1_fps
+select_plots {Plot_nmos1_fps}
+#-> Plot_nmos1_fps
+#-> Plot_nmos1_fps
+#-> nmos1_fps
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_9/pmos/nmos_final_fps.tdr -fod
+create_plot -dataset nmos_final_fps
+select_plots {Plot_nmos_final_fps}
+#-> Plot_nmos_final_fps
+#-> Plot_nmos_final_fps
+#-> nmos_final_fps
+exit 0

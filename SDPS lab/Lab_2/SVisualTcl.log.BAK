@@ -1,0 +1,20 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Aug 05, 2025. 10:58:39.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode_msh.tdr -fod
+create_plot -dataset pn_diode_msh
+select_plots {Plot_pn_diode_msh}
+#-> Plot_pn_diode_msh
+#-> Plot_pn_diode_msh
+#-> pn_diode_msh
+exit 0

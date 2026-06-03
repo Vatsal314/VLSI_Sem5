@@ -1,0 +1,125 @@
+;;
+;; (journal:on "/home/student/STUDENT/230959166_Vatsal/Lab_2/m3d.jrl")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_2/m3d ...
+(sdegeo:set-auto-region-naming OFF)
+;; #t
+(bound? 'substrate)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 5 1 0) "Silicon" "substrate")
+;; #[body 5 1]
+(sde:set-default-material "SiO2")
+;; "Silicon"
+(sdegeo:set-default-boolean "BAB")
+;; "ABA"
+(bound? 'sio2_1)
+;; #f
+(sdegeo:create-rectangle (position 4 1 0)  (position 5 1.5 0) "SiO2" "sio2_1")
+;; #[body 6 1]
+(bound? 'sio2_2)
+;; #f
+(sdegeo:create-rectangle (position 1.75 1 0)  (position 3 1.5 0) "SiO2" "sio2_2")
+;; #[body 7 1]
+(bound? 'sio2_3)
+;; #f
+(sdegeo:create-rectangle (position 0 1 0)  (position 1.25 1.5 0) "SiO2" "sio2_3")
+;; #[body 8 1]
+(sde:set-default-material "TiN")
+;; "SiO2"
+(bound? 'metal_contact_1)
+;; #f
+(sdegeo:create-rectangle (position 1 1 0)  (position 2 3.5 0) "TiN" "metal_contact_1")
+;; #[body 9 1]
+(bound? 'metal_contact_2)
+;; #f
+(sdegeo:create-rectangle (position 2.75 1 0)  (position 4.25 3.5 0) "TiN" "metal_contact_2")
+;; #[body 10 1]
+(roll)
+;; -1
+(roll)
+;; -1
+(bound? 'anode)
+;; #f
+(sdegeo:create-rectangle (position 1 1 0)  (position 2 3.5 0) "TiN" "anode")
+;; #[body 11 1]
+(bound? 'cathode)
+;; #f
+(sdegeo:create-rectangle (position 2.75 1 0)  (position 4.25 3.5 0) "TiN" "cathode")
+;; #[body 12 1]
+(bound? 'n_region)
+;; #f
+(sdegeo:create-rectangle (position 1 0.7 0)  (position 2 1 0) "TiN" "n_region")
+;; #f
+(roll)
+;; -1
+(sde:set-default-material "Silicon")
+;; "TiN"
+(sdegeo:set-default-boolean "ABA")
+;; "BAB"
+(bound? 'n_region)
+;; #f
+(sdegeo:create-rectangle (position 1 0.7 0)  (position 2 1 0) "Silicon" "n_region")
+;; #[body 14 1]
+;; (sdedr:define-constant-profile "ConstantProfileDefinition_P" "BoronActiveConcentration" 1e18cm-3)*** Error sdedr:define-constant-profile: unbound variable: 1e18cm-3
+;; 
+;*** ERROR ***
+;; 
+(sdedr:define-constant-profile-region "ConstantProfilePlacement_P" "ConstantProfileDefinition_P" "substrate")
+;; #t
+;; (sdedr:define-constant-profile "ConstantProfileDefinition_P" "BoronActiveConcentration" 1e15cm-3)*** Error sdedr:define-constant-profile: unbound variable: 1e15cm-3
+;; 
+;*** ERROR ***
+;; 
+(sdedr:define-constant-profile-region "ConstantProfilePlacement_P" "ConstantProfileDefinition_P" "substrate")
+;; #t
+(sdedr:define-constant-profile "ConstantProfileDefinition_P" "BoronActiveConcentration" 1e15)
+;; #t
+(sdedr:define-constant-profile-region "ConstantProfilePlacement_P" "ConstantProfileDefinition_P" "substrate")
+;; #t
+(sdedr:define-constant-profile "ConstantProfileDefinition_N" "PhosphorusActiveConcentration" 1e+18)
+;; #t
+(sdedr:define-constant-profile-region "ConstantProfilePlacement_N" "ConstantProfileDefinition_N" "n_region")
+;; #t
+(sdedr:define-refeval-window "RefEvalWin_n" "Line"  (position 1 1 0.0)  (position 2 1 0.0) )
+;; #[body 15 1]
+(sdedr:define-analytical-profile-placement "AnalyticalProfilePlacement_N" "AnalyticalProfileDefinition_n" "RefEvalWin_n" "Both" "NoReplace" "Eval" "n_region" 0.8 "region")
+;; #t
+(sdedr:define-gaussian-profile "AnalyticalProfileDefinition_n" "PhosphorusActiveConcentration" "PeakPos" 0  "PeakVal" 1e18 "ValueAtDepth" 1e15 "Depth" 0.8 "Gauss"  "Factor" 0.1)
+;; #t
+
+(bound? 'RefEvalWin_global)
+;; #f
+(sdedr:define-refeval-window "RefEvalWin_global" "Rectangle"  (position -1.3026 3.8992 0) (position 5.9622 -0.5487 0))
+;; #[body 16 1]
+(sdedr:define-refinement-size "RefinementDefinition_1" 0.05 0.05 0.01 0.01 )
+;; #t
+(sdedr:define-refinement-placement "RefinementPlacement_global" "RefinementDefinition_1" (list "window" "RefEvalWin_global" ) )
+;; ("RefinementPlacement_global")
+(sdedr:define-refinement-function "RefinementDefinition_1" "DopingConcentration" "MaxTransDiff" 0.1)
+;; #t
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "substrate" "n_region" 10 0.4 "UseRegionNames")
+;; #t
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "anode" "cathode" 10 0.4 "UseRegionNames")
+;; #t
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "sio2_1" "sio2_2" 10 0.4 "UseRegionNames")
+;; #t
+(sdedr:define-refinement-function "RefinementDefinition_1" "MaxLenInt" "sio2_1" "sio2_3" 10 0.4 "UseRegionNames")
+;; #t
+(sde:save-model "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode")
+;; 0
+(sde:save-model "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode")
+;; 0
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_ ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode")
+;; #t
+(sde:set-meshing-command "snmesh")
+;; #t
+(sde:set-project-name "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode")
+;; "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_ ...
+(sdesnmesh:iocontrols "outputFile" "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode")
+;; #t
+(sde:build-mesh "" "/home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode")
+"Meshing successful"
+;; #t
+(system:command "svisual /home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode_msh.tdr &")
+;; 0

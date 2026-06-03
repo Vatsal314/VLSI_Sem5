@@ -1,0 +1,38 @@
+###########################################
+# Sentaurus Visual X-2025.06.
+# Tcl log file.
+#------------------------------------------
+# Date: Sep 02, 2025. 10:54:08.
+# Version: 2025.06.9833470
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: tcadpc04.
+# Machine: Linux, x86_64, linux64.
+# Kernel: 4.18.0-425.3.1.el8.x86_64.
+###########################################
+
+load_file /home/student/STUDENT/230959166_Vatsal/Lab_5/IdVd_IdVd_MOSFET_exp5_des.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> IdVd_IdVd_MOSFET_exp5_des
+create_curve -axisX {gate OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_MOSFET_exp5_des} -plot Plot_1
+#-> Curve_1
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {drain OuterVoltage} -axisY {gate TotalCurrent} -dataset {IdVd_IdVd_MOSFET_exp5_des} -plot Plot_1
+#-> Curve_1
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {gate OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_MOSFET_exp5_des} -plot Plot_1
+#-> Curve_1
+remove_curves -plot Plot_1 {Curve_1}
+#-> Curve_1
+create_curve -axisX {drain OuterVoltage} -axisY {drain TotalCurrent} -dataset {IdVd_IdVd_MOSFET_exp5_des} -plot Plot_1
+#-> Curve_1
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_axis_prop -plot Plot_1 -axis y -type linear
+#-> 0
+exit 0

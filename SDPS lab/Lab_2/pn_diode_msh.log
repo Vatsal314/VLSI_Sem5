@@ -1,0 +1,55 @@
+Factor has to be >= 1 at line 29
+Factor has to be >= 1 at line 30
+Factor has to be >= 1 at line 31
+Factor has to be >= 1 at line 32
+** Generating 2d grid **
+
+Creating binary tree...done.
+Imprinting binary tree on the boundary...done.
+Optimizing boundary nodes...done.
+
+Number of vertices after binary tree generation : 
+  19189 (tree) + 1050 (boundary)
+
+** Delaunizing the mesh **
+
+Creating delaunizer input...done.
+Solving edges...done 
+Optimizing elements...done. (15433 vertices)
+Fixing diagonals...done.
+
+The final mesh has: 
+   15072 points.
+   29433 elements.
+       9 regions.
+Max. connectivity = 7 located at (0.429688;0.191406)
+
+
+==============================  tri-grid quality  ================================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %       .    1  26   6   6  26   1  .   33  .       .                     
+---------------------------------------------------------------------------------
+minAngle: 5.71059  maxAngle: 116.565
+nVerts = 15072  nTris = 29433  nMats = 7
+max connectivity (tris per node): 7 [near (0.429688 0.191406)]
+bmin: -0 -0
+bmax: 5 3.5
+min edgeLength: 0.00195312  [near (3.75 0.999023)]
+min volume: 1.52588e-05  max volume: 0.000534058  Total volume: 12.5
+bbox  volume: 17.5
+Are all boundaries on bbox? false
+=================================================================================
+
+Smallest region: n_region  Total volume: 0.3
+Interpolating data...done.
+Saving file /home/student/STUDENT/230959166_Vatsal/Lab_2/pn_diode_msh.tdr...done.
+
+===============================  Timer Report===================================
+              Total Mesh Generation Time:     0.397s       100%
+                       Rate of #Vertices:   3.8e+04
+                          Rate of #Edges:  7.63e+04
+                          Rate of #Faces:  7.42e+04
+                       Rate of #Elements:         0
+
+                            Time Covered:         0s         0%
+
